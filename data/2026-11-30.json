@@ -1,0 +1,330 @@
+{
+  "date": "2026-11-30",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2611.37957",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "authors": [
+        "Sohee Yang",
+        "Selcuk Gun",
+        "Nora Kassner",
+        "Rafael Mosquera-Gómez",
+        "Minsuk Chang",
+        "Yennie Jun",
+        "Yuan Shangguan",
+        "Julie Liu",
+        "Idan Heimlich Shtacher",
+        "Michele Bevilacqua",
+        "Yang Song",
+        "Abhijit Rao",
+        "Sun Jae Lee",
+        "Eric Zhu",
+        "Chenmei Li",
+        "Palak Jain",
+        "Abhirut Gupta",
+        "Jifan Zhu",
+        "Shashi Narayan",
+        "Stephan Lee",
+        "Prateek Kolhar",
+        "Anirudha Rayasam",
+        "Xiaowei Li",
+        "Kurt Bollacker",
+        "Peter Mattson",
+        "Mor Geva",
+        "Max Bartolo",
+        "Sebastian Riedel"
+      ],
+      "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+      "published": "2026-11-27T18:59:57Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37957",
+      "pdf_url": "https://arxiv.org/pdf/2611.37957",
+      "summary_zh": "随着智能体能力提升，用户通过Hermes、OpenClaw等终端框架委托跨多个服务的复杂工具调用任务，但现有基准缺乏真实接口、多轮交互、指令行为引导和跨框架对比，且难以区分智能体失败与基础设施等引入的错误。作者提出MultiVerse，在自包含沙箱中模拟35个真实服务、809个工具，任务包含行为指令与多轮设置以测试智能体是否向寡言用户模拟器索取缺失信息，并在一个裸框架和四个终端框架下对比9个专有模型与3个开源模型。结果显示最强模型-框架组合平均成功率为70.0%（开源模型为52.4%），多轮设置中29.5%的尝试未向用户咨询所需信息，且没有哪个框架始终最优、终端框架平均表现与裸框架几乎相同，为社区可靠评估真实工具使用各方面提供了基准。",
+      "summary_en": "As agents improve, users delegate complex cross-service tool-call tasks through end-user harnesses like Hermes and OpenClaw, yet existing benchmarks lack realistic interfaces, multi-turn interaction, instruction-based steering, cross-harness comparison, and the ability to separate agent failures from infrastructure, harness, simulator, or verifier errors. We present MultiVerse, a self-contained sandbox simulating 35 real-world services with 809 tools, whose tasks include behavioral instructions and multi-turn settings testing whether agents seek missing information from a reticent user simulator, evaluated across nine proprietary and three open-weight models under one bare harness and four end-user harnesses. The strongest model-harness pair reaches 70.0% mean success versus 52.4% for an open-weight model, 29.5% of multi-turn attempts end without consulting the user for needed information, no harness is consistently best, and end-user harnesses average nearly identical to the bare harness, enabling reliable community testing of real-world tool-use improvements.",
+      "highlights_zh": [
+        "35服务809工具沙箱基准",
+        "最强组合成功率70.0%",
+        "可区分智能体与设施错误"
+      ]
+    },
+    {
+      "id": "2611.37955",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "authors": [
+        "Anqi Li",
+        "Yijia Weng",
+        "Yang You",
+        "Yining Hong",
+        "Leonidas Guibas"
+      ],
+      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifies and represents task-relevant beliefs as free-form questions with probability-weighted answers, a representation that generalizes beyond a fixed set. To facilitate belief updates, it pairs each hypothesis with a test action that would settle it and the outcome expected if it holds, and updates hypothesis weights by comparing these predictions against subsequent observations. To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or an external process is uncertain. On DUET-Bench, BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4 versus 65.3-71.7 for baselines, and the lowest interaction cost of 169.7 m. Under a tighter 60-round budget, it completes 75.0% of episodes versus 65.0-67.5% for all four baselines. Qualitative analysis finds that on dynamic tasks, round savings emerge after the robot first observes an external change, highlighting the role of evidence-driven belief revision. It also transfers to two-agent Communicative Watch-and-Help, maintaining 100% completion with the fewest steps and shortest travel distance.",
+      "published": "2026-11-27T18:59:52Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37955",
+      "pdf_url": "https://arxiv.org/pdf/2611.37955",
+      "summary_zh": "在不确定动态的家庭环境中，机器人面临未知物体位置、未明说的偏好和可能移动物品的室友等异构不确定性，需要基于信念而非仅观测状态进行规划。作者提出BeliefAct框架，用自由形式问题及概率加权答案表示任务相关信念，并为每个假设配对测试动作与预期结果，通过比较预测与观测来更新信念权重，同时构建了DUET-Bench基准。在DUET-Bench上BeliefAct取得86.7%的最高成功率、61.4轮的最少轮次和169.7米的最低交互成本，在60轮紧预算下仍完成75.0%的回合，并成功迁移到双智能体Communicative Watch-and-Help任务。",
+      "summary_en": "Robots in household settings face heterogeneous uncertainty—unknown object locations, unstated preferences, and housemates who may move things—requiring planning grounded in beliefs about task-relevant unknowns rather than only observed state. We propose BeliefAct, an LLM-based planning framework that represents task-relevant beliefs as free-form questions with probability-weighted answers, pairs each hypothesis with a test action and expected outcome, and updates hypothesis weights by comparing predictions against observations; we also introduce DUET-Bench, a benchmark on BEHAVIOR-1K with eight household task families. BeliefAct achieves the highest overall success rate of 86.7%, the fewest rounds at 61.4, and the lowest interaction cost of 169.7 m on DUET-Bench, completes 75.0% of episodes under a tighter 60-round budget, and transfers to two-agent Communicative Watch-and-Help with 100% completion and the fewest steps and shortest travel distance.",
+      "highlights_zh": [
+        "自由问答式概率信念表示与测试动作驱动的信念更新",
+        "DUET-Bench成功率86.7%、61.4轮、169.7米均为最佳",
+        "适用于不确定动态家居规划，但依赖LLM推理成本"
+      ]
+    },
+    {
+      "id": "2611.37948",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "authors": [
+        "Yaobo Liang",
+        "Lin Luo",
+        "Chengtang Yao",
+        "Zhenhua Liu",
+        "Xi Chen",
+        "Sicheng Xu",
+        "Xingyuming Liu",
+        "Qingwen Yang",
+        "Huizhi Liang",
+        "Lingyu Kong",
+        "Zili Lin",
+        "Huanshuo Dong",
+        "Zhiyan Zhang",
+        "Qixiu Li",
+        "ZhiYuan Feng",
+        "Yuchen Lin",
+        "Yizhong Zhang",
+        "Hao Chen",
+        "Lijun Sun",
+        "Chenren Xu",
+        "Ziqing GU",
+        "Xin Jin",
+        "Baining Guo",
+        "Jiaolong Yang"
+      ],
+      "abstract": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a vision-language model with an action transformer and contains only 2.4B total parameters. We curate heterogeneous robot demonstrations and unify their actions in camera space through robust calibration. To extend supervision, we introduce ImageAct, which uses scene geometry to convert still images into robot motion targets. Despite its simplicity and compact size, our model outperforms a broad range of state-of-the-art models on diverse simulation benchmarks and achieves strong performance across three real robots on bimanual manipulation and dexterous hand tasks. Comprehensive analysis demonstrates the effectiveness of ImageAct and identifies key training and inference choices that contribute to strong VLA performance. These results demonstrate that simple VLA architectures can achieve strong generalist manipulation capabilities through scalable supervision and effective pretraining.",
+      "published": "2026-11-27T18:59:03Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37948",
+      "pdf_url": "https://arxiv.org/pdf/2611.37948",
+      "summary_zh": "当前VLA模型研究趋向复杂架构与多样先验，本文探究简单通用架构通过有效监督与预训练能达到的上限。作者提出CogACT2，将视觉语言模型与动作Transformer结合（仅2.4B参数），通过稳健标定统一异构演示的相机空间动作，并引入ImageAct利用场景几何将静态图像转为运动目标以扩展监督。该简单模型在多个仿真基准上超越众多SOTA，并在三台真实机器人的双臂操作与灵巧手任务上表现优异，证明简单VLA架构经可扩展监督与有效预训练即可获得强通用操作能力。",
+      "summary_en": "VLA research has trended toward increasingly complex models with diverse priors, so this work asks how far a simple, general-purpose VLA architecture can go with effective supervision and pretraining. The authors present CogACT2, a deliberately simple 2.4B-parameter model combining a VLM with an action transformer, which unifies heterogeneous robot demonstrations into camera-space actions via robust calibration and introduces ImageAct to convert still images into motion targets using scene geometry. Despite its simplicity, CogACT2 outperforms a broad range of state-of-the-art models on simulation benchmarks and achieves strong results on three real robots for bimanual and dexterous manipulation, showing that simple VLA architectures can attain strong generalist manipulation through scalable supervision and effective pretraining.",
+      "highlights_zh": [
+        "简单VLA架构+ImageAct几何监督扩展",
+        "仿真超越多SOTA，三台真机验证",
+        "验证简洁架构潜力，规模仍有限"
+      ]
+    },
+    {
+      "id": "2611.37947",
+      "title": "Agnostic Online Learning with Reliable Abstention",
+      "authors": [
+        "Omar Montasser"
+      ],
+      "abstract": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may abstain without penalty on adversarial injections. The learner's goal is to make few total misclassifications and few abstentions on i.i.d. instances. This model lies between classical statistical learning, governed by the VC dimension, and adversarial online learning, governed by the Littlestone dimension. Unlike prior work, which has largely focused on the realizable setting, we consider an agnostic formulation that allows arbitrary labels. We present an online algorithm that guarantees sublinear excess misclassification error and sublinear abstention error, against oblivious and adaptive adversaries, for function classes that admit bounded bracketing number witnessed by brackets of bounded VC dimension. Our algorithm is distribution-independent and does not require prior knowledge of the distribution. As corollaries, we obtain new learning guarantees for halfspaces (linear classifiers) and richer classes such as feed-forward neural networks with threshold activations.",
+      "published": "2026-11-27T18:59:02Z",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37947",
+      "pdf_url": "https://arxiv.org/pdf/2611.37947",
+      "summary_zh": "本文研究对抗注入模型下的在线学习，其中每个样本要么来自未知分布的i.i.d.抽样，要么是任意对抗注入，且学习者不知哪些轮次是对抗的。作者提出一种与分布无关的在线算法，针对具有有界括号码且括弧VC维有界的函数类，在允许弃权的情况下同时控制误分类和弃权误差。该算法对 oblivious 和自适应对手均保证次线性超额误分类误差与次线性弃权误差，并为半空间和阈值激活前馈神经网络等丰富类别给出新的学习保证。",
+      "summary_en": "This paper studies online learning in the adversarial injection model, where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection, and the learner never knows which rounds are adversarial. The authors propose a distribution-independent online algorithm for function classes with bounded bracketing number witnessed by brackets of bounded VC dimension, allowing abstention without penalty on adversarial injections. The algorithm guarantees sublinear excess misclassification error and sublinear abstention error against oblivious and adaptive adversaries, yielding new learning guarantees for halfspaces and richer classes such as threshold-activated feed-forward neural networks.",
+      "highlights_zh": [
+        "不可知设定下兼顾误分类与弃权误差",
+        "对oblivious和自适应对手均次线性",
+        "覆盖半空间与阈值神经网络类"
+      ]
+    },
+    {
+      "id": "2611.37936",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "authors": [
+        "Robin Faro",
+        "Antonio Lopardo",
+        "Andrea Miele",
+        "Aurelien Lucchi",
+        "Ilija Bogunovic"
+      ],
+      "abstract": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modified network with 25 minutes and 50 forward passes on a CPU, no gradients and no indication that anything has been changed, and we score the share of the lost performance it recovers on a hidden test split. Across 19 frontier models running in their providers' harnesses, the best agent, GPT-6.2 Astra in Codex, recovers 80% on average and solves 30 to 31 of the 42 problems, with at least 75% recovery, while most models recover between 10% and 38%. Trajectory analysis shows that agents usually locate the bugs but often undo correct edits that do not yet improve the score. Performance increases with more time, from 25% to 83% for Gemini 4 Neon at two hours, and has improved quickly across model releases.",
+      "published": "2026-11-27T18:57:10Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37936",
+      "pdf_url": "https://arxiv.org/pdf/2611.37936",
+      "summary_zh": "权重空间编程（无需梯度直接读写网络权重）正成为编码智能体的新兴能力，但AI智能体能否在权重空间中调试神经网络尚缺乏系统评测。本文提出Bench the Weights基准，包含42个来自7个领域、最多2.3亿参数的公开预训练网络，由注入智能体植入2-3个隐蔽且可精确逆转的bug（至多影响3%权重），求解智能体仅获25分钟、50次CPU前向传播且无梯度与改动提示，按其在隐藏测试集上恢复的性能比例评分。在19个前沿模型中，最佳智能体（Codex中的GPT-6.2 Astra）平均恢复80%、42题中解出30-31题，而多数模型仅恢复10%-38%；轨迹分析显示智能体常能定位bug却撤销尚未提分的正确编辑，且性能随时间与模型迭代快速提升。",
+      "summary_en": "Weight-space programming—reading and editing a network's weights directly without gradients—is an emerging capability of coding agents, yet whether agents can debug neural networks in weight space remains untested. We introduce Bench the Weights, a benchmark of 42 public pretrained networks (seven domains, up to 230M parameters) in which a bug-injection agent plants two or three subtle, exactly reversible bugs touching at most 3% of weights; a solver agent gets 25 minutes and 50 CPU forward passes, no gradients and no hint of modification, and is scored on the share of lost performance recovered on a hidden test split. Across 19 frontier models, the best agent (GPT-6.2 Astra in Codex) recovers 80% on average and solves 30-31 of 42 problems at ≥75% recovery while most models recover only 10%-38%; trajectory analysis shows agents often locate bugs but undo correct edits that have not yet improved the score, and performance rises with more time (25% to 83% for Gemini 4 Neon at two hours) and across model releases.",
+      "highlights_zh": [
+        "首个权重空间网络调试基准",
+        "最佳智能体平均恢复80%",
+        "多数模型仅恢复10%-38%"
+      ]
+    },
+    {
+      "id": "2611.37956",
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+      "authors": [
+        "Florian Hahlbohm",
+        "Linus Franke",
+        "Vladislav Golyanik",
+        "Martin Eisemann",
+        "Marcus Magnor"
+      ],
+      "abstract": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without regard to the pixel footprint or the frame rate. Exact Volumetric Ellipsoid Rendering (EVER) removes the first two approximations for static scenes, but it requires a ray tracer, and its hard-edged primitives represent fire and smoke poorly. We present 4EVER, which builds on the observation that exact rendering is affordable in a rasterizer if it is limited to where it matters. First, to render every frame exactly, we represent the scene with 4D ellipsoids, whose temporal slices are 3D ellipsoids, and give them soft Epanechnikov edges and anti-aliasing in space and time. Second, to render in real time, our rasterizer integrates the nearest primitives of every pixel exactly, including their overlap, and blends the remainder in a per-tile depth order, and we regularize our models to concentrate the opacity in the nearest primitives. Third, to capture fast motion, we initialize moving content densely with velocities and give every primitive its own optimizer clock, so that short-lived primitives do not fade out between their observations. On established benchmarks, 4EVER reduces mean squared error over prior art by more than 10% on average, both on full frames and in moving regions. Complemented by a controlled comparison with 4D Gaussians and a WebGL viewer for mobile devices, 4EVER makes exact rendering practical for volumetric video.",
+      "published": "2026-11-27T18:59:54Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37956",
+      "pdf_url": "https://arxiv.org/pdf/2611.37956",
+      "summary_zh": "基于4D高斯泼溅的动态场景重建因继承3DGS的投影、全局排序和忽略像素足迹的采样近似而出现跳变、混叠和闪烁。4EVER用4D椭球（时间切片为3D椭球）配合软Epanechnikov边缘与时空抗锯齿，在光栅化器中精确积分每像素最近的图元并按瓦片深度顺序混合其余图元，同时用稠密速度初始化与独立优化器时钟捕捉快速运动。在标准基准上，其全帧与运动区域MSE平均降低超10%，使精确渲染对体积视频变得实用。",
+      "summary_en": "Dynamic scene reconstruction based on 4D Gaussians suffers from popping, aliasing, and flickering because it inherits the projection, global-ordering, and footprint-agnostic sampling approximations of 3D Gaussian Splatting. 4EVER represents the scene with 4D ellipsoids whose temporal slices are 3D ellipsoids, gives them soft Epanechnikov edges with spatial and temporal anti-aliasing, and uses a rasterizer that exactly integrates each pixel's nearest primitives (including overlap) while blending the rest in per-tile depth order, regularized to concentrate opacity in the nearest primitives, plus dense velocity initialization and per-primitive optimizer clocks for fast motion. On established benchmarks it reduces mean squared error by more than 10% on average over prior art on both full frames and moving regions, making exact rendering practical for volumetric video.",
+      "highlights_zh": [
+        "4D椭球+软边缘时空抗锯齿精确渲染",
+        "全帧与运动区域MSE平均降低超10%",
+        "精确渲染实用化，支持移动端WebGL"
+      ],
+      "highlights_en": [
+        "4D ellipsoids with soft edges and spatiotemporal anti-aliasing",
+        "Over 10% average MSE reduction on full frames and moving regions",
+        "Makes exact rendering practical, with a mobile WebGL viewer"
+      ]
+    },
+    {
+      "id": "2611.37954",
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "authors": [
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
+      ],
+      "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and therefore forecast only the visible part of an object's surface. We introduce the task of full-surface 3D point-track forecasting: predicting the future 3D tracks of every point on an object's surface, seen and unseen, from a short history of frames. These tracks cover the whole object, so they can be expressed in an object-centric canonical space. To leverage this, we present TrackCast, a flow-matching diffusion transformer that takes the tracks reconstructed from the context frames and forecasts every track jointly in the canonical space, which captures the object's deformation, and in world space, which captures its global motion. It can be conditioned on how much the object moves in world space and deforms in canonical space. Since no real-world dataset provides such tracks for training, we build an automatic pipeline that extracts them from in-the-wild videos, and release AiM-Track, over 7k full-surface track sequences of animals. On three animal datasets and on robotic manipulation of deformable objects, TrackCast forecasts deformation more accurately than state-of-the-art 3D forecasters trained on the same full-surface tracks.",
+      "published": "2026-11-27T18:59:48Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37954",
+      "pdf_url": "https://arxiv.org/pdf/2611.37954",
+      "summary_zh": "现有3D点轨迹预测方法只追踪可见像素，无法预测物体表面未可见部分的运动。作者提出全表面3D点轨迹预测任务，并设计TrackCast——一种在物体规范空间与世界空间中联合预测所有轨迹的流匹配扩散Transformer，同时构建自动数据管线并发布AiM-Track数据集。在三个动物数据集和可变形物体机器人操作任务上，TrackCast的形变预测精度优于同类最先进3D预测器。",
+      "summary_en": "Existing 3D point-track forecasters track only visible pixels, so they cannot predict motion of an object's unseen surface. The authors introduce full-surface 3D point-track forecasting and propose TrackCast, a flow-matching diffusion transformer that jointly forecasts all tracks in an object-centric canonical space and world space, together with an automatic pipeline and the AiM-Track dataset. On three animal datasets and deformable-object robotic manipulation, TrackCast forecasts deformation more accurately than state-of-the-art 3D forecasters trained on the same full-surface tracks.",
+      "highlights_zh": [
+        "全表面3D轨迹预测新任务",
+        "形变预测优于SOTA 3D预测器",
+        "可用于机器人操作可变形物体"
+      ]
+    },
+    {
+      "id": "2611.37941",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "authors": [
+        "Xiaoshen Han",
+        "Jiahang Cao",
+        "Xinghang Li",
+        "Tao Kong",
+        "Hang Lai",
+        "Weinan Zhang"
+      ],
+      "abstract": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io",
+      "published": "2026-11-27T18:58:09Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37941",
+      "pdf_url": "https://arxiv.org/pdf/2611.37941",
+      "summary_zh": "日常操作任务既需要理解模糊指令、区分目标与干扰物并规划空间布局的推理能力，又需要精确协调的动作控制，但VLM智能体推理强却慢且粗糙，视觉运动策略则相反。COMPASS在执行前让智能体对指令和场景进行推理，将决策编译为策略动作空间上的有状态势场，运行时用该势场评估冻结策略提出的动作块，保留有进展的、纠正偏离的，并在目标附近让策略完全接管，控制回路中无需查询智能体。在四个真实双臂任务上，COMPASS将平均成功率从6.7%提升至76.7%，凸显了智能体推理与策略运动技能的互补作用。",
+      "summary_en": "Everyday manipulation requires both reasoning about vague instructions, distractors, and spatial arrangements, and precise coordinated control, yet VLM agents reason well but are too slow and coarse for real-time control while visuomotor policies show the opposite strengths. COMPASS compiles the agent's pre-execution reasoning about the instruction and scene into a stateful potential field over the policy's action space, which at run time evaluates each action chunk from a frozen visuomotor policy, keeping progress-making chunks, correcting deviating ones, and leaving the policy in full control near targets without agent queries in the control loop. On four real-world bimanual tasks, COMPASS raises average success from 6.7% to 76.7%, highlighting the complementary roles of agent reasoning and policy motor skills.",
+      "highlights_zh": [
+        "将智能体推理编译为动作空间势场",
+        "真实双臂任务成功率6.7%→76.7%",
+        "免在线查询智能体，保留策略灵活性"
+      ]
+    },
+    {
+      "id": "2611.37915",
+      "title": "Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment",
+      "authors": [
+        "Soujanya C Aryal",
+        "Simin Liu",
+        "Ivy Xiao He",
+        "Adriana Schulz",
+        "Stefanie Tellex"
+      ],
+      "abstract": "Robot performance is often evaluated by task success in a fixed environment, even when robots must adapt their behavior around people. We present UMBRA, a multi-robot shadow-art system that uses staged, image-space-decomposed optimization to arrange robotic arms into target silhouettes, and a wall camera to adapt those compositions when a person's shadow enters the projection. On an empty wall, UMBRA achieves 0.77 mean IoU across 562 silhouettes using the best result from ten optimization seeds per target, and 34 study participants recognized 85.8% of its simulated and 68.8% of its physical shadows. We then use UMBRA to study three aspects of behavior in a shared visual environment: accommodating the person, preserving the task, and verifying predicted outcomes. In simulated intrusions, a reaction that explicitly preserves the target retains more of it than one prioritizing clearance and motion (0.84 vs. 0.76), with slightly higher residual overlap. Under simulated model mismatch, predicted clearance often disagrees with the resulting projection. In 11 physical trials with a fixed cardboard-hand stand-in, wall-camera verification and retry let both reactions meet an image-space clearance threshold in the visible margin around the stand-in. These results show why task retention, visual interference, and agreement between predicted and observed outcomes should be reported together.",
+      "published": "2026-11-27T18:52:03Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37915",
+      "pdf_url": "https://arxiv.org/pdf/2611.37915",
+      "summary_zh": "机器人性能常以固定环境下的任务成功率来评估，但真实场景中机器人需围绕人调整行为，共享视觉环境下的表现缺乏系统研究。作者提出UMBRA多机器人影子艺术系统，通过分阶段图像空间分解优化将机械臂排布成目标剪影，并用墙面相机在人的影子进入投影时自适应调整构图。实验表明空墙下562个剪影平均IoU达0.77，参与者识别率模拟85.8%、实物68.8%，并揭示任务保持、视觉干扰与预测-观测一致性应被共同报告。",
+      "summary_en": "Robot performance is typically measured by task success in fixed settings, yet real robots must adapt around people, and behavior in shared visual environments remains understudied. We present UMBRA, a multi-robot shadow-art system that uses staged, image-space-decomposed optimization to arrange robotic arms into target silhouettes and a wall camera to adapt compositions when a person's shadow enters the projection. UMBRA achieves 0.77 mean IoU across 562 silhouettes, participants recognize 85.8% of simulated and 68.8% of physical shadows, and studies show that task retention, visual interference, and agreement between predicted and observed outcomes should be reported together.",
+      "highlights_zh": [
+        "图像空间分解的多机器人影子优化",
+        "562剪影平均IoU 0.77",
+        "任务保持与视觉干扰需共同评估"
+      ]
+    },
+    {
+      "id": "2611.37953",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "authors": [
+        "Manush Sanchela",
+        "Pritam Anand"
+      ],
+      "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly under sudden distribution shifts. However, operational decisions are made over short time local operational windows, during which Prediction Intervals (PIs) may fail repeatedly even when the long-run coverage is on target. It necessitates the adoption of local evaluation metrics that quantify how often, and how severely, PIs fail within operating windows. Motivated by this analysis, we propose Locally Adaptive Conformal Inference (LACI), a simple modification of the ACI recursion that incorporates local coverage errors into its weighting mechanism to improve local calibration. We derive theoretical results showing that, under abrupt changes in the data distribution, LACI applies a stronger corrective update than ACI and hence can improve the calibration within operational local window. Extensive experiments on nine real-world energy datasets show that LACI improves the local calibration of ACI and its variants, along with a case study that shows that this improvement translates into lower operational costs in energy application.",
+      "published": "2026-11-27T18:59:45Z",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.37953",
+      "pdf_url": "https://arxiv.org/pdf/2611.37953",
+      "summary_zh": "论文指出实时风险感知决策中概率预测模型需满足局部校准要求（LCR），而现有自适应共形推断（ACI）仅有限满足该要求，尤其在突发分布偏移下预测区间会在局部操作窗口内反复失效。作者提出局部自适应共形推断（LACI），将局部覆盖误差纳入ACI递归的权重机制以改进局部校准，并从理论上证明其在分布突变时比ACI施加更强的校正更新。在九个真实能源数据集上的实验表明LACI提升了ACI及其变体的局部校准，案例研究显示该改进可转化为更低的运营成本。",
+      "summary_en": "The paper highlights the Local Calibration Requirement (LCR) for probabilistic forecasting models in real-time, risk-aware decision support, showing that Adaptive Conformal Inference (ACI) meets only the global requirement and can fail repeatedly within local operational windows under abrupt distribution shifts. The authors propose Locally Adaptive Conformal Inference (LACI), a simple modification of the ACI recursion that incorporates local coverage errors into its weighting mechanism, and theoretically show it applies stronger corrective updates than ACI under abrupt distribution changes. Experiments on nine real-world energy datasets show LACI improves local calibration of ACI and its variants, with a case study demonstrating lower operational costs in energy applications.",
+      "highlights_zh": [
+        "将局部覆盖误差纳入ACI权重机制",
+        "九个能源数据集上局部校准均提升",
+        "降低能源运营成本，聚焦局部窗口"
+      ],
+      "highlights_en": [
+        "Incorporates local coverage errors into ACI weighting",
+        "Improves local calibration on nine energy datasets",
+        "Lowers operational costs in energy case study"
+      ]
+    }
+  ]
+}
