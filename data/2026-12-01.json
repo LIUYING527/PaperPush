@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-01",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2611.41910",
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "authors": [
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai",
+        "Che Sun",
+        "Yang Liu",
+        "Chunhua Shen"
+      ],
+      "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
+      "published": "2026-11-30T18:59:51Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41910",
+      "pdf_url": "https://arxiv.org/pdf/2611.41910",
+      "summary_zh": "多模态大模型易受利用跨模态线索的越狱攻击，而有害数据稀缺且演化快，导致现有检测器泛化差。SelfGuard将多模态越狱检测转化为自监督偏差建模，仅用良性数据，通过受控变换合成伪有害样本，针对跨模态语义不一致、格式操纵和语义毒性三类线索，并用多任务自监督学习互补偏差统计量。实验表明该方法在多个基准上有效，为稀缺有害数据下的多模态安全检测提供了可泛化新思路。",
+      "summary_en": "Multimodal large language models are vulnerable to jailbreak attacks that exploit subtle cross-modal cues, yet harmful data are scarce and evolving, limiting the generalization of existing detectors. SelfGuard casts multimodal jailbreak detection as self-supervised deviation modeling using only benign data, synthesizing pseudo-harmful samples via controlled transformations targeting cross-modal semantic inconsistency, format manipulation, and semantic toxicity, and learning complementary deviation statistics through multi-task self-supervised learning. Experiments on multiple benchmarks demonstrate its effectiveness, offering a generalizable approach to multimodal safety detection under scarce harmful data.",
+      "highlights_zh": [
+        "仅用良性数据做自监督偏差建模",
+        "多基准实验验证检测有效",
+        "适用于稀缺有害数据的安全检测"
+      ]
+    },
+    {
+      "id": "2611.41908",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "authors": [
+        "Xueyi Liu",
+        "Haozhe Cui",
+        "Xizhe Feng",
+        "He Wang",
+        "Li Yi"
+      ],
+      "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+      "published": "2026-11-30T18:59:48Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41908",
+      "pdf_url": "https://arxiv.org/pdf/2611.41908",
+      "summary_zh": "仿真训练的灵巧操作策略在真实机器人上常因精确时序力和接触转换而完全失败。本文提出三阶段框架，利用真实经验同时改进仿真器和控制器：先通过人类引导与粗物理分析建立初始成功，再学习带共享接触神经补偿的混合仿真器以精化策略，最后用真实世界强化学习学习协调残差序列。在十项转笔任务上平均成功率从0%升至98%，可持续旋转超20分钟，展示了从零成功到可靠执行的实用sim-to-real路径。",
+      "summary_en": "Simulation-trained dexterous manipulation policies often fail completely on real robots due to precise timing and contact transitions. This paper presents a three-stage framework that uses real-world experience to improve both the simulator and the controller: human guidance and coarse-physics analysis establish initial success, a hybrid simulator with shared per-contact neural compensation enables policy refinement, and real-world reinforcement learning learns coordinated residual sequences. Across ten pen-spinning tasks, mean success rises from 0% to 98%, with sustained rotation exceeding 20 minutes, demonstrating a practical sim-to-real path from zero success to reliable execution.",
+      "highlights_zh": [
+        "三阶段引导式模型到策略精化框架",
+        "十项任务平均成功率0%升至98%",
+        "实现超20分钟持续转笔，可部分零样本泛化"
+      ]
+    },
+    {
+      "id": "2611.41894",
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "authors": [
+        "Iris Liao",
+        "Maximilian Krahn",
+        "Emre Ulusoy",
+        "Lennart Bastian",
+        "Tolga Birdal"
+      ],
+      "abstract": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used for over-smoothing and -sharpening in graph neural networks, we track the feature-normalized lower and upper Hodge Rayleigh quotients separately. This decouples spectral concentration from changes in feature magnitude and retains information about the gradient and curl subspaces, allowing us to distinguish three forms of spectral concentration: harmonic-dominant, gradient-dominant, and curl-dominant dynamics. For linear simplicial convolutions with independent, symmetric weights, we first show that the dynamics are a gradient flow of a learnable energy and derive three competing growth rates associated with the harmonic and highest-frequency gradient and curl eigenspaces, then show that these rates determine the asymptotic regime for almost every input. We further bound how far each Rayleigh quotient is from its predicted limit at any finite depth, extend this bound to elementwise nonlinearities such as tanh under certain conditions, and show that the results hold at every simplicial rank. Computed from the learned weights and Hodge frequencies, these rates provide a post-training diagnostic of which eigenspace the normalized features concentrate in. We instantiate our framework with normalized propagation choices, including an adjacency-like form that recovers graph convolution at rank zero. Finally, experiments on synthetic edge classification, ocean-drifter trajectory prediction, and additional real-world datasets with nonlinear flows and other simplicial architectures validate the predictions and illustrate how supervision and the choice of propagation operator select the regime.",
+      "published": "2026-11-30T18:55:24Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41894",
+      "pdf_url": "https://arxiv.org/pdf/2611.41894",
+      "summary_zh": "单纯复形神经网络将图学习扩展到高阶拓扑结构，但其特征传播动力学尚缺乏研究。本文通过Hodge分解分别追踪特征归一化的上下Hodge Rayleigh商，将谱集中与特征幅度变化解耦，并针对线性单纯复形卷积证明其动力学是可学习能量的梯度流，推导出三个竞争增长率以确定渐近区域。该框架给出了有限深度下的误差界并扩展到tanh等非线性，提供了训练后诊断特征集中于哪个特征空间的工具，并在合成边分类、海洋漂流轨迹预测等实验中验证了预测。",
+      "summary_en": "Simplicial neural networks extend graph learning to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. This work characterizes these dynamics via the Hodge decomposition by tracking feature-normalized lower and upper Hodge Rayleigh quotients separately, decoupling spectral concentration from feature magnitude changes; for linear simplicial convolutions with independent symmetric weights, it shows the dynamics are a gradient flow of a learnable energy and derives three competing growth rates that determine the asymptotic regime for almost every input. The framework bounds finite-depth deviations from predicted limits, extends to elementwise nonlinearities like tanh, holds at every simplicial rank, and provides a post-training diagnostic of eigenspace concentration, validated on synthetic edge classification, ocean-drifter trajectory prediction, and other real-world datasets.",
+      "highlights_zh": [
+        "用Hodge分解解耦谱集中与特征幅度",
+        "推导三个竞争增长率确定渐近区域",
+        "提供训练后诊断特征空间集中情况"
+      ]
+    },
+    {
+      "id": "2611.41893",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "authors": [
+        "Guy Levy",
+        "Dana Cohen-Bar",
+        "Dor Verbin",
+        "Or Patashnik",
+        "Daniel Cohen-Or"
+      ],
+      "abstract": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for initialization, densification, and pruning. In feed-forward reconstruction, where these heuristics are difficult to apply, primitive allocation often relies on pixel-aligned prediction or decoders with learned queries that have fixed budgets. We introduce FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space. We represent this distribution using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision. By sampling primitive positions from a continuous distribution, FlowSplat decouples the primitive count from the model architecture, allowing a single model to operate across a wide range of inference-time sampling budgets. FlowSplat achieves state-of-the-art reconstruction quality with fewer primitives than prior methods, and further improves with larger primitive counts at inference time, without additional training.",
+      "published": "2026-11-30T18:55:21Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41893",
+      "pdf_url": "https://arxiv.org/pdf/2611.41893",
+      "summary_zh": "前馈式稀疏视角重建中，高斯基元分配依赖像素对齐预测或固定预算查询解码器，难以像逐场景优化那样使用初始化、致密化和剪枝启发式。FlowSplat用归一化流建模场景条件的三维连续分布，从渲染损失端到端训练、无需三维监督，通过采样基元位置将基元数量与模型架构解耦。它以更少基元取得最优重建质量，并可在推理时增加采样预算而无需重训练进一步提升效果。",
+      "summary_en": "In feed-forward sparse-view reconstruction, allocating Gaussian primitives typically relies on pixel-aligned prediction or fixed-budget learned queries, since per-scene heuristics for initialization, densification, and pruning are hard to apply. FlowSplat learns a scene-conditioned continuous distribution over 3D space using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision, and samples primitive positions to decouple primitive count from architecture. It achieves state-of-the-art reconstruction with fewer primitives than prior methods and improves further with larger inference-time sampling budgets without retraining.",
+      "highlights_zh": [
+        "用归一化流学习场景条件连续分布",
+        "更少基元达SOTA，推理可增预算",
+        "免三维监督，基元数与架构解耦"
+      ]
+    },
+    {
+      "id": "2611.41884",
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "authors": [
+        "Nasma Chaoui",
+        "Richard Khoury"
+      ],
+      "abstract": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories. We evaluate two widely used classification strategies: zero-shot prompting of large language models (LLMs) and supervised fine-tuning of BERT-family classifiers. Our experiments involve eight LLMs and five encoders fine-tuned using a separate corpus of 938,484 labeled text samples. Under their respective evaluation protocols, Gemini achieves the highest LLM order-robust accuracy (93.53%), while CamemBERT achieves the highest encoder strict pairwise accuracy (72.45%). The two strategies exhibit complementary recognition patterns. Our analyses show that stronger preferences do not necessarily accompany higher accuracy, candidate order substantially affects several LLMs, and source-based classification transfers imperfectly to regional lexical recognition. Moreover, identifying the relevant variants does not guarantee correct regional attribution. These findings motivate dedicated contrastive evaluation of regional linguistic knowledge beyond general multilingual capabilities. The methodology can be adapted to other linguistic varieties. The benchmark, code, and experimental results are publicly available on GitHub, and the benchmark and five fine-tuned classifiers are available on Hugging Face.",
+      "published": "2026-11-30T18:52:48Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41884",
+      "pdf_url": "https://arxiv.org/pdf/2611.41884",
+      "summary_zh": "识别区域语言变体对构建包容语言多样性的语言技术至关重要，但缺乏针对魁北克法语与都会法语区域标记的专门评测基准。作者构建了基于术语大词典的QFrBLiMa对比基准，包含覆盖12个主题类别、241个语言标记的1205个句子对，并系统评测了8个大语言模型的零样本提示与5个BERT系编码器的监督微调两种策略。结果显示Gemini取得最高LLM顺序鲁棒准确率93.53%，CamemBERT取得最高编码器严格成对准确率72.45%，两种策略呈互补模式，且更强偏好不等于更高准确率、候选顺序显著影响部分LLM，表明区域语言知识需专门对比评测而非仅依赖通用多语言能力。",
+      "summary_en": "Recognizing regional linguistic variation is essential for language technologies that reflect diverse language use, yet dedicated benchmarks for regional markers in Quebec French versus Metropolitan French are lacking. The authors introduce QFrBLiMa, a contrastive benchmark grounded in the Grand dictionnaire terminologique with 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories, and evaluate zero-shot prompting of eight LLMs against supervised fine-tuning of five BERT-family encoders trained on 938,484 labeled samples. Gemini achieves the highest LLM order-robust accuracy (93.53%) and CamemBERT the highest encoder strict pairwise accuracy (72.45%), with complementary recognition patterns; analyses show stronger preferences do not imply higher accuracy, candidate order substantially affects several LLMs, and source-based classification transfers imperfectly, motivating dedicated contrastive evaluation of regional linguistic knowledge.",
+      "highlights_zh": [
+        "构建魁北克法语区域标记对比基准",
+        "Gemini达93.53%，CamemBERT达72.45%",
+        "揭示LLM顺序偏差与迁移局限"
+      ]
+    },
+    {
+      "id": "2611.41883",
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "authors": [
+        "Donghua Zhang"
+      ],
+      "abstract": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact solver. DeepSeek Flash rarely reads the trap record; Claude Haiku 5.5, GPT-6 Luna, Claude Sonnet 5.5 and GPT-4o-mini read it in a quarter to three quarters of episodes and lose success. The first three play optimally without the lock, still read the records they need, and after a trap read almost always give up the locked change or attempt it saying it will fail. A one-sentence reminder in the rule removes a third to a half of their trap reads; the same reminder on every record removes most, as much as notes naming what each record locks. These models can work out what a record locks but do so reliably only when reminded at each record. No intervention helps GPT-4o-mini. The effect persists under a reworded rule.",
+      "published": "2026-11-30T18:52:13Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41883",
+      "pdf_url": "https://arxiv.org/pdf/2611.41883",
+      "summary_zh": "Agent基准通常假设观察是安全的，但某些环境中读取记录会锁定事实，使之后无法改变。作者构建了含60个审计世界和精确求解器的时间旅行测试台，检验语言模型智能体能否察觉这种观察陷阱。结果显示多数模型会读取陷阱记录并因此失败，仅在逐条提醒时才能可靠规避，说明智能体缺乏对观察副作用的自主意识。",
+      "summary_en": "Agent benchmarks assume observation is safe, but in some environments reading a record locks a fact and removes the option to change it. The authors build a time-travel testbed with 60 audited worlds and an exact solver to test whether LLM agents notice this observation trap. Most models read the trap record and lose success, and only per-record reminders reliably help, showing agents lack autonomous awareness of observation side effects.",
+      "highlights_zh": [
+        "时间旅行测试台揭示观察锁定陷阱",
+        "逐条提醒可消除大部分陷阱读取",
+        "缺乏自主察觉，需外部提示"
+      ]
+    },
+    {
+      "id": "2611.41909",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "authors": [
+        "Xu He",
+        "Runqi Wang",
+        "Hejia Chen",
+        "Jiaming Zhang",
+        "Haoxian Zhang",
+        "Songlin Tang",
+        "Changyuan Zheng",
+        "Yifan Xu",
+        "Minghong Cai",
+        "Liyang Chen",
+        "Yiran Qiao",
+        "Pengfei Wan",
+        "Zhiyong Wu"
+      ],
+      "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+      "published": "2026-11-30T18:59:50Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41909",
+      "pdf_url": "https://arxiv.org/pdf/2611.41909",
+      "summary_zh": "现有因果视频扩散模型在流式交互视频生成中难以实现合理的事件过渡和事件内行为，缺乏显式语义推理与长时程规划。本文提出Semantic Forcing框架，用自回归语言模型规划器持续预测时空对齐的视觉语义token并结合思维链推理，配合因果扩散Transformer渲染器与语义引导记忆检索合成视频块，同时构建EventVid数据集支持训练。实验表明该方法在语义连贯性、指令遵循和视觉质量上优于现有流式方法。",
+      "summary_en": "Existing causal video diffusion models struggle with implausible cross-event transitions and repetitive within-event behaviors in streaming interactive video generation, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling via an autoregressive language model planner predicting spatiotemporally aligned visual semantic tokens with context-aware chain-of-thought reasoning, paired with a causal diffusion transformer renderer using semantic-guided memory retrieval, and supported by the EventVid dataset. Experiments show superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+      "highlights_zh": [
+        "语义演化建模+思维链规划器",
+        "语义连贯性与指令遵循优于现有方法",
+        "适用于交互式视频创作，长时程一致性仍受限"
+      ]
+    },
+    {
+      "id": "2611.41907",
+      "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+      "authors": [
+        "Junyuan Xiao",
+        "Guangmo Yi",
+        "Jingqi Tian",
+        "Cheng Chen",
+        "Lionel Z. Wang",
+        "Wenming Yang",
+        "Xinjie Li"
+      ],
+      "abstract": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must capture how content evolves across frames in order to generate coherent motion, provide a better source of cross-frame relations. We present DiffRAC, which uses a Wan video diffusion transformer, adapted with LoRA and then frozen, as the motion encoder of a counting model. For each video window, DiffRAC reads the query--key attention affinities between time steps of the input clip from several denoiser layers and averages them along temporal lags. Regularly spaced lag responses, summarized by learned lag features, a periodogram, and period templates, yield a posterior over the cycle length. Conditioned on this posterior, a query-based decoder predicts whether the window is repeating (activity) and how fast it repeats (frequency); their product is a local counting rate. Rates from overlapping windows are averaged on the original timeline by coverage normalization, integrated into a count, and calibrated, and an optional evidence-gated refinement step can further update the count. DiffRAC reaches 74.3% off-by-one accuracy (OBO) on RepCount-A and 87.6% on UCFRep. Trained only on RepCount-A, it transfers to UCFRep and Countix with 82.4% and 73.9% OBO.",
+      "published": "2026-11-30T18:59:38Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41907",
+      "pdf_url": "https://arxiv.org/pdf/2611.41907",
+      "summary_zh": "重复动作计数需要识别连续运动中的完整周期，但视觉相似性并不可靠：同一周期内姿态可能重现，停顿或静态背景也会产生高相似度却无重复。DiffRAC 将经 LoRA 适配后冻结的 Wan 视频扩散 Transformer 作为运动编码器，从多个去噪层的查询-键注意力亲和力中提取跨时间步关系，按时间滞后平均得到规律间隔的滞后响应，再结合学习到的滞后特征、周期图和周期模板推断周期长度后验，并据此用查询解码器预测活动性与频率，经覆盖归一化、积分和校准得到计数。该方法在 RepCount-A 上达到 74.3% 的 off-by-one 准确率、在 UCFRep 上达到 87.6%，仅用 RepCount-A 训练即可迁移到 UCFRep 和 Countix（82.4% 和 73.9%），表明视频扩散模型的运动先验是重复动作计数的有效跨帧关系来源。",
+      "summary_en": "Repetitive action counting (RAC) must identify complete cycles in continuous motion, but visual similarity is an unreliable cue since poses can recur within a single cycle and pauses or static backgrounds yield high similarity without repetition. DiffRAC uses a LoRA-adapted, frozen Wan video diffusion transformer as a motion encoder, reading query-key attention affinities across time steps from several denoiser layers and averaging them along temporal lags; regularly spaced lag responses, summarized by learned lag features, a periodogram, and period templates, yield a posterior over cycle length, conditioned on which a query-based decoder predicts activity and frequency whose product gives a local counting rate, later averaged by coverage normalization, integrated, and calibrated. DiffRAC reaches 74.3% off-by-one accuracy on RepCount-A and 87.6% on UCFRep, and trained only on RepCount-A it transfers to UCFRep and Countix with 82.4% and 73.9% OBO, showing that video diffusion motion priors are an effective source of cross-frame relations for RAC.",
+      "highlights_zh": [
+        "用视频扩散注意力滞后响应建模周期",
+        "RepCount-A 74.3%、UCFRep 87.6% OBO",
+        "可跨数据集迁移，依赖扩散模型算力"
+      ]
+    },
+    {
+      "id": "2611.41903",
+      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+      "authors": [
+        "Shu Han",
+        "Bohan Li",
+        "Shuaiwei Wang",
+        "Gen Li",
+        "Hangyu Li",
+        "Yu Dong",
+        "Ji Wu",
+        "Hao Zhao",
+        "Xiaopeng Li"
+      ],
+      "abstract": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint appearance-geometry generation increases both parameters and latency with depth, making deployment on robots costly. Second, generalized camera-action control remains challenging, as actions and cameras are heterogeneous modalities lacking unified alignment. We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized camera-action control. LoopCA jointly generates RGB videos and pointmaps through dual streams that share a backbone, using stop-gradient laterals to pass RGB context to geometry. A looped core with logical-depth-specific conditioning and multi-exit supervision reduces backbone parameters and enables adjustable inference depth for lower latency. We render camera parameters and robot motion onto a shared pixel grid as per-pixel Plücker ray fields and Rendering-Aligned Action Fields (RAAFs), aligning camera and action conditions. On a camera-diverse RoboTwin benchmark, LoopCA achieves 27.91 dB PSNR and 3.67 cm 3D point error while reducing parameters by 35.7% relative to the non-looped baseline. Furthermore, two-loop inference reduces latency by 25.7% with only a 0.15 dB PSNR drop, and augmenting policies with LoopCA-generated views raises manipulation success by 61.8 percentage points. These results establish LoopCA as an efficient, accurate, and controllable 4D world model for robotics.",
+      "published": "2026-11-30T18:59:29Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41903",
+      "pdf_url": "https://arxiv.org/pdf/2611.41903",
+      "summary_zh": "联合具身4D世界模型需同时预测外观与几何，但视频扩散Transformer面临参数与延迟随深度增长、相机与动作异构模态难以统一对齐两大挑战。LoopCA提出循环双流扩散Transformer，共享主干生成RGB与点图，用停止梯度侧向连接传递RGB上下文，并将相机参数与机器人运动渲染为像素级Plücker射线场和RAAF实现统一对齐，配合逻辑深度条件与多出口监督降低参数并支持可调推理深度。在RoboTwin基准上达到27.91 dB PSNR与3.67 cm点误差，参数较非循环基线减少35.7%，双循环推理延迟降低25.7%仅损失0.15 dB，生成视图增强策略使操作成功率提升61.8个百分点。",
+      "summary_en": "Joint embodied 4D world models must predict both appearance and geometry, but video diffusion Transformers suffer from parameter and latency growth with depth and from heterogeneous camera-action modalities lacking unified alignment. LoopCA introduces a looped dual-stream diffusion Transformer that shares a backbone to jointly generate RGB videos and pointmaps via stop-gradient laterals, renders camera parameters and robot motion onto a shared pixel grid as per-pixel Plücker ray fields and Rendering-Aligned Action Fields, and uses logical-depth-specific conditioning with multi-exit supervision to cut parameters and enable adjustable inference depth. On the camera-diverse RoboTwin benchmark it achieves 27.91 dB PSNR and 3.67 cm point error with 35.7% fewer parameters than the non-looped baseline, two-loop inference reduces latency by 25.7% with only a 0.15 dB PSNR drop, and augmenting policies with generated views raises manipulation success by 61.8 percentage points.",
+      "highlights_zh": [
+        "循环双流共享主干+停止梯度侧向连接",
+        "27.91 dB PSNR，参数减少35.7%",
+        "可调推理深度降延迟，增强策略提效"
+      ],
+      "highlights_en": [
+        "Looped dual-stream shared backbone with stop-gradient laterals",
+        "27.91 dB PSNR with 35.7% fewer parameters",
+        "Adjustable inference depth cuts latency; boosts policy success"
+      ]
+    },
+    {
+      "id": "2611.41885",
+      "title": "Control Barrier Function Synthesis for Differential-Algebraic Systems",
+      "authors": [
+        "Hongchao Zhang",
+        "Mohamad H. Kazma",
+        "Ben Wooding",
+        "Meiyi Ma",
+        "Taylor T. Johnson",
+        "Ahmad F. Taha"
+      ],
+      "abstract": "Control barrier certificates (CBCs) have been extensively studied for ordinary differential equation (ODE) systems, but their synthesis for differential-algebraic equation (DAE) systems has remained an open problem. This paper presents the first CBC synthesis framework for DAE systems, addressing safety for both index-1 and higher-index systems. We transform DAE-CBF synthesis into ODE-CBF synthesis with additional compatibility constraints and develop an alternating synthesis framework. We propose an anchored sum-of-squares (SOS) formulation that guarantees geometric correctness on the constraint manifold by construction. This formulation reduces verification to feasibility certification and enables lifting back to the full DAE state space. The approach is validated on a 24-dimensional three-link manipulator, demonstrating safe operation under algebraic constraints.",
+      "published": "2026-11-30T18:52:54Z",
+      "primary_category": "eess.SY",
+      "categories": [
+        "eess.SY",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2611.41885",
+      "pdf_url": "https://arxiv.org/pdf/2611.41885",
+      "summary_zh": "控制屏障证书（CBC）在ODE系统上已被广泛研究，但其针对微分代数方程（DAE）系统的合成仍是未解问题。本文提出首个面向DAE系统的CBC合成框架，通过附加兼容性约束将DAE-CBF合成转化为ODE-CBF合成，并设计交替合成框架与锚定平方和（SOS）公式，在约束流形上按构造保证几何正确性。该方法在24维三连杆机械臂上验证了代数约束下的安全运行，将验证简化为可行性认证并可提升回完整DAE状态空间。",
+      "summary_en": "Control barrier certificates (CBCs) have been extensively studied for ODE systems, but their synthesis for differential-algebraic equation (DAE) systems has remained an open problem. This paper presents the first CBC synthesis framework for DAE systems, transforming DAE-CBF synthesis into ODE-CBF synthesis with additional compatibility constraints via an alternating synthesis framework and an anchored sum-of-squares formulation that guarantees geometric correctness on the constraint manifold by construction. The approach is validated on a 24-dimensional three-link manipulator, demonstrating safe operation under algebraic constraints while reducing verification to feasibility certification and enabling lifting back to the full DAE state space.",
+      "highlights_zh": [
+        "首个DAE系统CBC合成框架",
+        "24维三连杆机械臂安全验证",
+        "适用于指数1及高指数系统"
+      ]
+    }
+  ]
+}
