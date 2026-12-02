@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-02",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.02456",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "authors": [
+        "John Lau",
+        "Ziheng Tan",
+        "Chenyu Lu",
+        "Sing Wing Shu",
+        "Ben Fei",
+        "Qiushi Sun",
+        "Hao Zhu",
+        "Qifeng Chen"
+      ],
+      "abstract": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality. We will open-source the evaluation code soon. The benchmark dataset is available at https://huggingface.co/datasets/John1208/InSite-Bench.",
+      "published": "2026-12-01T18:59:57Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02456",
+      "pdf_url": "https://arxiv.org/pdf/2612.02456",
+      "summary_zh": "端到端评估将搜索代理的源发现与证据获取能力混在一起，导致源发现后的失败难以诊断。作者提出InSite-Bench，包含145个真实网站的802个任务，每个任务指定起始URL和站点内源边界，以单独考察站点内证据获取，并测量代表性LLM与代理框架的成功率、检查轨迹中的获取失败。结果显示代理能到达正确资源却未能查看回答问题所需的视图或时刻，表明证据选择与观察覆盖是改进搜索代理的实用目标，并需将获取行为与答案质量并列评估。",
+      "summary_en": "End-to-end evaluations conflate source discovery with evidence acquisition in search agents, making post-discovery failures hard to diagnose. We introduce InSite-Bench, with 802 tasks across 145 real-world websites, each specifying a starting URL and in-site source boundary to isolate evidence acquisition, and we measure task success across representative LLMs and agent harnesses while inspecting trajectories for acquisition failures. Agents often reach the right resource yet fail to inspect the views or moments needed to answer, identifying evidence selection and observation coverage as practical improvement targets and motivating evaluation of acquisition behavior alongside answer quality.",
+      "highlights_zh": [
+        "分离源发现与证据获取的站点内基准",
+        "代理到达正确资源仍漏看关键视图",
+        "指导搜索代理改进证据选择与覆盖"
+      ]
+    },
+    {
+      "id": "2612.02446",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "authors": [
+        "Xi Lin",
+        "Zhixu Li",
+        "Wenqian Zhang",
+        "Zhenghao Ni",
+        "Dayong Fang",
+        "Jiachen Li"
+      ],
+      "abstract": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness. However, even with oracle guidance throughout execution, some failures remain unresolved, suggesting that guidance alone cannot compensate for missing specific execution skills. WASD-Tune therefore additionally incorporates automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training and calibrates the applicability of runtime guidance, reaching a state-of-the-art 71.8% and exceeding naive post-training (50.1%). Real-robot experiments further demonstrate the effectiveness of the approach. Project website: https://wasd-tasl.github.io/ .",
+      "published": "2026-12-01T18:59:27Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02446",
+      "pdf_url": "https://arxiv.org/pdf/2612.02446",
+      "summary_zh": "通用智能体具备空间与任务推理能力但速度过慢，机器人基础模型（RFM）虽能按控制频率动作却在分布外状态下表现不佳，二者结合需要轻量级接口让智能体可靠地操控RFM。WASD通过选择性重写世界动作模型（WAM）所想象的未来来实现操控，提供无需重训的WASD-Zero与结合自动生成成功引导轨迹及少量技能数据后训练的WASD-Tune两个变体。在LIBERO-Recover上WASD-Zero将OpenWAM从52.2%提升至67.0%、Cosmos从42.7%提升至61.4%，WASD-Tune达到71.8%的最优水平并超越朴素后训练（50.1%），真实机器人实验也验证了有效性。",
+      "summary_en": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control, while robotic foundation models (RFMs) act at control rate yet struggle in out-of-distribution states, so combining them requires a lightweight interface for agents to reliably steer the RFM. WASD steers a World Action Model (WAM) by selectively rewriting its imagined future, with WASD-Zero requiring no retraining and WASD-Tune incorporating automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training. On LIBERO-Recover, WASD-Zero raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, while WASD-Tune reaches a state-of-the-art 71.8%, exceeding naive post-training (50.1%), with real-robot experiments further demonstrating effectiveness.",
+      "highlights_zh": [
+        "以重写想象未来实现智能体对WAM的轻量操控",
+        "LIBERO-Recover上达71.8%的最优恢复成功率",
+        "真实机器人有效，但引导无法弥补缺失技能"
+      ]
+    },
+    {
+      "id": "2612.02448",
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "authors": [
+        "Ruixiang Zhang"
+      ],
+      "abstract": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts (MoE) training without routing replay, yet token-level SC leaves substantial drift because each token also shifts that sequence ratio. We introduce sequence-level score centering (SeqSC), which cancels this drift for sequence-level RL by subtracting each token's expected weighted score. Replacing post-hoc bounds with optional stopping on a mean-one running ratio keeps those expected weights in closed form at every prefix, making centering exact for any policy and sampler. Applied to three sequence-level RL methods (Seq-TIS, GSPO, and TOPR), SeqSC trains Qwen3 models from 4B to 30B with zero collapses under quantized, noisy, and stale samplers. Across fifteen mismatch settings, it improves mean evaluation accuracy over SC by 14.6 points for Seq-TIS, 12.7 points for GSPO, and 6.6 points for TOPR. On Qwen3-30B-A3B without routing replay, SeqSC achieves the highest evaluation accuracy and reduces the training steps needed to match SC by roughly half at no extra per-step cost, enabling fast, stable MoE RL post-training.",
+      "published": "2026-12-01T18:59:31Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02448",
+      "pdf_url": "https://arxiv.org/pdf/2612.02448",
+      "summary_zh": "在语言模型强化学习中，rollout引擎与训练引擎的数值差异会使策略梯度产生漂移；token级score centering虽能抵消该漂移，但在序列级RL中因每个token还会影响整条序列的重要性比率而失效。本文提出序列级score centering（SeqSC），通过减去每个token的期望加权分数来精确抵消漂移，并用均值为一的运行比率上的可选停止替代事后截断，使任意策略与采样器下的中心化保持闭式精确。在Seq-TIS、GSPO和TOPR三种序列级RL方法上，SeqSC在15种失配设置下将平均评测准确率较SC分别提升14.6、12.7和6.6个百分点，并在Qwen3-30B-A3B无路由重放时以约一半训练步数达到同等效果且无额外单步开销。",
+      "summary_en": "Numerical differences between rollout and training engines introduce drift into policy gradients for language model reinforcement learning; token-level score centering cancels this drift at the token level but fails for sequence-level RL, where each token also shifts the whole-sequence importance ratio. We introduce sequence-level score centering (SeqSC), which subtracts each token's expected weighted score to cancel drift exactly, using optional stopping on a mean-one running ratio to keep expected weights in closed form at every prefix for any policy and sampler. Applied to Seq-TIS, GSPO, and TOPR, SeqSC trains Qwen3 models from 4B to 30B with zero collapses under quantized, noisy, and stale samplers, improving mean evaluation accuracy over SC by 14.6, 12.7, and 6.6 points across fifteen mismatch settings, and on Qwen3-30B-A3B without routing replay it halves the steps needed to match SC at no extra per-step cost.",
+      "highlights_zh": [
+        "序列级中心化精确抵消梯度漂移",
+        "15种失配设置最高提升14.6分",
+        "MoE RL训练步数减半且无额外开销"
+      ]
+    },
+    {
+      "id": "2612.02437",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "authors": [
+        "Caroline Choi",
+        "Neil Band",
+        "Nick Rui",
+        "Sandra Yang",
+        "Zeyneb Kaya",
+        "Ludwig Schmidt",
+        "Tengyu Ma"
+      ],
+      "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $37.1$-$69.1\\%$ of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
+      "published": "2026-12-01T18:58:55Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02437",
+      "pdf_url": "https://arxiv.org/pdf/2612.02437",
+      "summary_zh": "评估LLM在职业选择、商业策略等长期开放式决策上的表现十分困难，因为这类“模糊决策问题”的结果依赖复杂情境，难以用硬编码规则模拟。作者受兵棋推演启发，提出由领域专家提示的LLM裁判来预测决策后果，并构建了LLM-as-Environment框架及包含职业规划、创业、NFL主教练三个环境的FuzzyDecisionBench。实验显示最强模型仅弥合约37.1%-69.1%的效用差距，且倾向收敛于常规策略，表明该框架可低成本模拟模糊决策并用于预测长期影响与训练模型。",
+      "summary_en": "Evaluating how well LLMs make long-term, open-ended decisions is hard because such fuzzy decision problems depend on complex situational factors that cannot be captured by hard-coded rules. Inspired by wargames, the authors propose LLM umpires prompted by domain experts and introduce LLM-as-Environment, a framework with LLM-predicted state changes and open-ended action spaces, instantiated as FuzzyDecisionBench with Career Planning, Startup Founding, and NFL Head Coach environments. The strongest models close only 37.1-69.1% of the utility gap to an approximate oracle upper bound and tend to converge on conventional strategies, showing that such environments can cheaply simulate fuzzy decisions and help predict long-term effects and train models where real outcomes are delayed.",
+      "highlights_zh": [
+        "专家提示的LLM裁判模拟决策后果",
+        "最强模型仅弥合37.1%-69.1%效用差距",
+        "可低成本预测长期决策影响"
+      ],
+      "highlights_en": [
+        "Expert-prompted LLM umpires simulate outcomes",
+        "Best models close only 37.1-69.1% of gap",
+        "Cheap prediction of long-term decision effects"
+      ]
+    },
+    {
+      "id": "2612.02436",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "authors": [
+        "Luis Leal"
+      ],
+      "abstract": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The extension is credited with raising AIME 2024 accuracy of s1-32B from 50.0% to 56.7%. Prior work has already reported that most of the scaling comes from the cap and that forced extension is unreliable; we do not claim that as new. We measure how large the extension effect is and how much of what single runs show is noise, using about 410,000 generated answers from ten open models and a paired re-analysis of the s1 authors' released outputs. (i) With s1-32B on 150 competition problems and four runs, where each forcing level continues the same trace, four forced Waits change accuracy by +0.67 points (95% CI [-0.67, +2.00]) for 28% more thinking tokens: equivalent to zero within a pre-specified +/-5-point margin, and excluding a gain of the published size. (ii) On the same traces, cutting thinking at 2,000 tokens costs 10.8 points [7.3, 14.7]: the scaling curve is a truncation curve. (iii) In the authors' own files the headline gain is two problems of 30 (exact p=0.50), and none of 42 forcing comparisons is significant. (iv) Across six reasoning models at an 8,192-token budget the effect is small and positive (+1.24 points [+0.62, +1.89]), comes from two models, and changes sign with how capped traces are scored. (v) Identical greedy requests flip the grade of 3-7% of reasoning-model answers, and a simulated 30-problem study reports a gain of at least 6.7 points 6% of the time with paired traces and 23% with separate runs when the true effect is +0.67. Forcing fails clearly in one case, a small distilled model driven to loop until the cap; elsewhere it mostly does little, at a cost. Our pipeline does not reproduce the published s1-32B baseline, a limit we discuss.",
+      "published": "2026-12-01T18:58:48Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02436",
+      "pdf_url": "https://arxiv.org/pdf/2612.02436",
+      "summary_zh": "预算强制被s1用来通过token上限和强制追加“Wait”来扩展推理，后者被归功于将s1-32B在AIME 2024上的准确率从50.0%提升到56.7%。作者用约41万条生成答案（十个开源模型）及对s1作者发布输出的配对再分析，量化强制扩展效应的大小与单次运行的噪声占比。结果显示四次强制Wait仅带来+0.67分（95% CI [-0.67, +2.00]）而思考token增加28%，在预设±5分界内等价于零且排除已发表增益，截断到2000 token反而损失10.8分，说明扩展效应甚微且多为噪声。",
+      "summary_en": "Budget forcing in s1 controls reasoning via a token cap and by suppressing the end-of-thinking delimiter and appending \"Wait\", with the extension credited for raising s1-32B's AIME 2024 accuracy from 50.0% to 56.7%. Using about 410,000 generated answers from ten open models plus a paired re-analysis of the s1 authors' released outputs, the authors quantify the size of the extension effect and how much of single-run results is noise. Four forced Waits change accuracy by only +0.67 points (95% CI [-0.67, +2.00]) for 28% more thinking tokens, equivalent to zero within a pre-specified ±5-point margin and excluding the published gain, while cutting thinking at 2,000 tokens costs 10.8 points, indicating the scaling curve is largely a truncation curve and forced extension adds little beyond the cap and run-to-run noise.",
+      "highlights_zh": [
+        "配对再分析量化强制Wait的真实效应",
+        "四次Wait仅+0.67分、token增28%",
+        "扩展效应甚微且受运行噪声主导"
+      ],
+      "highlights_en": [
+        "Paired re-analysis quantifies forced-Wait effect",
+        "Four Waits: +0.67 points for 28% more tokens",
+        "Extension adds little beyond cap and noise"
+      ]
+    },
+    {
+      "id": "2612.02432",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "authors": [
+        "Yanqing Liu",
+        "Letian Zhang",
+        "Huaxiu Yao",
+        "Zeyu Zheng",
+        "Yuyin Zhou",
+        "Cihang Xie"
+      ],
+      "abstract": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.",
+      "published": "2026-12-01T18:58:11Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02432",
+      "pdf_url": "https://arxiv.org/pdf/2612.02432",
+      "summary_zh": "现有多模态嵌入模型多由工业界以专有API或仅开放权重形式提供，缺乏完整的后训练数据、配方与代码。OpenEmbed基于Qwen3.5骨干，在122个数据集（5100万查询-目标对）上采用对比学习与解耦蒸馏两阶段配方，构建了0.8B-9B全开放多模态嵌入模型族。在MMEB-V2上9B模型图像任务得81.1（grounding达97.6）、视觉文档任务得82.4，2B模型较VLM2Vec-V2提升14/11分，并开源数据、代码与权重以支持可复现研究。",
+      "summary_en": "Leading multimodal embedding models are offered only via proprietary APIs or open weights without full post-training data, recipes, and code. OpenEmbed builds a 0.8B-9B model family on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs) using a two-stage recipe of contrastive learning and decoupled distillation. It matches or approaches industry leaders on MMEB-V2 (81.1 on 36 image tasks with 97.6 grounding, 82.4 on 24 visual-document tasks at 9B), surpasses VLM2Vec-V2 by 14/11 points at 2B, and releases data, code, and weights for reproducible research.",
+      "highlights_zh": [
+        "全开放后训练数据、配方与代码",
+        "9B图像81.1、文档82.4，grounding 97.6",
+        "2B超VLM2Vec-V2达14/11分"
+      ]
+    },
+    {
+      "id": "2612.02457",
+      "title": "MARS: Segment Anything via Correspondence Matching",
+      "authors": [
+        "Yufei Deng",
+        "Youmin Zhang",
+        "Junchao Yuan",
+        "Chenyang Fu",
+        "Yuchen Wan",
+        "Rong Xiao",
+        "Fabio Tosi",
+        "Matteo Poggi"
+      ],
+      "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT head decodes the mask. Trained on MARSET, a new dataset of high-resolution renders with pixel-accurate masks, MARS outperforms SAM and HQ-SAM in most settings, keeps improving as prompts are added, and transfers to specialized domains and one-shot segmentation.",
+      "published": "2026-12-01T18:59:58Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02457",
+      "pdf_url": "https://arxiv.org/pdf/2612.02457",
+      "summary_zh": "可提示分割只告诉模型目标在哪里，却不告诉它目标长什么样，因此即使点提示正确，也可能泄漏到背景或产生空洞。作者将任务重新定义为对应匹配，提出MARS：每个正点变为视觉提示，将其位置与该处采样的图像特征配对，由ViT将提示与整幅图像匹配，再由DPT头解码掩码，并在新数据集MARSET上训练。MARS在多数设置下优于SAM和HQ-SAM，随提示增加持续提升，并可迁移到专业领域和单样本分割。",
+      "summary_en": "Promptable segmentation only tells a model where the target is, not what it looks like, so even correct point prompts can leak into background or leave holes. The authors recast the task as correspondence matching and introduce MARS, where each positive point becomes a visual prompt pairing its position with the image feature sampled there, a ViT matches these prompts against the whole image, and a DPT head decodes the mask, trained on the new MARSET dataset. MARS outperforms SAM and HQ-SAM in most settings, keeps improving as prompts are added, and transfers to specialized domains and one-shot segmentation.",
+      "highlights_zh": [
+        "点提示转为位置+特征对应匹配",
+        "多数设置下优于SAM与HQ-SAM",
+        "可迁移至专业领域与单样本分割"
+      ]
+    },
+    {
+      "id": "2612.02454",
+      "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+      "authors": [
+        "Runyi Yang",
+        "Mengjiao Ma",
+        "Letian Shi",
+        "Deheng Zhang",
+        "Kanzhi Wu",
+        "Lei Sun",
+        "Luc Van Gool",
+        "Ajad Chhatkuli",
+        "Danda Pani Paudel"
+      ],
+      "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative architecture. We thus construct the GaussianVAE with a hierarchical adaptive decoder that can produce varying number of Gaussian primitives in hierarchically decoded cells. Consequently, the number of latents remains limited, and generation becomes tractable with a single flow transformer. Despite this simple design, we enable several generative applications with improved performance and a large speedup. On a corpus of more than 7,000 indoor scenes, GaussianDiT improves geometric coverage from 40.6% to 64.1% over the autoregressive baseline and yields better completions. Compared to the state-of-the-art GaussianGPT, sampling a scene takes roughly two seconds, which is 458x faster.",
+      "published": "2026-12-01T18:59:51Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02454",
+      "pdf_url": "https://arxiv.org/pdf/2612.02454",
+      "summary_zh": "现有结构化潜扩散方法能高质量生成单个3D物体高斯，但场景级生成在范围和保真度上仍受限。本文提出GaussianDiT，借助预训练3DGS基础模型学习紧凑结构化全场景高斯编码器，构建带分层自适应解码器的GaussianVAE，并用单个流变换器实现高效场景生成。在7000多个室内场景上，几何覆盖率从40.6%提升至64.1%，采样约2秒，比GaussianGPT快458倍。",
+      "summary_en": "Structured latent diffusion can generate high-fidelity single-object 3D Gaussians, but practical scene-level generation remains limited in scope and fidelity. We present GaussianDiT, which learns a compact structured full-scene Gaussian encoder from a pretrained 3DGS foundation model, builds a GaussianVAE with a hierarchical adaptive decoder, and enables tractable generation with a single flow transformer. On over 7,000 indoor scenes, it improves geometric coverage from 40.6% to 64.1% over the autoregressive baseline and samples a scene in about two seconds, 458x faster than GaussianGPT.",
+      "highlights_zh": [
+        "分层自适应解码的GaussianVAE",
+        "覆盖率40.6%升至64.1%",
+        "采样2秒，快458倍"
+      ]
+    },
+    {
+      "id": "2612.02438",
+      "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+      "authors": [
+        "Like Liu",
+        "Shriram Damodaran",
+        "Soumyaratna Debnath",
+        "Jiayi Sun",
+        "Lin Wang"
+      ],
+      "abstract": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction datasets focus on odor classification or retrieval, and multimodal benchmarks omit olfaction. To this end, we introduce SniffQA, to our knowledge the first benchmark for vision-olfaction-language (VOL) question answering, with 30K questions across 16 tasks on 4,596 images, each assigned real e-nose recordings of 111 food-odor mixtures. We fix the smell of each image before writing its questions, which controls which sources are hidden and makes both vision and olfaction necessary. We further provide challenging evaluation settings, including held-out mixtures and a corruption set (e.g., darkness, haze, and occlusion), with human review and refinement. Based on SniffQA, we propose a novel bio-inspired approach, SniffTrace, for the perception bottleneck: existing e-nose encoders identify the exact odorants of fewer than 7% of sniffs from unseen mixtures. It builds on a key observation: the odorants of an ambiguous sniff can be inferred from the other sniffs of its food batch. Odor Belief Field (OBF) first pools unlabeled sniffs that share an odorant set with a hierarchical Dirichlet model and identifies each group from its images; a familiarity gate separates known from new batches, and an associative context captures cross-batch relations. Cortical Olfactory Reasoning (COR) then answers from the odor belief, its uncertainty, and the image. Extensive experiments show that SniffTrace achieves 86.3% accuracy with Qwen3.5-4B, 12.1 points above the best per-question model, and 76.0% on unseen mixtures, 15.2 points above the strongest baseline. Project page: https://empactlab.github.io/SniffQA/",
+      "published": "2026-12-01T18:59:02Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02438",
+      "pdf_url": "https://arxiv.org/pdf/2612.02438",
+      "summary_zh": "现有嗅觉数据集只做气味分类或检索，多模态基准又缺少嗅觉，因此缺乏视觉-嗅觉-语言推理的评测基准。作者提出SniffQA基准（含30K问题、16项任务、4,596张图像及111种食物气味混合物的真实电子鼻记录），并提出仿生方法SniffTrace，用气味信念场（OBF）从同批次未标注嗅探中推断模糊气味来源，再用皮层嗅觉推理（COR）结合图像作答。实验显示SniffTrace在Qwen3.5-4B上达到86.3%准确率，比最佳逐题模型高12.1个百分点，在未见混合物上达76.0%，高最强基线15.2个百分点。",
+      "summary_en": "Existing olfaction datasets only cover odor classification or retrieval, and multimodal benchmarks omit smell, leaving no benchmark for vision-olfaction-language reasoning. The authors introduce SniffQA, the first VOL question-answering benchmark with 30K questions over 16 tasks on 4,596 images paired with real e-nose recordings of 111 food-odor mixtures, and propose SniffTrace, a bio-inspired method whose Odor Belief Field infers ambiguous odorants from unlabeled sniffs of the same food batch and whose Cortical Olfactory Reasoning answers using odor belief, uncertainty, and image. SniffTrace reaches 86.3% accuracy with Qwen3.5-4B, 12.1 points above the best per-question model, and 76.0% on unseen mixtures, 15.2 points above the strongest baseline.",
+      "highlights_zh": [
+        "首个视觉-嗅觉-语言问答基准SniffQA",
+        "86.3%准确率，超最佳模型12.1点",
+        "可用于电子鼻多模态推理评测"
+      ]
+    },
+    {
+      "id": "2612.02433",
+      "title": "Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation",
+      "authors": [
+        "Daniel Ekpo",
+        "Pranav Puranik",
+        "Prateksha Udhayanan",
+        "Anubhav Gupta",
+        "Pulkit Kumar",
+        "Abhinav Shrivastava"
+      ],
+      "abstract": "Imitation learning has enabled robot policies to perform diverse manipulation tasks from expert demonstrations. However, long-horizon tasks remain challenging because the policy must track task progress and reground the relevant objects as their roles change across stages. We introduce Relate2Act, a relationship-conditioned policy that explicitly predicts the active command and its source and destination objects. A relationship encoder estimates whether commanded relations hold and uses these estimates to track task progress and update object grounding during execution. The selected objects' geometry and requested relation then condition a diffusion action decoder. This enables sequential execution and generalization to novel combinations of familiar objects and relations. We introduce RoboCasa-Relations to evaluate these capabilities. Relate2Act achieves 78.9% full-task success vs. 46.0% for 3D Diffuser Actor (3DDA). With simulator points, novel-combination success reaches 47.4% vs. 12.1% for 3DDA. On real-world tasks, Relate2Act achieves 81.0% success vs. 70.0% for 3DDA.",
+      "published": "2026-12-01T18:58:24Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.02433",
+      "pdf_url": "https://arxiv.org/pdf/2612.02433",
+      "summary_zh": "长程操作任务因物体角色随阶段变化而难以跟踪进度和重新定位，模仿学习策略在此表现不佳。Relate2Act提出关系条件策略，显式预测活动指令及其源/目标物体，用关系编码器估计指令关系是否成立以跟踪进度并更新物体定位，再以物体几何和请求关系条件化扩散动作解码器。在RoboCasa-Relations上全任务成功率达78.9%（3DDA为46.0%），新组合泛化47.4%对12.1%，真实任务81.0%对70.0%，显著提升长程操作与组合泛化能力。",
+      "summary_en": "Long-horizon manipulation remains challenging for imitation learning because policies must track task progress and reground objects whose roles change across stages. Relate2Act introduces a relationship-conditioned policy that explicitly predicts the active command and its source and destination objects, using a relationship encoder to estimate whether commanded relations hold for progress tracking and regrounding, then conditioning a diffusion action decoder on the selected objects' geometry and requested relation. On RoboCasa-Relations it achieves 78.9% full-task success vs. 46.0% for 3DDA, 47.4% vs. 12.1% on novel combinations with simulator points, and 81.0% vs. 70.0% on real-world tasks, substantially improving long-horizon execution and compositional generalization.",
+      "highlights_zh": [
+        "关系编码器显式跟踪任务进度与物体重定位",
+        "全任务成功率78.9%，远超3DDA的46.0%",
+        "提升组合泛化，但依赖关系与物体先验"
+      ]
+    }
+  ]
+}
