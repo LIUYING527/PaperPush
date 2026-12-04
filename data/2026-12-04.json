@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-04",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.04951",
+      "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+      "authors": [
+        " Tuyen",
+        " Tran",
+        "Raffay Hamid"
+      ],
+      "abstract": "LLM-driven program search has produced strong scientific and engineering results. Its outcome depends on three inputs, the model that proposes changes, the search method that selects parents, and the compute budget. Earlier works mostly vary one input at a time and use different computational cost units, tasks and scoring, so they cannot show how to divide a budget among them. We present, to our knowledge, the most thorough controlled evaluation of all three, spanning 20 tasks in six domains, seven search methods (three open evolutionary systems, four simple controls) and nine models from three families, all scored in one shared environment. Half the tasks, including popular ones, are too saturated to rank methods. On the rest, three findings emerge. First, the computational cost unit decides which method leads. Per attempt, an evolutionary system ranks first for Codex and Qwen, but these systems use up to 4.3 times the median net tokens. At equal computational cost, no evolutionary system is clearly better than Greedy and Parallel Greedy Search, two controls that build on the best program. Second, a stronger model achieves more than a better search method for Claude and Qwen, and about as much for Codex. Third, a larger compute budget gives diminishing returns. With Sonnet on three tasks, going from 1,000 to 3,000 attempts tripled the computational cost with no clear improvement. We propose Strong-First Parallel Greedy Search (SFPG), which hands each chain from a strong model to a computationally cheaper one. On held-out tasks it matches the quality of Parallel Greedy Search and the open systems at 0.16-0.70 times their computational cost in token rate units. Our evaluation protocol and its results give practitioners an order of priority (model first, a simple greedy loop second, compute budget last) and the research community a more principled basis for comparing new approaches.",
+      "published": "2026-12-03T04:18:09Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04951",
+      "pdf_url": "https://arxiv.org/pdf/2612.04951",
+      "summary_zh": "LLM驱动的程序搜索效果取决于模型、搜索方法和计算预算三个输入，但已有工作多只改变单一变量且成本单位不统一，无法指导预算分配。本文在统一环境中对20个任务、7种搜索方法和9个模型进行受控评估，并提出Strong-First Parallel Greedy Search（SFPG），将强模型生成的链交给更便宜的模型继续搜索。结果表明成本单位决定方法排名，等成本下进化系统并不优于简单贪心控制，更强模型比更好搜索方法收益更大，预算增加回报递减；SFPG在保持质量的同时仅需0.16-0.70倍成本，给出“模型优先、简单贪心次之、预算最后”的实践优先级。",
+      "summary_en": "The outcome of LLM-driven program search depends on three inputs—the proposing model, the search method, and the compute budget—yet prior work mostly varies one at a time with inconsistent cost units, leaving budget allocation unclear. We present a controlled evaluation across 20 tasks in six domains, seven search methods, and nine models in one shared environment, and propose Strong-First Parallel Greedy Search (SFPG), which hands chains from a strong model to a cheaper one. We find that the cost unit determines which method leads, no evolutionary system clearly beats simple greedy controls at equal cost, a stronger model helps more than a better search method, and extra budget yields diminishing returns; SFPG matches quality at 0.16-0.70x the cost, supporting a priority order of model first, simple greedy loop second, and compute budget last.",
+      "highlights_zh": [
+        "统一环境控制评估模型、方法与预算",
+        "SFPG以0.16-0.70倍成本匹配质量",
+        "模型优先、贪心次之、预算最后"
+      ],
+      "highlights_en": [
+        "Controlled unified evaluation of model, method, budget",
+        "SFPG matches quality at 0.16-0.70x cost",
+        "Model first, greedy loop second, budget last"
+      ]
+    },
+    {
+      "id": "2612.04946",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "authors": [
+        "Qingyao Li",
+        "Xinyi Dai",
+        "Di Yin",
+        "Xing Sun",
+        "Weiwen Liu",
+        "Weinan Zhang",
+        "Yong Yu"
+      ],
+      "abstract": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world models for coding agents should forecast the state of the product these agents build: whether the code passes official tests and how the rendered program behaves. We propose PreVision, a training approach that internalizes product-level world modeling to guide action selection. By writing verified product forecasts into the agent's reasoning at key decision points during training, PreVision teaches the agent to anticipate outcomes and act on its own predictions. On ProWM-Bench, which evaluates agent and world-model ability on the same real repository tasks, PreVision improves trial-level task success over agent-only training by 10.4 percentage points on SWE-MM and 7.7 points on SWE-rebench V2 + ScaleSWE, while also improving product-level prediction. These results show that learning to forecast product outcomes within the agent's reasoning translates world-model capability into better task completion.",
+      "published": "2026-12-03T04:12:17Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04946",
+      "pdf_url": "https://arxiv.org/pdf/2612.04946",
+      "summary_zh": "现有LLM智能体的世界模型多预测下一观测，但编码智能体的观测无法反映程序行为的实质变化（如编辑确认与测试结果脱节）。作者提出PreVision，将产品级世界建模内化到智能体推理中，在训练关键决策点写入经核验的产品预测，使智能体学会预判结果并据此行动。在ProWM-Bench上，PreVision相比仅训练智能体在SWE-MM上提升10.4个百分点、在SWE-rebench V2 + ScaleSWE上提升7.7个百分点，并改善产品级预测，表明在推理中学习预测产品结果可将世界模型能力转化为更好的任务完成。",
+      "summary_en": "Existing LLM agent world models mostly predict the next observation, but for coding agents observations fail to reflect meaningful changes in program behavior, such as edit confirmations that do not distinguish bug fixes and local tests that disagree with official outcomes. The authors propose PreVision, which internalizes product-level world modeling into the agent's reasoning by writing verified product forecasts at key decision points during training, teaching the agent to anticipate outcomes and act on its own predictions. On ProWM-Bench, PreVision improves trial-level task success over agent-only training by 10.4 percentage points on SWE-MM and 7.7 points on SWE-rebench V2 + ScaleSWE while also improving product-level prediction, showing that learning to forecast product outcomes within reasoning translates world-model capability into better task completion.",
+      "highlights_zh": [
+        "产品级世界模型替代观测预测",
+        "SWE-MM提升10.4个百分点",
+        "适用于编码智能体规划训练"
+      ]
+    },
+    {
+      "id": "2612.04953",
+      "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
+      "authors": [
+        "Kin Chit Chao",
+        "Shu Jui Chang",
+        "Di Wu"
+      ],
+      "abstract": "Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, but running these models at every control step repeats work whose results are often still valid. This survey examines system-level approaches to reducing this redundancy through three complementary dimensions: scheduling, which determines when expensive inference is invoked; reuse, which retains previously computed results across the perception-to-action pipeline; and execution, which determines how the remaining computations are performed, where they run, and which results the controller must wait for. We classify scheduling methods by their invocation signals, reuse methods by the representations they retain, and execution methods by how they organize computation, overlap inference with action, and distribute work across devices. Across these dimensions, we analyze design assumptions, computational trade-offs, and reported effects on latency and task performance. Our review highlights that reducing computation or action waiting can leave the controller acting on older information, with consequences that depend on task dynamics and when updated actions take effect. Reported efficiency gains also depend on model architecture, hardware, and evaluation metrics, limiting direct comparisons across studies. We outline research directions in freshness-aware scheduling, coordinated reuse, adaptive execution under variable delays, and system-level evaluation of closed-loop responsiveness.",
+      "published": "2026-12-03T04:21:15Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04953",
+      "pdf_url": "https://arxiv.org/pdf/2612.04953",
+      "summary_zh": "自主机器人依赖视觉-语言及视觉-语言-动作模型进行感知与推理，但在每个控制步重复运行这些模型会重复大量仍然有效的工作。该综述从调度（何时调用昂贵推理）、复用（跨感知到动作流水线保留已计算结果）和执行（如何执行剩余计算、在何处运行、控制器需等待哪些结果）三个互补维度系统梳理系统级去冗余方法，并按调用信号、保留表示和执行组织方式进行分类，分析设计假设、计算权衡及对延迟和任务性能的影响。文章指出减少计算或动作等待可能使控制器基于过时信息行动，其后果取决于任务动态和更新动作生效时机，效率提升也受模型架构、硬件和评测指标影响而难以直接比较，并展望了新鲜度感知调度、协同复用、可变延迟下自适应执行和闭环响应性系统级评测等研究方向。",
+      "summary_en": "Autonomous robots increasingly rely on vision-language and vision-language-action models for perception and reasoning, yet running these models at every control step repeats work whose results are often still valid. This survey examines system-level approaches to reducing this redundancy along three complementary dimensions—scheduling (when expensive inference is invoked), reuse (retaining previously computed results across the perception-to-action pipeline), and execution (how remaining computations are performed, where they run, and which results the controller must wait for)—classifying methods by invocation signals, retained representations, and computation organization, and analyzing design assumptions, computational trade-offs, and reported effects on latency and task performance. The review highlights that reducing computation or action waiting can leave the controller acting on older information with consequences depending on task dynamics and when updated actions take effect, that reported efficiency gains depend on model architecture, hardware, and evaluation metrics, limiting direct cross-study comparison, and outlines directions in freshness-aware scheduling, coordinated reuse, adaptive execution under variable delays, and system-level evaluation of closed-loop responsiveness.",
+      "highlights_zh": [
+        "调度-复用-执行三维度系统级去冗余",
+        "效率提升受架构硬件指标制约难直接比较",
+        "需警惕过时信息影响闭环响应性"
+      ]
+    },
+    {
+      "id": "2612.04948",
+      "title": "QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams",
+      "authors": [
+        "Arsh Verma",
+        "Tejus Gupta",
+        "Jeff Schneider"
+      ],
+      "abstract": "Robot teams searching large outdoor areas must make online decisions about where each robot should sense next, with the goal of locating all objects in as little time as possible. Searching efficiently requires the robots to spread across different regions and to weigh long-term benefit over immediate gain, for example clearing a small unsearched area nearby before departing for a distant part of the map. Each decision commits a robot to a multi-step route, and poor waypoint choices waste budget: a robot revisits ground that it or a teammate has already searched, or heads early for a remote region, spending travel on the way and leaving nearby gaps that cost a return trip and erode overall coverage. We present QUEST, a decentralized graph Q-learning framework in which each robot makes independent, asynchronous decisions based on the shared belief about the environment, its remaining budget, and information about its teammates' positions and chosen routes, if available. QUEST learns the long-term value of each waypoint choice with graph-attention Q-networks trained on a standard Bellman objective, and one interface serves single robots, homogeneous teams, and heterogeneous UAV-UGV teams. In simulation, our results show that its advantage over baselines grows as more robots contribute to searching the same unsearched ground. With four ground robots it reaches an F-score of 0.910, versus 0.875 for the strongest learned baseline over 1,000 episodes. This widening lead remains consistent across three independent training seeds and persists under communication outages and robot failures never seen in training. We further show that the same formulation supports a single heterogeneous policy that transfers to team compositions it never trained on, finding objects earlier with 10% less travel and 12% less redundant coverage.",
+      "published": "2026-12-03T04:14:36Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04948",
+      "pdf_url": "https://arxiv.org/pdf/2612.04948",
+      "summary_zh": "机器人团队在大型户外区域搜索时需在线决定各机器人下一步的感知位置，但每个决策会锁定多步路径，选点不当会造成重复搜索或往返浪费。QUEST提出一种去中心化图Q学习框架，各机器人基于共享环境信念、剩余预算和队友位置/路线异步独立决策，用图注意力Q网络和标准贝尔曼目标学习航点的长期价值，并统一支持单机器人、同构团队和异构UAV-UGV团队。仿真中四台地面机器人达到0.910的F-score（最强学习基线0.875），优势随机器人数量增加而扩大，且在通信中断与训练中未见过的机器人故障下保持稳定，同一异构策略还能零样本迁移到未训练过的团队组成，提前发现目标并减少10%行程和12%冗余覆盖。",
+      "summary_en": "Robot teams searching large outdoor areas must decide online where each robot senses next, but each choice commits a robot to a multi-step route, so poor waypoints cause revisits or costly return trips. QUEST is a decentralized graph Q-learning framework in which robots make independent asynchronous decisions from a shared belief, remaining budget, and teammate positions/routes, learning long-term waypoint value with graph-attention Q-networks trained on a standard Bellman objective and supporting single robots, homogeneous teams, and heterogeneous UAV-UGV teams. In simulation, four ground robots reach an F-score of 0.910 versus 0.875 for the strongest learned baseline, with the lead widening as more robots share the search and persisting under communication outages and unseen robot failures; one heterogeneous policy also transfers to untrained team compositions, finding objects earlier with 10% less travel and 12% less redundant coverage.",
+      "highlights_zh": [
+        "图注意力Q学习统一单机与异构团队",
+        "四机器人F-score 0.910超基线0.875",
+        "迁移新编队省10%行程、减12%冗余"
+      ],
+      "highlights_en": [
+        "Graph-attention Q-learning unifies single robots and heterogeneous teams",
+        "Four ground robots reach F-score 0.910 vs 0.875 baseline",
+        "Transfers to unseen teams with 10% less travel, 12% less redundancy"
+      ]
+    },
+    {
+      "id": "2612.04941",
+      "title": "NaijaWeb: Advancing Pretraining for Low-Resource Nigerian Languages with a Quality-Filtered Web Corpus",
+      "authors": [
+        "Ruggero Marino Lazzaroni",
+        "Olaniyi Moluga",
+        "Jana Lasser"
+      ],
+      "abstract": "To advance pretraining for low-resource languages, we construct NaijaWeb, a filtered and cleaned corpus of 527.4M tokens (856,317 documents) in Hausa, Igbo and Yorùbá. We process Common Crawl snapshots from 2024 to 2026, filter and deduplicate them, and remove machine-translated localisation sites, which we screen manually. Next, we recruit native-speaker annotators to label documents as keep or drop, and train a classifier on these labels to select high-quality documents. To test this selection, we pretrain a small language model on it and on a random sample of the same size from the deduplicated pool, and compare the loss on held-out sets in the three languages: our selection has lower loss after one epoch and is on par after ten. We then expand the corpus by adding a re-crawl of news and community sites and the FineWeb-2 documents in these languages, from crawls up to 2024, that are not already in our pool, and pass all of them through the classifier. In our evaluation, where a 134.1M-parameter model is pretrained for ten epochs on each corpus, holding the token budget constant, NaijaWeb reaches the lowest mean held-out loss of the six corpora, ahead of WURA, FineWeb-2, MADLAD-400 (noisy and clean) and HPLT 2.0. By token count, it is also the largest in total of the filtered corpora we compare.",
+      "published": "2026-12-03T04:04:09Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04941",
+      "pdf_url": "https://arxiv.org/pdf/2612.04941",
+      "summary_zh": "低资源语言（豪萨语、伊博语、约鲁巴语）缺乏高质量预训练语料。作者构建NaijaWeb：处理2024–2026年Common Crawl快照，过滤去重、人工筛查剔除机器翻译本地化站点，由母语者标注keep/drop并训练分类器筛选高质量文档，再补充新闻与社区站点重爬及FineWeb-2文档。在固定token预算下，134.1M参数模型训练十轮后NaijaWeb取得六个语料中最低平均留出损失，优于WURA、FineWeb-2、MADLAD-400和HPLT 2.0，且为对比过滤语料中总量最大者。",
+      "summary_en": "Pretraining for low-resource Nigerian languages is hampered by scarce, noisy web data. The authors build NaijaWeb, a 527.4M-token corpus in Hausa, Igbo and Yorùbá, by filtering and deduplicating 2024–2026 Common Crawl snapshots, manually screening out machine-translated localisation sites, training a keep/drop classifier on native-speaker annotations, and augmenting with news/community re-crawls and FineWeb-2 documents. With a 134.1M-parameter model trained for ten epochs at a fixed token budget, NaijaWeb achieves the lowest mean held-out loss among six corpora, beating WURA, FineWeb-2, MADLAD-400 and HPLT 2.0, while being the largest of the filtered corpora compared.",
+      "highlights_zh": [
+        "母语者标注训练分类器筛高质量文档",
+        "六语料中留出损失最低且规模最大",
+        "可用于低资源语言预训练，依赖人工标注"
+      ]
+    },
+    {
+      "id": "2612.04920",
+      "title": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation",
+      "authors": [
+        "Ruijie Wang",
+        "Bowen Fan",
+        "Tarcisio Mendes de Farias",
+        "Ana-Claudia Sima",
+        "Michael Krauthammer"
+      ],
+      "abstract": "On-policy self-distillation (OPSD) has recently emerged as a popular post-training method for large language models (LLMs). However, when applied directly to thinking models with long chain-of-thought reasoning, it exhibits several critical issues, particularly performance degradation, reference hallucination, and suppressed reconsideration. We identify an activation offset in the OPSD-trained student whose removal mitigates these issues, and show how to measure it: when the student and its original base model are run on a small set of shared prefixes, each consisting of a held-out question followed by a pre-written answer, their averaged residual streams over a fixed token span differ mainly by one common offset vector per layer that is independent of the question. We propose recentering, a simple training-free correction that subtracts this offset at inference, which effectively reverses the performance degradation and curbs reference hallucination and suppressed reconsideration. In experiments on Qwen3 (1.7B, 4B, 8B) and OLMo 3 (7B), recentering recovered the accuracy lost at the full generation budget and retained 58% to 95% of OPSD's accuracy gain at a short budget. Also, on the Qwen3 models, it reduced reference hallucination by 56% to 75% and restored 35% to 63% of the suppressed reconsideration.",
+      "published": "2026-12-03T03:48:33Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04920",
+      "pdf_url": "https://arxiv.org/pdf/2612.04920",
+      "summary_zh": "将on-policy自蒸馏（OPSD）直接用于长思维链推理模型时，会出现性能下降、引用幻觉和反思受抑等问题。作者发现OPSD训练后的学生模型存在逐层的激活偏移，并提出无需训练的“重定心”方法，在推理时减去该偏移。在Qwen3和OLMo 3上，该方法恢复了完整生成预算下损失的准确率，保留58%至95%的OPSD增益，并将引用幻觉降低56%至75%、恢复35%至63%的反思能力。",
+      "summary_en": "Applying on-policy self-distillation (OPSD) directly to long chain-of-thought thinking models causes performance degradation, reference hallucination, and suppressed reconsideration. The authors identify a per-layer activation offset in the OPSD-trained student and propose recentering, a training-free inference-time correction that subtracts this offset. On Qwen3 and OLMo 3, recentering recovers accuracy lost at the full generation budget, retains 58% to 95% of OPSD's gain at a short budget, reduces reference hallucination by 56% to 75%, and restores 35% to 63% of suppressed reconsideration.",
+      "highlights_zh": [
+        "发现OPSD学生模型存在逐层激活偏移",
+        "短预算下保留58%至95%的OPSD增益",
+        "推理时校正，无需额外训练成本"
+      ]
+    },
+    {
+      "id": "2612.04959",
+      "title": "What to Cache for Consistent Autoregressive Video Generation",
+      "authors": [
+        "Yishan Huang",
+        "Xiaoxi Liang",
+        "Haonan An",
+        "Jiasheng Zhang",
+        "Renlong Chen"
+      ],
+      "abstract": "In autoregressive video generation, the historical key-value (KV) cache is crucial for long-term visual consistency, yet GPU memory and real-time constraints require it to remain bounded. Between the initial sink and recent window lies middle KV, which spans most of the history during long rollouts yet remains poorly understood, and is typically discarded or selected using online attention or similarity. Through extensive empirical analysis across diverse video generation backbones, we establish that retaining middle KV causally improves long-range consistency and reveal two key findings. (1) Attention to middle KV is broadly distributed rather than concentrated on specific historical frames or prompt-transition boundaries. (2) Middle KV serves as a continuous visual reference whose cached errors also propagate to later frames, so selecting history by similarity to the latest generated state risks reinforcing accumulated visual drift. Based on these findings, we propose SedimentKV, a training-free, content-agnostic KV-cache policy. SedimentKV maintains a bounded KV cache online during unknown-length video rollouts, preserving broad coverage of middle history while favoring earlier visual references with less accumulated drift. Extensive image-to-video and text-to-video evaluations up to 240 seconds across diverse backbones show that SedimentKV consistently improves long-horizon visual consistency while preserving visual quality, motion smoothness, and instruction following.",
+      "published": "2026-12-03T04:27:14Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04959",
+      "pdf_url": "https://arxiv.org/pdf/2612.04959",
+      "summary_zh": "自回归视频生成中，历史KV缓存对长期视觉一致性至关重要，但受显存和实时性约束必须保持有界，而位于初始sink和近期窗口之间的中间KV在长序列中覆盖大部分历史却常被丢弃或按在线注意力/相似度选择。作者通过多骨干实证分析发现，对中间KV的注意力广泛分布而非集中于特定帧或提示转换边界，且中间KV作为连续视觉参考其缓存误差会传播到后续帧，据此提出免训练、内容无关的SedimentKV缓存策略，在线保持有界缓存并广泛覆盖中间历史、优先保留累积漂移较少的早期参考。在多种骨干上长达240秒的图像到视频和文本到视频评测中，SedimentKV持续提升长时程视觉一致性，同时保持视觉质量、运动平滑度和指令遵循能力。",
+      "summary_en": "In autoregressive video generation, historical key-value (KV) caches are crucial for long-term visual consistency but must remain bounded due to GPU memory and real-time constraints; the middle KV between the initial sink and recent window spans most of the history in long rollouts yet is poorly understood and typically discarded or selected via online attention or similarity. Through extensive empirical analysis across diverse video generation backbones, the authors show that retaining middle KV causally improves long-range consistency, find that attention to middle KV is broadly distributed and that middle KV acts as a continuous visual reference whose cached errors propagate to later frames, and propose SedimentKV, a training-free, content-agnostic KV-cache policy that maintains a bounded cache online while preserving broad coverage of middle history and favoring earlier references with less accumulated drift. Evaluations on image-to-video and text-to-video up to 240 seconds across diverse backbones show that SedimentKV consistently improves long-horizon visual consistency while preserving visual quality, motion smoothness, and instruction following.",
+      "highlights_zh": [
+        "免训练内容无关的有界KV缓存策略",
+        "240秒长视频一致性稳定提升",
+        "适用于长时程视频生成，需调缓存预算"
+      ]
+    },
+    {
+      "id": "2612.04958",
+      "title": "CSA: Training-Free Test-Time Adaptation via Correlation Space Transformation",
+      "authors": [
+        "Chenhao Ding",
+        "Jizhou Han",
+        "Xin Jin",
+        "SongLin Dong",
+        "Qiang Wang",
+        "Jianchao Zhao",
+        "Jiashuo Li",
+        "Lixin Xiu"
+      ],
+      "abstract": "This paper aims to address the class-level cross-modal misalignment that limits existing training-free test-time adaptation methods. Existing methods mainly focus on single-modal correction, leaving the class-level correspondence between the two modalities unadapted under distribution shifts. We observe that a residual cross modal gap persists between visual and textual representations after single-modal adaptation, and that reducing it directly improves recognition. Based on this observation, we propose Correlation Space trAnsformation (CSA), a training-free framework that constructs a target-adaptive cross-modal joint space from category-matched visual-textual statistics. A reliability-aware gating mechanism further adaptively integrates the joint-space predictions with the original CLIP predictions. CSA requires neither backpropagation nor parameter updates. Extensive experiments demonstrate that CSA consistently outperforms existing methods across diverse distribution-shift scenarios while improving both cross-modal alignment and test-time generalization.",
+      "published": "2026-12-03T04:27:04Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04958",
+      "pdf_url": "https://arxiv.org/pdf/2612.04958",
+      "summary_zh": "现有免训练测试时适应方法主要做单模态校正，忽略了分布偏移下视觉与文本表示之间的类别级跨模态错位。本文提出相关空间变换（CSA），利用类别匹配的视觉-文本统计量构建目标自适应的跨模态联合空间，并用可靠性感知门控将联合空间预测与原始CLIP预测自适应融合，无需反向传播或参数更新。实验表明CSA在多种分布偏移场景下稳定优于现有方法，同时改善跨模态对齐与测试时泛化能力。",
+      "summary_en": "Existing training-free test-time adaptation methods focus on single-modal correction and overlook class-level cross-modal misalignment between visual and textual representations under distribution shifts. This paper proposes Correlation Space trAnsformation (CSA), a training-free framework that builds a target-adaptive cross-modal joint space from category-matched visual-textual statistics and uses a reliability-aware gating mechanism to fuse joint-space predictions with original CLIP predictions, requiring no backpropagation or parameter updates. Experiments show CSA consistently outperforms existing methods across diverse distribution-shift scenarios while improving both cross-modal alignment and test-time generalization.",
+      "highlights_zh": [
+        "免训练跨模态联合空间变换",
+        "多分布偏移场景稳定超越现有方法",
+        "无需反传更新，易部署但依赖统计匹配"
+      ]
+    },
+    {
+      "id": "2612.04932",
+      "title": "PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos",
+      "authors": [
+        "Shuang Liang",
+        "Zhicheng Liu",
+        "Chunyi Yang",
+        "Tianliang Yao",
+        "Yu Wang",
+        "Peng Qi"
+      ],
+      "abstract": "In X-ray coronary angiography (XCA) videos, rigid anatomical structures, deformable soft tissue, and contrast-agent flow are densely superimposed across space and time, making it difficult to isolate vascular information from complex background dynamics. To separate these overlapping components, we propose Prior-Internalized Adaptive Decomposition (PIAD), which first factorizes XCA dynamics into rigid, soft, and fluid components through Rigid-Soft-Fluid decomposition (RSF), aligning the decomposition with the underlying physical processes. To address mask dependence and redundant network capacity, PIAD further introduces Spatial Prior Internalization (SPI) and Differentiable Capacity Adaptation (DCA). SPI internalizes vascular priors through branch-specific reconstruction objectives and controlled gradient isolation, removing the need for explicit masks at inference. This converts a static external dependency into dynamic internal guidance that is jointly refined with the decomposition process. DCA parameterizes sub-network widths as continuous learnable variables and jointly optimizes reconstruction fidelity and enabled capacity, thereby reducing redundant representations and cross-layer interference. Across multiple datasets and segmentation backbones, PIAD improves downstream vessel segmentation and produces cleaner, more robust, and more transferable vascular representations, even under weak contrast filling, complex anatomical motion, and unfavorable acquisition angles.",
+      "published": "2026-12-03T03:58:03Z",
+      "primary_category": "eess.IV",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04932",
+      "pdf_url": "https://arxiv.org/pdf/2612.04932",
+      "summary_zh": "在X射线冠状动脉造影视频中，刚性解剖结构、可变形软组织与造影剂流动在时空上密集叠加，难以从复杂背景动态中分离血管信息。作者提出先验内化自适应分解方法PIAD，通过刚-软-流分解对齐物理过程，并引入空间先验内化与可微容量自适应，去除推理时的显式掩码依赖并减少冗余网络容量。在多个数据集和分割骨干网络上，PIAD提升了血管分割性能，在弱造影填充、复杂解剖运动和不利采集角度下仍能获得更干净、鲁棒且可迁移的血管表征。",
+      "summary_en": "In X-ray coronary angiography videos, rigid anatomical structures, deformable soft tissue, and contrast-agent flow are densely superimposed over space and time, making it hard to isolate vascular information from complex background dynamics. The authors propose Prior-Internalized Adaptive Decomposition (PIAD), which factorizes XCA dynamics into rigid, soft, and fluid components via Rigid-Soft-Fluid decomposition, and further introduces Spatial Prior Internalization and Differentiable Capacity Adaptation to remove inference-time mask dependence and reduce redundant network capacity. Across multiple datasets and segmentation backbones, PIAD improves downstream vessel segmentation and yields cleaner, more robust, and more transferable vascular representations even under weak contrast filling, complex anatomical motion, and unfavorable acquisition angles.",
+      "highlights_zh": [
+        "刚-软-流物理对齐分解+先验内化免掩码",
+        "多数据集多骨干上分割性能一致提升",
+        "适用于弱造影与复杂运动场景"
+      ]
+    },
+    {
+      "id": "2612.04926",
+      "title": "GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance",
+      "authors": [
+        "Bin Han",
+        "Zhexin Zhang",
+        "Zhixin Wu",
+        "Yangyang Xu",
+        "Jun Yu"
+      ],
+      "abstract": "Action-conditioned world models offer a promising route to simulating robot interactions for policy evaluation and learning. However, RGB-centric prediction learns spatial structure implicitly, while explicit geometry generation introduces additional denoising, and scene-wide objectives do not explicitly prioritize manipulation-critical regions. To address these challenges, we propose GRIPWorld, an interaction-aware robot world model with single-pass geometric guidance. An action-conditioned depth-prediction branch learns future scene structure and provides intermediate features in a single forward pass per prediction window, guiding RGB denoising without sampling a complete future-depth sequence. Targeted interaction-region supervision further shapes these conditioning features to retain manipulation-relevant local information. Experiments demonstrate improved visual fidelity, spatial consistency, and local interaction quality in predicted robot videos. Real-world experiments further demonstrate the model's utility for policy evaluation and policy improvement through synthetic data augmentation.",
+      "published": "2026-12-03T03:53:40Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.04926",
+      "pdf_url": "https://arxiv.org/pdf/2612.04926",
+      "summary_zh": "动作条件世界模型在机器人交互仿真中潜力巨大，但RGB预测隐式学习空间结构、显式几何生成需额外去噪、全场景目标未聚焦操作关键区域。GRIPWorld提出单次前向传播的几何引导：动作条件深度预测分支学习未来场景结构并在每个预测窗口单次前向中提供中间特征，引导RGB去噪而无需采样完整未来深度序列，并通过交互区域定向监督强化操作相关局部信息。实验显示预测视频的视觉保真度、空间一致性和局部交互质量提升，真实世界实验验证了其在策略评估与合成数据增强策略改进中的实用价值。",
+      "summary_en": "Action-conditioned world models promise to simulate robot interactions for policy evaluation and learning, but RGB-centric prediction learns spatial structure implicitly, explicit geometry generation adds extra denoising, and scene-wide objectives do not prioritize manipulation-critical regions. GRIPWorld introduces single-pass geometric guidance: an action-conditioned depth-prediction branch learns future scene structure and supplies intermediate features in a single forward pass per prediction window to guide RGB denoising without sampling a full future-depth sequence, while targeted interaction-region supervision shapes these conditioning features to retain manipulation-relevant local information. Experiments show improved visual fidelity, spatial consistency, and local interaction quality in predicted robot videos, and real-world experiments demonstrate utility for policy evaluation and policy improvement via synthetic data augmentation.",
+      "highlights_zh": [
+        "单次前向深度特征引导RGB去噪",
+        "视觉保真与空间一致性提升",
+        "可用于策略评估与数据增强"
+      ]
+    }
+  ]
+}
