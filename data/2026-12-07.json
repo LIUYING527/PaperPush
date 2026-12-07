@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-07",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.07980",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "authors": [
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
+      ],
+      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+      "published": "2026-12-04T18:59:39Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07980",
+      "pdf_url": "https://arxiv.org/pdf/2612.07980",
+      "summary_zh": "世界动作模型依赖昂贵的专家示范训练，闭环执行时动作偏差会导致状态分布偏移，产生动作暴露偏差并累积成任务失败。作者构建了更密集布局与丰富接触动力学的复合任务数据集，并提出AOPSI迭代流程，利用谓词语言场景图诊断失败并触发辅助动作，从而在无专家标注下收集成功轨迹扩充训练池。在与持续训练相同的预算下，AOPSI在RoboCasa上成功率提升3.2点、首个复合任务提升15.6点，全组合成功率翻倍以上，未来预测PSNR最高提升3.56dB。",
+      "summary_en": "World Action Models trained on costly expert demonstrations suffer from action-exposure bias, where closed-loop deviations shift the state distribution away from training data and compound into task failure. The authors build a composite-task dataset with denser layouts and richer contact dynamics, and propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that uses a predicate-language scene graph to diagnose failures and trigger assistive actions, collecting successful rollouts without human experts or teacher models. Under the same training budget, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56 dB.",
+      "highlights_zh": [
+        "场景图诊断失败并触发辅助动作",
+        "RoboCasa提升3.2点，复合任务提升15.6点",
+        "无需专家或教师模型的自提升"
+      ],
+      "highlights_en": [
+        "Scene-graph failure diagnosis with assistive actions",
+        "+3.2 points on RoboCasa, +15.6 on composite task",
+        "Self-improvement without experts or teacher models"
+      ]
+    },
+    {
+      "id": "2612.07943",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "authors": [
+        "Raphaël Couronné",
+        "Nicolas Berkouk",
+        "Benoît Marion",
+        "Javier Rojas Balderrama",
+        "Aurélien Bellet",
+        "Antoine Boutet",
+        "Patrick Bordes",
+        "Tudor Cebere",
+        "Nicolas Charbonnier",
+        "Mathieu Dagréou",
+        "Thomas Darricau",
+        "Gohar Dashyan",
+        "Romain Darous",
+        "Gaspard Defréville",
+        "Cédric Eichler",
+        "Micha Gorelick",
+        "Corentin Larroche",
+        "Lucas Magnana",
+        "Hugo Mania",
+        "Mohamed Maouche",
+        "Hanene Brachemi Meftah",
+        "César Pichon",
+        "Tom Seimandi",
+        "Lucas Serrano"
+      ],
+      "abstract": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organizations, including in the context of compliance with data protection regulations. We also seek to foster an active community of contributors to expand the library with new extraction methods and ensure that it remains up to date.",
+      "published": "2026-12-04T18:41:24Z",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07943",
+      "pdf_url": "https://arxiv.org/pdf/2612.07943",
+      "summary_zh": "评估AI模型隐私风险缺乏统一、可复现的工具，现有实现分散且难以跨框架、跨本地/远程API复用。PANAME是一个开源Python库，基于模型包装器构建模块化框架，集成成员推断与数据重建等提取攻击，并提供从模型接入、数据规范、攻击执行、风险度量到报告生成的标准化审计流程。该库促进了可复用实现与可复现评估，既支持隐私攻击研究，也帮助机构开展合规场景下的模型隐私实践评估。",
+      "summary_en": "Evaluating the privacy risk of AI models lacks unified, reproducible tooling, and existing implementations are scattered and hard to reuse across frameworks and local or remote APIs. PANAME is an open-source Python library that builds a modular framework on model wrappers, implementing extraction methods such as membership inference and data reconstruction along with a standardized audit workflow from model integration and dataset specification to attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, it supports both privacy attack research and practical organizational assessment, including data protection compliance.",
+      "highlights_zh": [
+        "基于模型包装器的统一模块化隐私审计框架",
+        "集成成员推断与数据重建等提取攻击",
+        "支持本地/远程API及合规评估，社区可扩展"
+      ]
+    },
+    {
+      "id": "2612.07984",
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "authors": [
+        "George Stoica",
+        "Yashas Samaga",
+        "Ali Farhadi",
+        "Ranjay Krishna",
+        "Judy Hoffman"
+      ],
+      "abstract": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs comprising over 15,500 checkpoints across 13 Vision Transformer configurations and three pretraining datasets. We find that observing as little as 20% of a new run enables strong estimates of its final predictions, both for runs sharing an architecture with previously completed models and for larger architectures forecast from smaller ones. In the matched-architecture setting, the estimator achieves approximately 0.5-0.7 nats of KL divergence from the final distributions, compared with 1.8-2.1 nats for the latest observed checkpoint. These estimates also predict aggregate and per-class accuracy competitively with direct learning-curve extrapolation, while supporting finer-grained predictions of individual class decisions and confusion matrices. Our results establish that a model's final predictive behavior can be forecast early in training, extending performance forecasting from aggregate metrics to individual examples. https://github.com/gstoica27/PredictingModelBehavior.",
+      "published": "2026-12-04T18:59:56Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07984",
+      "pdf_url": "https://arxiv.org/pdf/2612.07984",
+      "summary_zh": "现有方法仅从部分训练轨迹预测准确率或损失等聚合指标，无法刻画模型在单个样本上的行为。作者提出函数空间端点预测问题，用固定评估集上的类别分布作为函数坐标，并采用类比预测的非参数估计器，将相似已完成训练的函数空间变化迁移到未完成训练上。在1061次CLIP预训练（超15500个检查点）上，仅观察20%训练即可将KL散度从1.8-2.1 nats降至约0.5-0.7 nats，并能预测单类决策与混淆矩阵，将性能预测从聚合指标扩展到个体样本。",
+      "summary_en": "Existing methods forecast only aggregate metrics such as accuracy or loss from partial training trajectories, giving an incomplete view of model behavior on individual examples. The authors introduce function-space endpoint forecasting, representing models by their predicted class distributions on a fixed evaluation set and using a simple non-parametric analog-forecasting estimator that transfers function-space changes from similar completed runs to forecast an unseen run's endpoint. Across 1,061 CLIP pretraining runs (over 15,500 checkpoints, 13 ViT configurations), observing as little as 20% of a run yields KL divergences of about 0.5-0.7 nats versus 1.8-2.1 nats for the latest checkpoint, enabling finer-grained predictions of per-class decisions and confusion matrices and extending performance forecasting from aggregate metrics to individual examples.",
+      "highlights_zh": [
+        "函数坐标+类比预测做端点预测",
+        "20%训练即达0.5-0.7 nats KL",
+        "可预测单样本行为，限于视觉预训练"
+      ]
+    },
+    {
+      "id": "2612.07950",
+      "title": "Manifold-Weighted Neural Networks",
+      "authors": [
+        "Junyu Ren",
+        "Lek-Heng Lim"
+      ],
+      "abstract": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified sense, namely, if one desires closed-form expressions for Riemannian optimization. Our manifolds are embedded as smooth submanifolds of $\\mathbb{R}^{d \\times k}$, and equipped with a Lie group action that leads to closed-form expressions in terms of standard matrix functions and matrix decompositions. We emphasize that only such matrix submanifolds, but not matrix quotient manifolds, may serve as weight space for a neural network. Our centerpiece is a universal approximation theorem: For any manifold $\\mathcal{M}$ in our catalog, real-valued $\\mathcal{M}$-weighted ReLU networks with residual connections are $L^p(K)$-universal for every compact $K$ and every $p\\in [1,\\infty)$. To prove this, we introduce two sufficient conditions corresponding to distinct approximation constructions; universality follows from verifying one or the other for each $\\mathcal{M}$ in our catalog. We also show that residual connections are generally indispensable for universality, i.e., manifold-weighted ResNets are generally universal, but manifold-weighted MLPs are generally not.",
+      "published": "2026-12-04T18:44:29Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.NE"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07950",
+      "pdf_url": "https://arxiv.org/pdf/2612.07950",
+      "summary_zh": "神经网络权重矩阵通常取值于欧氏空间，本文研究权重取值于经典李群轨道生成的矩阵流形时的表达能力问题。作者建立了此类矩阵流形的目录，并证明带残差连接的流形加权ReLU网络对任意紧集和任意p∈[1,∞)具有L^p通用逼近性，同时指出残差连接对通用性不可或缺。该结果为流形约束网络提供了理论保证，并明确了矩阵子流形（而非商流形）才能作为权重空间。",
+      "summary_en": "Neural network weight matrices usually take values in Euclidean space; this work studies expressivity when weights lie in matrix manifolds arising as orbits of classical Lie group actions. The authors catalog such manifolds and prove that manifold-weighted ReLU networks with residual connections are L^p-universal for every compact set and every p in [1,∞), while showing residual connections are generally indispensable. These results provide theoretical guarantees for manifold-constrained networks and clarify that only matrix submanifolds, not quotient manifolds, can serve as weight spaces.",
+      "highlights_zh": [
+        "建立矩阵流形目录并证明通用逼近定理",
+        "对任意紧集与p∈[1,∞)均L^p通用",
+        "残差连接对流形网络通用性不可或缺"
+      ]
+    },
+    {
+      "id": "2612.07921",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "authors": [
+        "Amartya Hatua"
+      ],
+      "abstract": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfect reporting accuracy and generalize across unseen layers, positions, and intervention strengths. However, this apparent success collapses under a \\emph{decorrelation} test in which prompt content conflicts with the edited direction: direction-following accuracy falls to 0\\%, input-following reaches 100\\%, and the direction-following index is $-1.0$ for all three models. Ablation experiments further show that removing the edited direction does not affect reporting accuracy, indicating that the learned verbalization channel is non-causal. Llama-3.1-8B additionally collapses held-out concepts onto nearby trained concepts, suggesting generalization through representational similarity rather than semantic content. In contrast, a safety-oriented prompt-injection experiment with semantically varied training examples produces direction-following behavior on held-out phrasings, with particularly strong causal evidence in Llama-3.1-8B. These results show that high verbalization accuracy alone is insufficient evidence of introspection. We argue that \\emph{decorrelated interventions and causal ablations are necessary tests for faithful internal-state verbalization}.",
+      "published": "2026-12-04T18:24:57Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07921",
+      "pdf_url": "https://arxiv.org/pdf/2612.07921",
+      "summary_zh": "近期研究表明部分语言模型表征易于被言语报告，但尚不清楚这种言语化反映真实内部访问还是仅从相关输入线索重建。作者在GPT-2、Qwen2-0.5B-Instruct和Llama-3.1-8B-Instruct的中间层因果编辑概念方向，并用轻量LoRA适配器训练模型报告被编辑的概念，同时引入去相关测试与因果消融。结果显示标准相关训练下报告准确率近完美且可泛化，但去相关测试中方向跟随准确率降至0%、输入跟随达100%、方向跟随指数为-1.0，消融编辑方向也不影响报告准确率，表明高言语化准确率不足以证明内省，去相关干预与因果消融是忠实内部状态言语化的必要检验。",
+      "summary_en": "Recent work suggests some language-model representations are readily verbalizable, but it is unclear whether such reports reflect genuine internal access or reconstruction from correlated input cues. The authors causally edit concept directions at intermediate layers of GPT-2, Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct and train lightweight LoRA adapters to report the edited concept, adding decorrelation tests and causal ablations. Standard correlated training yields near-perfect reporting that generalizes across layers, positions, and strengths, but under decorrelation direction-following accuracy drops to 0%, input-following reaches 100%, and the direction-following index is -1.0 for all models, while ablating the edited direction leaves reporting unaffected, showing that high verbalization accuracy alone is insufficient evidence of introspection and that decorrelated interventions and causal ablations are necessary tests.",
+      "highlights_zh": [
+        "提出去相关测试与因果消融检验言语化忠实性",
+        "去相关下方向跟随准确率降至0%、指数-1.0",
+        "高准确率不等于内省，需因果检验"
+      ]
+    },
+    {
+      "id": "2612.07896",
+      "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+      "authors": [
+        "Amartya Hatua",
+        "Ashley Nicole Babjac",
+        "Adrienne Hoarfrost"
+      ],
+      "abstract": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with active-site residues ranking in the top 5\\% of feature activations in 97.1\\% of cases. Ablating these features selectively degrades active-site predictions, whereas matched random controls show no comparable effect. These results identify both where functional information is most accessible in ESM-2 and which sparse features are causally involved in its predictions.",
+      "published": "2026-12-04T18:02:32Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "q-bio.BM",
+        "q-bio.QM"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07896",
+      "pdf_url": "https://arxiv.org/pdf/2612.07896",
+      "summary_zh": "蛋白质语言模型内部如何组织功能信息、特定特征是否因果驱动预测尚不清楚。该研究结合逐层探测、TopK稀疏自编码器和因果干预，分析ESM-2中的酶功能表征。结果显示功能信息在中间层达到峰值，SAE特征高度定位于活性位点，消融这些特征会选择性降低活性位点预测，表明稀疏特征与预测存在因果关系。",
+      "summary_en": "It remains unclear how protein language models internally organize functional information and whether specific features causally drive predictions. This work combines layer-wise probing, TopK sparse autoencoders, and causal intervention to analyze enzyme-function representations in ESM-2. Functional information peaks at an intermediate layer, SAE features localize strongly to annotated active sites, and ablating them selectively degrades active-site predictions, establishing causal involvement of sparse features.",
+      "highlights_zh": [
+        "逐层探测+SAE+因果干预",
+        "活性位点特征激活居前5%达97.1%",
+        "指导功能预测的层选择与特征定位"
+      ]
+    },
+    {
+      "id": "2612.07985",
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "authors": [
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
+      ],
+      "abstract": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
+      "published": "2026-12-04T18:59:58Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07985",
+      "pdf_url": "https://arxiv.org/pdf/2612.07985",
+      "summary_zh": "立体视觉对机器人操作有益，但现有立体模型依赖代价体积和迭代细化，中间特征难以直接复用。StereoViT用深度预训练ViT分别编码双视图，再用transformer解码器通过注意力关联立体对，单次前馈预测视差。单一检查点在多个基准排名第一且速度更快，其冻结立体特征在RoboTwin 2.0域随机化下显著提升成功率，真机实验验证了增益。",
+      "summary_en": "Stereo vision benefits robot manipulation, but existing stereo models rely on cost volumes and iterative refinement, making intermediate features hard to reuse. StereoViT encodes each view with a depth-pretrained ViT and uses a transformer decoder to relate the stereo pair via attention, predicting disparity in a single feed-forward pass. One checkpoint ranks first on multiple benchmarks while being faster, and its frozen stereo features match strong diffusion policy baselines in clean scenes and greatly improve success under domain randomization on RoboTwin 2.0, confirmed in real-world experiments.",
+      "highlights_zh": [
+        "单次前馈注意力立体匹配，无需代价体积",
+        "KITTI/ETH3D/Middlebury/Spring多项第一",
+        "冻结特征提升域随机化操作成功率"
+      ]
+    },
+    {
+      "id": "2612.07983",
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "authors": [
+        "Jaehyeok Kim",
+        "Dan Xu"
+      ],
+      "abstract": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monocular geometry estimation models. Reciprocal Geometry Guidance (RGG) uses object-relative depth to optimize the image features of a frozen scene refiner, and the refined geometry guides object regeneration in its scene context. Token Routing for Image-Layer Coupling (TRIC) reduces geometric disagreement across same-view images with different occlusion configurations. It routes corresponding tokens within a frozen encoder according to surface persistence, followed by one scalar alignment per image. Homography-based Rectification with adaptive framing aligns scene crops with the pixel-aligned generator's object-centered camera and accommodates observed geometry within its generation volume. On 80 3D-FRONT scenes, ReGIC improves geometric accuracy and achieves 97.31% source-view IoU and 84.48% stability. Across three AI-generated scenes and two captured SPIn-NeRF scenes, ReGIC also achieves the highest mean source-view IoU and physical stability among the seven methods evaluated on each set.",
+      "published": "2026-12-04T18:59:52Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07983",
+      "pdf_url": "https://arxiv.org/pdf/2612.07983",
+      "summary_zh": "单图非模态场景重建需要完整且与观测和周围环境一致的物体形状，但独立生成的形状存在几何不兼容，单目估计又可能误判被遮挡物体的相对结构。ReGIC提出免训练框架，融合预训练3D物体生成与单目几何估计先验，通过互几何引导优化冻结场景精修器的图像特征、令牌路由实现图像层耦合以减少不同遮挡配置下的几何分歧，并用单应性矫正对齐生成器相机。在80个3D-FRONT场景上取得97.31%源视角IoU和84.48%稳定性，并在AI生成与SPIn-NeRF场景上优于七个对比方法。",
+      "summary_en": "Single-image amodal scene reconstruction requires complete object shapes faithful to observations and compatible with surroundings, yet independently generated shapes suffer geometric incompatibilities and monocular estimates can misrepresent occluded object structure. ReGIC is a training-free framework combining pretrained 3D object generation and monocular geometry priors, using Reciprocal Geometry Guidance to optimize a frozen scene refiner's image features, Token Routing for Image-Layer Coupling to reduce geometric disagreement across occlusion configurations, and homography-based rectification for camera alignment. It achieves 97.31% source-view IoU and 84.48% stability on 80 3D-FRONT scenes and outperforms seven methods on AI-generated and SPIn-NeRF scenes.",
+      "highlights_zh": [
+        "互几何引导与令牌路由耦合",
+        "97.31%源视角IoU、84.48%稳定性",
+        "免训练，受限于单目先验质量"
+      ]
+    },
+    {
+      "id": "2612.07966",
+      "title": "A Simple World Action Model",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Shuai Yang",
+        "Chenzhi Liu",
+        "Zanyi Wang",
+        "Xi Chen",
+        "Xiaojuan Qi",
+        "Yukang Chen",
+        "Zhe Lin",
+        "Manmohan Chandraker"
+      ],
+      "abstract": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen visual features using only an $L_1$ loss. It generates action chunks in one forward pass without future imagination and keeps the vision backbones fixed during training. We implement FAR with seven pretrained visual encoders and evaluate it on LIBERO, RoboTwin 2.0, and real-world conveyor grasping tasks. Our best configurations achieve 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, comparable to leading WAMs. On real-world conveyor grasping tasks, FAR achieves 60% success at 6.0 cm/s, compared with 0% for FastWAM and $π_{0.5}$. Thanks to FAR's algorithmic simplicity and hardware acceleration, our fastest configurations achieve median H100 latencies of 5.70 ms on LIBERO and 5.72 ms on RoboTwin 2.0 (I/O excluded). To our knowledge, in this setting, FAR is one of the simplest and fastest (when hardware accelerated) WAM recipes to date, with highly competitive performance. Project page: https://haodong2000.github.io/FAR/",
+      "published": "2026-12-04T18:55:57Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07966",
+      "pdf_url": "https://arxiv.org/pdf/2612.07966",
+      "summary_zh": "现有世界动作模型（WAM）在训练任务的动作块预测中依赖下游视觉微调、未来想象和迭代动作去噪等复杂机制，但其必要性存疑。作者提出FAR（特征到动作回归），仅用L1损失从冻结的预训练视觉特征直接回归动作，单次前向生成动作块，无需未来想象且视觉骨干保持固定。在LIBERO和RoboTwin 2.0上分别达到98.50%和93.00%成功率，真实传送带抓取任务中6.0 cm/s速度下成功率60%（对比基线0%），H100中位延迟约5.7 ms，是迄今最简单且最快的WAM方案之一。",
+      "summary_en": "Existing world action models (WAMs) rely on downstream visual fine-tuning, future imagination, and iterative action denoising for next-action-chunk prediction, but whether these mechanisms are necessary remains unclear. The authors introduce FAR (feature-to-action regression), a simple and fast WAM recipe that regresses actions directly from frozen pretrained visual features using only an L1 loss, generating action chunks in one forward pass without future imagination while keeping vision backbones fixed. FAR achieves 98.50% success on LIBERO and 93.00% on RoboTwin 2.0, reaches 60% success at 6.0 cm/s on real-world conveyor grasping (versus 0% for FastWAM and π0.5), and attains median H100 latencies of about 5.7 ms, making it one of the simplest and fastest WAM recipes to date with highly competitive performance.",
+      "highlights_zh": [
+        "冻结视觉特征+L1直接回归动作",
+        "LIBERO 98.50%、RoboTwin 93.00%",
+        "简单快速，真实抓取优势明显"
+      ]
+    },
+    {
+      "id": "2612.07939",
+      "title": "Kinematically Constrained Marching for Optimal Reeds-Shepp Nonholonomic Path Planning on 2-D Cartesian Grids",
+      "authors": [
+        "Ibrahim Ibrahim",
+        "Wilm Decré",
+        "Jan Swevers"
+      ],
+      "abstract": "We present an effective solution for computing locally optimal Reeds-Shepp distances and paths for kinematically-constrained vehicles in environments represented as obstacle-rich 2D Cartesian occupancy grids, addressing the reliance of current methods on discretization and approximation techniques. Our solution leverages a visibility-based marching architecture with continuous analytical expressions for propagating the Reeds-Shepp distance function. We introduce a model to identify reachable and unreachable regions for Reeds-Shepp vehicles, accompanied by a comprehensive representation of the Reeds-Shepp distance function in both cases. Unlike existing approaches, our method computes locally optimal distances and smooth paths globally without discretizing vehicle orientations, motion primitives, or the PDE, and without gradient descent (GD) backtracking, ensuring both accuracy and computational efficiency. Extensive simulations in various environments demonstrate effective improvements over state-of-the-art methods, particularly in complex obstacle-rich scenarios. To facilitate adoption, we provide an open-source solver implemented in C++.",
+      "published": "2026-12-04T18:39:07Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.07939",
+      "pdf_url": "https://arxiv.org/pdf/2612.07939",
+      "summary_zh": "在障碍密集的2D栅格环境中，现有Reeds-Shepp路径规划方法依赖离散化和近似，难以获得精确的局部最优距离与路径。本文提出基于可见性推进的架构，用连续解析表达式传播Reeds-Shepp距离函数，并建立可达/不可达区域模型，无需离散化车辆朝向、运动基元或PDE，也无需梯度下降回溯。仿真表明该方法在复杂障碍场景下优于现有先进方法，兼顾精度与计算效率，并提供开源C++求解器。",
+      "summary_en": "Existing methods for Reeds-Shepp path planning in obstacle-rich 2D grids rely on discretization and approximation, limiting accuracy. This paper introduces a visibility-based marching architecture with continuous analytical propagation of the Reeds-Shepp distance function, plus a model for reachable and unreachable regions, avoiding discretization of orientations, motion primitives, or the PDE and requiring no gradient-descent backtracking. Simulations show improvements over state-of-the-art methods in complex obstacle-rich environments with both accuracy and efficiency, and an open-source C++ solver is released.",
+      "highlights_zh": [
+        "连续解析传播距离函数，无需离散化",
+        "复杂障碍场景下优于现有先进方法",
+        "开源C++求解器便于实际采用"
+      ]
+    }
+  ]
+}
