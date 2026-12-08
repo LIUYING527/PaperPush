@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-08",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.11716",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "authors": [
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
+        "Kaede Shiohara"
+      ],
+      "abstract": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error.",
+      "published": "2026-12-07T18:59:56Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11716",
+      "pdf_url": "https://arxiv.org/pdf/2612.11716",
+      "summary_zh": "语音驱动3D面部动画是一对多问题：语音主要决定唇部运动，而上脸表情和头部姿态自由变化，确定性方法无法建模这种映射，生成式方法则在唇部准确度与样本多样性、延迟与动画质量之间权衡。EVATalk基于经验变分自编码器（EVA），从学习到的音频条件先验中自回归采样连续运动潜变量，并发现部分潜变量分别主要对应头部、上脸或唇部运动，据此提出潜变量知情采样，按各组自身温度采样以在不损害唇部准确度的前提下提升多样性。实验表明，在相近多样性下EVATalk较DiffPoseTalk降低唇部顶点误差20%，较ARTalk降低4%的同时表情多样性提升1.8倍、头部姿态多样性提升2.7倍；流式变体EVATalk-RT将延迟较ARTalk降低12倍，代价是唇部顶点误差增加5%。",
+      "summary_en": "Speech-driven 3D facial animation is a one-to-many problem: speech largely determines lip motion while upper-face expressions and head pose vary freely, and deterministic methods cannot model this mapping while generative methods trade lip accuracy against diversity and latency against quality. EVATalk builds on the Empirical Variational Autoencoder (EVA) and autoregressively samples continuous motion latents from a learned audio-conditioned prior; it finds that subsets of latents are largely specific to head, upper-face, or lip motion, and proposes latent-informed sampling that samples these groups at their own temperatures to increase diversity without compromising lip accuracy. Experiments show EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity and by 4% over ARTalk while generating 1.8x the expression diversity and 2.7x the head-pose diversity, and its streaming variant EVATalk-RT reduces latency 12x relative to ARTalk at the cost of 5% higher lip vertex error.",
+      "highlights_zh": [
+        "潜变量分组按温度采样兼顾多样性与唇部精度",
+        "唇部误差较DiffPoseTalk降20%，多样性提升显著",
+        "流式版延迟降12倍，适合实时动画应用"
+      ]
+    },
+    {
+      "id": "2612.11717",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "authors": [
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
+        "Yudong Jin",
+        "Rui Peng",
+        "Zilong Dong",
+        "Xiaowei Zhou"
+      ],
+      "abstract": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency.",
+      "published": "2026-12-07T18:59:56Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11717",
+      "pdf_url": "https://arxiv.org/pdf/2612.11717",
+      "summary_zh": "现有前馈4D重建方法按视角或时间步离散预测高斯表示，无法将多视角与时间观测整合为共享连续的4D表示，导致时间闪烁和高斯冗余，而优化方法虽一致性好却速度慢。PointSplatV2提出基于查询的前馈框架，先用多视角图像编码器构建潜在场，再建立稀疏但完整覆盖关键时间步空间投影的时空查询，通过交叉注意力聚合特征并直接解码4D高斯，并引入边界感知序列训练策略保证长序列时序连贯。实验表明其在低延迟下于质量和紧凑性上优于所评估的前馈4D基线，为实时空间计算提供了兼顾一致性与效率的方案。",
+      "summary_en": "Existing feed-forward 4D reconstruction methods predict Gaussian representations aligned with individual views or timesteps, preventing them from consolidating multi-view and temporal observations into a shared continuous 4D representation and causing temporal flickering and redundant primitives, while optimization-based methods are consistent but slow. PointSplatV2 introduces a query-based feed-forward framework that builds a latent field from multi-view frames, constructs key-spatiotemporal queries sparsely yet completely covering the scene's spatial projection at a key timestep, aggregates features via cross-attention, and directly decodes 4D Gaussians, with Boundary-Aware Sequential Training enforcing temporal coherence at sequence interfaces for longer sequences. Experiments show it outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency, offering a practical path toward real-time spatial computing.",
+      "highlights_zh": [
+        "共享时空查询聚合多视角时序观测",
+        "低延迟下质量与紧凑性超越前馈基线",
+        "面向实时空间计算，长序列待扩展"
+      ]
+    },
+    {
+      "id": "2612.11691",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "authors": [
+        "Liang Yue",
+        "Lekai Chen",
+        "Alvaro Velasquez",
+        "Eric A. Vance",
+        "Ashutosh Trivedi"
+      ],
+      "abstract": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability $p$ with which the student already gives a label. We prove that imitation pulls a label with weight $1-p$, hardest where the student never gives it, while every learner that selects among the student's own samples pulls with a weight that vanishes at $p=0$. Distillation therefore imports mistakes the student never made. Selection cannot import. It entrenches the mistakes a student shares with its teacher, by blocking the correction the rest of the data would deliver, while accuracy holds or rises. Auditing the labels a student partly agrees with removes 79% of the extra wrong labels it keeps on training problems, against 21% for auditing where it disagrees, and cuts +5.0 points more on new problems under RL. Across GSM8K, MATH and code, distillation imports without a sample, while selection acts only on what the student samples.",
+      "published": "2026-12-07T18:54:29Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11691",
+      "pdf_url": "https://arxiv.org/pdf/2612.11691",
+      "summary_zh": "模型间学习时正确答​​案无法区分知识来源，而教师的错误可作为有明确归属的追踪标记。作者追踪教师自然错误经蒸馏、自采样微调和强化学习三条后训练路径的传播，并用随机化对照测试新题上的错误迁移，以学生已给出某标签的概率p统一刻画。结果表明模仿以权重1-p拉入标签（蒸馏会导入学生从未犯过的错误），而选择机制权重在p=0时消失、只固化师生共有的错误并阻碍纠正，审计部分一致的标签可去除79%的额外错误标签并在RL新题上多提升5.0分。",
+      "summary_en": "When one model learns from another, correct answers cannot reveal what was transferred, whereas a teacher's mistakes act as tracers with known ownership. The authors follow teachers' natural mistakes through three post-training routes (distillation, fine-tuning on student-sampled data reaching teacher answers, and RL rewarded by those answers), testing each mistake on new versions of its training problem against a randomized correct-label twin, organized by the probability p that the student already gives a label. They prove imitation pulls a label with weight 1-p (hardest where the student never gives it) while selection among the student's own samples has vanishing weight at p=0: distillation imports mistakes the student never made, selection cannot import but entrenches shared mistakes by blocking correction, and auditing partly-agreed labels removes 79% of extra wrong labels versus 21% for disagreement auditing, with +5.0 points more on new RL problems across GSM8K, MATH and code.",
+      "highlights_zh": [
+        "以教师错误为追踪标记区分模仿与选择",
+        "审计部分一致标签去除79%额外错误",
+        "蒸馏导入错误，选择仅固化共有错误"
+      ]
+    },
+    {
+      "id": "2612.11681",
+      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "authors": [
+        "Md Nabi Newaz Khan",
+        "Yu Bi"
+      ],
+      "abstract": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified backdoor attack framework for both node and graph classification that operates exclusively through learnable node-feature perturbations, leaving topology intact. The core of BadGNN is a novel multi-class conditional (MCC) trigger generator that combines class-conditional auxiliary graph augmentation with a graph encoder-decoder model, enabling the generation of target-aware and neighboring-context adaptive backdoor triggers across variable-sized graph structures. To further improve attack stealthiness and robustness, we design a gradient-based adaptive mask generator that selects the most attack-effective features while preserving local neighborhood similarity. Comprehensive experiments spanning eleven benchmark datasets, three victim GNN models and multiple defense pipelines demonstrate that BadGNN delivers state-of-the-art performance across diverse settings.",
+      "published": "2026-12-07T18:52:31Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11681",
+      "pdf_url": "https://arxiv.org/pdf/2612.11681",
+      "summary_zh": "现有图后门攻击依赖节点属性和拓扑修改，忽略目标节点的结构上下文，在多目标和防御感知场景下性能显著下降。BadGNN提出仅通过可学习节点特征扰动进行攻击的统一框架，核心是多类条件触发器生成器和基于梯度的自适应掩码生成器，实现目标感知与邻域上下文自适应的触发器。在11个基准数据集、3种受害GNN模型和多种防御流程上取得最先进性能，提升了攻击的隐蔽性与鲁棒性。",
+      "summary_en": "Existing graph backdoor attacks rely on node attribute and topology modifications while overlooking the structural context of target nodes, causing substantial performance degradation in multi-target and defense-aware scenarios. BadGNN is a unified backdoor attack framework for node and graph classification that operates solely through learnable node-feature perturbations, centered on a multi-class conditional trigger generator with class-conditional auxiliary graph augmentation and a graph encoder-decoder, plus a gradient-based adaptive mask generator for stealthiness. Experiments on eleven benchmark datasets, three victim GNN models, and multiple defense pipelines show state-of-the-art performance across diverse settings.",
+      "highlights_zh": [
+        "仅扰动节点特征，保持拓扑不变",
+        "11数据集3模型多防御达SOTA",
+        "适用于节点与图分类攻击场景"
+      ]
+    },
+    {
+      "id": "2612.11687",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "authors": [
+        "Amir Aghdam",
+        "Shawn Bonk",
+        "Mahdi Alizadeh"
+      ],
+      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
+      "published": "2026-12-07T18:53:35Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11687",
+      "pdf_url": "https://arxiv.org/pdf/2612.11687",
+      "summary_zh": "手术操作编码需将手术记录转为CPT码，每个码必须有据可依并遵守逐年变化的计费规则。MedNav将LLM推理锚定在由编码指南编译的可执行知识图谱上，LLM仅能通过工具导航图谱并逐条引用记录，由确定性执行器选码、执行规则并在关键事实缺失时向外科医生提问。在Jefferson Health 1,965份神经外科真实手术记录上，MedNav较检索增强的micro-F1提升3.9至25.0点达74.6，且无NCCI、附加码或单位上限违规，输出可覆盖最多71%记录的全部计费码。",
+      "summary_en": "Procedure coding converts operative notes into CPT codes that drive reimbursement and compliance, requiring every code to be grounded in documented facts and to satisfy annually changing billing rules. MedNav grounds LLM reasoning in an executable knowledge graph compiled from coding guidelines: the LLM acts as an agent that can only navigate the graph via tools and must quote the note for each recorded fact, while a deterministic executor selects codes, enforces all encoded rules, and asks the surgeon targeted questions when a deciding fact is unresolved. On 1,965 real neurosurgery operative notes from Jefferson Health with four on-premise open-weight models, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points to 74.6 with no NCCI, add-on, or unit-limit violations, and with oracle answers its output includes every billed code for up to 71% of notes.",
+      "highlights_zh": [
+        "LLM仅通过工具导航可执行指南图谱",
+        "micro-F1达74.6，提升3.9至25.0点",
+        "零计费规则违规，可审查推理链"
+      ]
+    },
+    {
+      "id": "2612.11675",
+      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+      "authors": [
+        "Omer Haq"
+      ],
+      "abstract": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent communication medium can improve this information-computation trade-off by integrating distributed evidence in a persistent representation and directly modulating agent computation. We introduce HIVE (Hierarchical Intelligence via Emergence), an architecture for collectively adaptive language models in which a persistent probabilistic latent graph assimilates distributed experience and generates distinct SALM-style adaptations of individual observation and policy networks. The graph decouples the number of latent nodes from the number of agents and permits heterogeneous backbones, directed communication and shared uncertainty. We derive the unrestricted joint law and its independent first-order, fixed-connectivity and deterministic specializations, and develop Bayesian filtering, sequential importance sampling, variational learning and joint policy optimization. Shared graph uncertainty can induce action dependence even under conditionally independent policies. HIVE provides a framework for studying distributed memory, latent communication and collective adaptation. This is an architectural and mathematical preprint; empirical evaluation is ongoing.",
+      "published": "2026-12-07T18:50:24Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11675",
+      "pdf_url": "https://arxiv.org/pdf/2612.11675",
+      "summary_zh": "多智能体语言模型通常通过将内部表示解码为语言再重新编码来通信，存在信息-计算权衡问题。HIVE提出一种持久概率潜在图作为通信媒介，整合分布式经验并直接调制各智能体的观测与策略网络，支持异构骨干、有向通信和共享不确定性。该工作给出了联合分布及其特化形式与贝叶斯滤波、变分学习等算法，为分布式记忆与集体适应研究提供框架，实证评估仍在进行中。",
+      "summary_en": "Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding messages, incurring an information-computation trade-off. HIVE introduces a persistent probabilistic latent graph that assimilates distributed experience and directly modulates individual observation and policy networks, supporting heterogeneous backbones, directed communication, and shared uncertainty. The paper derives the joint law and its specializations along with Bayesian filtering, sequential importance sampling, variational learning, and joint policy optimization, offering a framework for studying distributed memory and collective adaptation, with empirical evaluation ongoing.",
+      "highlights_zh": [
+        "持久概率潜在图作通信媒介",
+        "暂无实验结果（论文为预印本）",
+        "可用于分布式记忆与集体适应研究"
+      ]
+    },
+    {
+      "id": "2612.11715",
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "authors": [
+        "Xingyu Chen",
+        "Yue Chen",
+        "Huachen Gao",
+        "Baorui Ma",
+        "Andreas Geiger",
+        "Anpei Chen"
+      ],
+      "abstract": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
+      "published": "2026-12-07T18:59:47Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11715",
+      "pdf_url": "https://arxiv.org/pdf/2612.11715",
+      "summary_zh": "循环Transformer虽能复用参数进行迭代推理，但全注意力机制的计算开销随循环深度线性增长、随输入token数平方增长。LoopViM提出一种循环视觉记忆Transformer，用紧凑工作记忆（由采样输入特征初始化并在迭代中与稠密特征联合更新）收集稠密上下文证据并回传引导特征更新，且单模型跨记忆容量与循环深度训练支持推理时灵活调节。在多视角3D重建任务上，其质量与全注意力循环基线DVLT相当而计算量减少4.7倍，或在同等计算下平均任务得分提升37.8%，千视角运行时取得约3至12倍加速。",
+      "summary_en": "Looped transformers enable iterative reasoning by reusing parameters, but full attention costs grow linearly with recurrent depth and quadratically with input tokens. LoopViM introduces a looped visual memory transformer that maintains a compact working memory initialized from sampled input features and updated jointly with dense features, gathering evidence from dense context and redistributing it to guide feature updates, with a single model trained across memory capacities and recurrent depths for inference-time adjustment. On multi-view 3D reconstruction it matches the full-attention recurrent baseline DVLT with 4.7x less computation, or achieves a 37.8% higher mean task score at comparable compute, with roughly 3x-12x speedups at 1,000 views.",
+      "highlights_zh": [
+        "紧凑工作记忆替代全注意力循环",
+        "同算力下任务得分提升37.8%",
+        "高效迭代空间推理，受限于视觉任务"
+      ]
+    },
+    {
+      "id": "2612.11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei",
+        "Jianwen Xie",
+        "Yaoyao Liu",
+        "Jieneng Chen",
+        "Alan Yuille"
+      ],
+      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+      "published": "2026-12-07T18:59:32Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11712",
+      "pdf_url": "https://arxiv.org/pdf/2612.11712",
+      "summary_zh": "现有3D形状多为网格等稠密表示，难以编辑，而图像到程序的方法要么局限于机械CAD，要么依赖高成本的迭代渲染比较智能体。本文提出Code-Any-Shape视觉语言模型，引入统一几何语言GeoFunc并构建617K图像-3D-代码三元组数据集CAS-600K，通过监督微调和基于分层执行奖励的强化学习，单次前向即可生成图像对齐的3D程序。实验表明其在几何精度上超越前沿专有模型，以约200倍更低成本匹配智能体方法，并在CAS-Bench及三个外部基准上达到最优性能。",
+      "summary_en": "Most 3D shapes are represented as unstructured meshes that are hard to edit, and existing image-to-program methods are either limited to mechanical CAD or rely on costly iterative render-and-compare agents. We present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass, introducing a unified geometry language GeoFunc and the 617K image-3D-code triplet corpus CAS-600K, trained via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards. Experiments show it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art results on CAS-Bench and three external benchmarks.",
+      "highlights_zh": [
+        "统一几何语言GeoFunc+单次前向生成3D程序",
+        "几何精度超专有模型，成本降低约200倍",
+        "可编辑结构化3D生成，受限于训练数据覆盖"
+      ]
+    },
+    {
+      "id": "2612.11709",
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "authors": [
+        "Shihao Wang",
+        "Zhiyuan Qi",
+        "Xinyu Wei",
+        "Yanjun Guo",
+        "Pengfei Wang",
+        "Xuyang Liu",
+        "Zhiding Yu",
+        "Lei Zhang"
+      ],
+      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present WorldGround3D, an any-prompt monocular 3D grounding system in-the-wild: given an image and a free-form language query, we identify all intended objects and predict their metric 3D boxes. To this end, we develop WorldGround3D-Engine to convert 3D detection annotations into referring and reasoning queries with verified target sets, constructing WorldGround3D-1M (over 1M training queries) and WorldGround3D-Bench, a 17K-query human-reviewed benchmark spanning appearance, spatial referring, intent, and compositional reasoning. Finally, we train WorldGround3D, a VLM-based model that interprets visual and language prompts and decodes the complete target set in parallel. WorldGround3D achieves leading results on WorldGround3D-Bench, outperforming the strongest baseline by 11.0 ODS. Notably, it also generalizes to conventional 3D detection: WorldGround3D remains on par with the state-of-the-art WildDet3D on Omni3D, while surpassing it on WildDet3D-Bench and in zero-shot transfer to unseen Argoverse 2 and ScanNet.",
+      "published": "2026-12-07T18:59:18Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11709",
+      "pdf_url": "https://arxiv.org/pdf/2612.11709",
+      "summary_zh": "现有单目3D检测器多依赖类别名、点、框等简单直接提示，难以处理自然语言中通过外观、空间关系、意图或多约束组合隐式指定目标的查询。作者提出WorldGround3D系统，构建WorldGround3D-Engine将3D标注转为带验证目标集的指代与推理查询，生成超100万查询的训练集WorldGround3D-1M及1.7万条人工审核基准WorldGround3D-Bench，并训练基于VLM的模型并行解码完整目标集。该方法在WorldGround3D-Bench上以11.0 ODS超越最强基线，同时在Omni3D上与WildDet3D持平、在WildDet3D-Bench及零样本迁移至Argoverse 2和ScanNet上更优，推动了野外任意提示单目3D定位。",
+      "summary_en": "Most monocular 3D detectors generalize across categories and scenes but only accept simple direct prompts such as category names, points, or boxes, failing on natural requests that specify targets implicitly via appearance, spatial relations, intent, or composed constraints. We present WorldGround3D, an any-prompt monocular 3D grounding system that, given an image and a free-form language query, identifies all intended objects and predicts their metric 3D boxes; it relies on WorldGround3D-Engine to convert 3D annotations into referring and reasoning queries with verified target sets, yielding the 1M-query WorldGround3D-1M training set and the 17K-query human-reviewed WorldGround3D-Bench, and trains a VLM-based model that decodes the complete target set in parallel. WorldGround3D leads WorldGround3D-Bench by 11.0 ODS over the strongest baseline, matches state-of-the-art WildDet3D on Omni3D, surpasses it on WildDet3D-Bench and in zero-shot transfer to unseen Argoverse 2 and ScanNet, advancing in-the-wild 3D grounding.",
+      "highlights_zh": [
+        "任意提示单目3D定位系统与数据引擎",
+        "基准领先最强基线11.0 ODS",
+        "零样本迁移强，但依赖VLM算力"
+      ]
+    },
+    {
+      "id": "2612.11705",
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "authors": [
+        "Lifang Liang",
+        "Leiyao Cui",
+        "Lecheng Ruan",
+        "Zihang Zhao"
+      ],
+      "abstract": "Learning from human demonstrations is a promising approach to acquiring dexterous robotic skills. However, conventional model-free approaches implicitly encode physical interaction knowledge within policy parameters, limiting its reuse for subsequent skill acquisition. Our key insight is that diverse demonstrations share underlying hand-object contact dynamics that can be leveraged to amortize skill learning. Motivated by this insight, we propose ContactForge, a framework that enables knowledge sharing across demonstration-specific policies through a shared contact-centric differentiable world model. By explicitly forecasting contact evolution, the world model captures reusable hand-object dynamics from interactions collected across policies. Each policy, in turn, is independently optimized by backpropagating through imagined trajectories in the shared model, thereby benefiting from experience acquired by other policies. This design decouples reusable physical knowledge from demonstration-specific control strategies, facilitating subsequent skill acquisition. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories demonstrate that ContactForge reduces the computational cost of dexterous skill acquisition, with more pronounced benefits in complex, contact-rich manipulation tasks. Furthermore, reusing learned contact dynamics substantially accelerates policy learning for unseen demonstrations compared to training from scratch. These results highlight shared contact dynamics as a promising foundation for scalable human-to-robot dexterous skill transfer.",
+      "published": "2026-12-07T18:58:35Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.11705",
+      "pdf_url": "https://arxiv.org/pdf/2612.11705",
+      "summary_zh": "从人类演示学习灵巧操作时，传统无模型方法将物理交互知识隐式编码在策略参数中，难以复用。作者提出ContactForge，通过共享的以接触为中心的可微世界模型显式预测接触演化，使各演示策略在想象轨迹中反传优化并共享手-物动力学知识。在100条抓放和60条手中旋转轨迹上，该方法降低了技能获取计算成本，且在复杂接触丰富任务和未见演示上加速明显。",
+      "summary_en": "Conventional model-free learning from human demonstrations implicitly encodes physical interaction knowledge in policy parameters, limiting reuse across skills. ContactForge addresses this with a shared contact-centric differentiable world model that explicitly forecasts contact evolution, letting each demonstration-specific policy optimize through imagined trajectories and share hand-object dynamics. Experiments on 100 pick-and-place and 60 in-hand rotation trajectories show reduced computational cost, larger gains in contact-rich tasks, and faster policy learning for unseen demonstrations.",
+      "highlights_zh": [
+        "共享接触中心世界模型解耦物理知识",
+        "复杂接触任务计算成本降低更显著",
+        "加速未见演示的策略学习"
+      ],
+      "highlights_en": [
+        "Shared contact-centric world model decouples physical knowledge",
+        "Larger cost reduction in contact-rich tasks",
+        "Accelerates policy learning on unseen demos"
+      ]
+    }
+  ]
+}
