@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-09",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu",
+        "Luoyuan Zhang",
+        "Junjie Ma",
+        "Yingda Shen",
+        "Yuxiang Wang",
+        "Zhizheng Wu"
+      ],
+      "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $τ$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+      "published": "2026-12-08T18:56:50Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13684",
+      "pdf_url": "https://arxiv.org/pdf/2612.13684",
+      "summary_zh": "现有语音交互代理多为半双工，难以在说话、工具调用与倾听间并发处理，且缺乏支持异步委派的多语言对话数据。AmphionLive 开源了数据、模型与代理框架，用轻量单节点 LoRA 将公开文本 LLM 适配为每 80 ms 决策的 Thinker-Talker 前端，并发布 55.8k 小时双通道对话语料 EmiliaDuplex。其 1.7B/4B/9B 套件在多个全双工与语音基准上实现低延迟自然轮转，工具使用领先开源全双工模型，并可直接接入 DeepSeek Harness、Claude Code 等工具链。",
+      "summary_en": "Most existing voice agents are half-duplex and lack public data for asynchronous delegation, limiting concurrent speaking, tool calling, and listening. AmphionLive releases data, models, and an agent harness that adapts public text LLMs via lightweight single-node LoRA into a Thinker-Talker frontend making turn-taking and barge-in decisions every 80 ms, plus EmiliaDuplex with 55.8k generated hours of two-channel dialogue. Its 1.7B/4B/9B suite achieves low latency and natural turn-taking across Full-Duplex-Bench, τ-Voice, VoiceBench, and OpenAudioBench, leading evaluated open full-duplex models on tool use and integrating with DeepSeek Harness, Claude Code, and Codex CLI.",
+      "highlights_zh": [
+        "80ms粒度Thinker-Talker全双工前端",
+        "9B在开源全双工模型中工具使用领先",
+        "开源数据模型并可接入编码代理"
+      ],
+      "highlights_en": [
+        "80ms Thinker-Talker duplex frontend",
+        "9B leads open duplex models on tool use",
+        "Open data/models, plugs into coding agents"
+      ]
+    },
+    {
+      "id": "2612.13678",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "authors": [
+        "Niladri Shekhar Dutt",
+        "Hyeonho Jeong",
+        "Niloy J. Mitra",
+        "Jakub Fiser"
+      ],
+      "abstract": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs directly, either as text or through an interactive control UI. For training, we extract keyframes from augmented professional motion-graphics templates, whose deterministic execution gives the exact geometry and timing of every entity, and fine-tune a pretrained video diffusion transformer with low-rank adapters. Trained solely on motion graphics, the model follows these programs more closely than existing controls, including on realistic videos and editing. On realistic and motion-graphics benchmarks with exact spatiotemporal references, Program2Video achieves better geometric and temporal accuracy than multiple baselines and commonly used input representations, which a user study and a VLM judge additionally confirm. On Physics-IQ Verified, it lifts the base model Wan 2.2 by +12 pts. Code and benchmarks will be released upon acceptance. Project webpage at https://program2video.github.io/",
+      "published": "2026-12-08T18:55:21Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13678",
+      "pdf_url": "https://arxiv.org/pdf/2612.13678",
+      "summary_zh": "现有视频生成中，文本与图像提示难以精确指定布局、运动和时序，而点轨迹或3D代理等稠密控制又难以编写和编辑。Program2Video 提出用领域特定语言编写的紧凑视觉程序作为统一控制词汇，经编译器计算运动并栅格化为可预览、可编辑的控制视频，再用低秩适配器微调预训练视频扩散Transformer。该方法在真实视频与动态图形基准上取得更高的几何与时序精度，在Physics-IQ Verified上较Wan 2.2提升12分，并获用户研究与VLM评审确认。",
+      "summary_en": "Text and image prompts leave layout, motion, and timing underspecified in video generation, while dense controls such as point tracks or 3D proxies are hard to author and edit predictably. Program2Video controls video with compact visual programs written in a domain-specific language, whose compiler computes motion and rasterizes it into a previewable, editable control video, then fine-tunes a pretrained video diffusion transformer with low-rank adapters. It achieves better geometric and temporal accuracy than multiple baselines and common input representations on realistic and motion-graphics benchmarks, lifts Wan 2.2 by +12 points on Physics-IQ Verified, and is confirmed by a user study and a VLM judge.",
+      "highlights_zh": [
+        "以视觉程序DSL统一编码多因素控制",
+        "Physics-IQ Verified较Wan 2.2提升12分",
+        "可预览可编辑，便于用户与LLM代理编写"
+      ]
+    },
+    {
+      "id": "2612.13667",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "authors": [
+        "Mina Mikhael"
+      ],
+      "abstract": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against the models' own answers. From each model's final layer, we extract one hidden state after the premise, the hypothesis, and at the last token of the prompt. A linear probe is trained on 4,000 balanced training examples to predict the label. On the test set, hypothesis-end balanced accuracy is 91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct. Both results exceed the performance of the models' behavioral answers. Llama itself predicts No for every test item (50.0% balanced accuracy), providing a dissociation between the behavior and the representation. This is also seen with Qwen, as its answers are near chance (53%, 95% interval 50.6-55.4%). These findings show that the answer is available to a linear decoder in both models, even when it is not reflected in their answers.",
+      "published": "2026-12-08T18:46:57Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13667",
+      "pdf_url": "https://arxiv.org/pdf/2612.13667",
+      "summary_zh": "语言模型有时隐藏状态中编码了正确信息却未在输出中体现，本文在Corr2Cause基准上检验这一表征与行为的差距。作者对两个指令微调模型提取前提后、假设后及提示末token的隐藏状态，训练线性探针预测因果标签，并与模型自身答案对比。结果显示探针平衡准确率（Llama-3.1-8B为91.2%，Qwen2.5-7B为88.3%）显著高于模型行为答案（分别为50.0%和53%），表明正确答案可被线性解码器读出而不反映在输出中。",
+      "summary_en": "Language models may encode correct information in hidden states without outputting it; this work tests that representation-behavior gap on the Corr2Cause benchmark. The authors extract hidden states after the premise, hypothesis, and final prompt token from two instruction-tuned models, train linear probes to predict causal labels, and compare against the models' own answers. Probe balanced accuracy (91.2% for Llama-3.1-8B-Instruct and 88.3% for Qwen2.5-7B-Instruct) far exceeds behavioral accuracy (50.0% and 53%), showing the correct answer is linearly decodable even when not reflected in outputs.",
+      "highlights_zh": [
+        "线性探针解码隐藏状态因果信息",
+        "探针准确率91.2%远超行为50%",
+        "揭示表征与行为解离现象"
+      ]
+    },
+    {
+      "id": "2612.13660",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "authors": [
+        "Takuo Hamaguchi"
+      ],
+      "abstract": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To establish it, we begin with an inherent Kronecker structure that stratifies neural networks into nested stages, along which Cancellation Tension gates effective capacity regardless of width. To connect these stages to mild data assumptions that hold broadly in practice, we introduce two bridges between model and data: the Cross-Hessian and discrete holonomy. Together, they show how SGD pinches Cancellation Tension early in training and cross-entropy loss releases it stage by stage. Remarkably, this resolves the rethinking-generalization puzzle directly in the actual and practical setting of deep learning--without infinite-width limits, continuous-time or SDE approximations, full-batch assumptions, linear or squared-loss surrogates, or synthetic data generators--and the algebraic, variational, and discrete-dynamical core of all main theorems is machine-checked in Lean 4.",
+      "published": "2026-12-08T18:41:26Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13660",
+      "pdf_url": "https://arxiv.org/pdf/2612.13660",
+      "summary_zh": "深度学习模型能记住100%随机标签却在结构化数据上泛化，这一矛盾长期缺乏令人满意的解释。论文提出“相干拟合”机制，借助Kronecker结构将网络分层，并用Cross-Hessian与离散holonomy连接模型与数据，说明SGD如何通过Cancellation Tension迫使模型先学习共享的简单特征、再逐步细化，而随机标签因无共享特征直接跳向记忆。该工作在实际深度学习设定下（无需无限宽度、连续时间或线性替代假设）直接解决了再思考泛化难题，且主要定理的核心已在Lean 4中机器验证。",
+      "summary_en": "Deep models memorize 100% random labels yet generalize on structured data, a puzzle lacking a satisfying explanation. The paper proposes coherent fitting: a Kronecker structure stratifies networks into nested stages where Cancellation Tension gates capacity, bridged to mild data assumptions via the Cross-Hessian and discrete holonomy, showing SGD pinches tension early and cross-entropy releases it stage by stage while random labels jump straight to memorization. This resolves the rethinking-generalization puzzle in the practical deep-learning setting without infinite-width, continuous-time, or linear-surrogate assumptions, with core theorems machine-checked in Lean 4.",
+      "highlights_zh": [
+        "提出相干拟合与Cancellation Tension棘轮机制",
+        "无需无限宽度等理想假设即解决泛化谜题",
+        "核心定理经Lean 4机器验证，可靠性高"
+      ]
+    },
+    {
+      "id": "2612.13658",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "authors": [
+        "Stephen Kiilu",
+        "Kimberly L. Ray",
+        "Austin J. Leigh",
+        "Franco Pestilli"
+      ],
+      "abstract": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.",
+      "published": "2026-12-08T18:40:24Z",
+      "primary_category": "q-bio.NC",
+      "categories": [
+        "q-bio.NC",
+        "cs.CL",
+        "q-bio.QM"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13658",
+      "pdf_url": "https://arxiv.org/pdf/2612.13658",
+      "summary_zh": "白质结构连接对理解脑发育、衰老和疾病至关重要，但文献快速增长且报告缺乏标准化，阻碍了自动化信息提取。作者开发了基于模式、由LLM驱动的白质提取框架，其核心是整合脑图谱、TractSeg等流程以及Uberon、SNOMED CT等生物医学本体构建的统一纤维束词汇表。在痴呆相关PubMed文章的人工标注数据集上评估，该框架使五个LLM中四个的纤维束提取F1分数最高提升18%（均q < 0.001），表明词汇引导的LLM提取可扩展白质研究综合，推动大规模元分析。",
+      "summary_en": "White matter structural connectivity is vital for understanding brain development, aging, and disease, but rapid literature growth and non-standardized reporting hinder automated information extraction. The authors developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines such as TractSeg, and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed dementia articles, the framework improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001), showing that vocabulary-guided LLM extraction can scale WM research synthesis and advance large-scale meta-analysis.",
+      "highlights_zh": [
+        "本体与图谱融合的统一纤维束词汇表",
+        "四个LLM的F1分数最高提升18%",
+        "可扩展白质文献大规模元分析"
+      ]
+    },
+    {
+      "id": "2612.13701",
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "authors": [
+        "Byungjun Kim",
+        "Hyunsoo Cha",
+        "Shengze Wang",
+        "Alex Trevithick",
+        "Shalini De Mello",
+        "Hanbyul Joo"
+      ],
+      "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants' body motions, the generator jointly produces the two participants' egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin's known geometry. We combine these correspondences across views to recover object poses, which update the twin and condition later views through its renders. We construct two-person interaction data with synchronized egocentric videos and ground-truth object states for training and evaluation. Our experiments show that updating the twin from generated video makes later views more consistent with object changes made by another participant. Our demonstrations in rooms reconstructed from real captures show how video generation and persistent shared state can support worlds that evolve through participants' interactions.",
+      "published": "2026-12-08T18:59:59Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13701",
+      "pdf_url": "https://arxiv.org/pdf/2612.13701",
+      "summary_zh": "多人在共享虚拟世界中交互时，一人造成的物体状态变化需在离开视野后持续存在并对后续观察者可见，而视频生成器难以跨视角、跨时间维持这些状态。论文提出Twin-in-the-Loop，将视频生成器与共享数字孪生耦合：生成器产生交互，几何解释器预测物体ID、NOCS图和深度以建立生成像素与孪生已知几何的对应，恢复物体位姿并更新孪生，再通过渲染条件化后续视角。实验表明从生成视频更新孪生可使后续视角与另一参与者造成的物体变化更一致，并在真实重建房间中展示了视频生成与持久共享状态支持世界随交互演化的能力。",
+      "summary_en": "When multiple people act in a shared virtual world, object changes made by one participant must persist out of view and be visible to later observers, yet video generators struggle to maintain such states across views and time. Twin-in-the-Loop couples a video generator with a shared digital twin: the generator produces interactions while a geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin's known geometry, recovering object poses that update the twin and condition later views via its renders. Experiments show that updating the twin from generated video makes later views more consistent with object changes made by another participant, and demonstrations in rooms reconstructed from real captures illustrate how video generation with persistent shared state can support worlds that evolve through interaction.",
+      "highlights_zh": [
+        "视频生成器与数字孪生闭环耦合",
+        "更新孪生提升跨视角状态一致性",
+        "支持多人交互世界持续演化"
+      ]
+    },
+    {
+      "id": "2612.13700",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "authors": [
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang",
+        "Zhao Wang",
+        "Zhengtao Wu",
+        "Hao Yan",
+        "Ge Wu",
+        "Hao Sun",
+        "Tao Liu",
+        "Yaqi Cai",
+        "Wei Li",
+        "Bo Zheng"
+      ],
+      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+      "published": "2026-12-08T18:59:55Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13700",
+      "pdf_url": "https://arxiv.org/pdf/2612.13700",
+      "summary_zh": "流式虚拟试穿不仅需要低延迟和高保真渲染，还需建模用户与服装的交互（如拉开外套、掀起帽子）。WearAct 构建了包含交互内容的三元组训练数据，设计了多任务训练范式，并提出事件引导的流式强化学习，在交互事件附近探索分叉轨迹并考虑未来轨迹计算奖励。实验表明其在公开基准和自建的 WearAct-Bench 上均达到最先进水平，推动了实用化交互式试穿的发展。",
+      "summary_en": "Streaming virtual try-on requires not only low latency and high-fidelity rendering but also modeling user-garment interactions such as opening a jacket or lifting a hood. WearAct builds interaction-rich training triplets, designs a multi-task training paradigm, and proposes event-guided streaming reinforcement learning that explores forked rollouts near interaction events and computes rewards over future trajectories. Experiments show state-of-the-art performance on both public benchmarks and the proposed WearAct-Bench, advancing practical interactive try-on.",
+      "highlights_zh": [
+        "事件引导流式强化学习建模交互",
+        "公开基准与WearAct-Bench均达SOTA",
+        "可用于电商实时交互试穿体验"
+      ],
+      "highlights_en": [
+        "Event-guided streaming RL for interaction",
+        "SOTA on public and WearAct-Bench",
+        "Enables real-time interactive e-commerce try-on"
+      ]
+    },
+    {
+      "id": "2612.13645",
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "authors": [
+        "Sweta Jena",
+        "Shruthi Muthukumar",
+        "Adithya Casichetty Addepalli",
+        "Likhit Bhogadi",
+        "Ronit Jalihal",
+        "Hemang Jain",
+        "Ponnurangam Kumaraguru"
+      ],
+      "abstract": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+      "published": "2026-12-08T18:28:55Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13645",
+      "pdf_url": "https://arxiv.org/pdf/2612.13645",
+      "summary_zh": "VLA模型将多模态输入映射为机器人动作，但其可解释性研究严重不足，且机器人数据稀缺限制了传统可解释性方法。本文提出一种基于稀疏自编码器（SAE）的推理时引导方法，直接作用于权重向量而非激活值，无需额外训练数据即可解耦多语义特征并精确放大目标概念。在OpenVLA-Libero10长程任务上，该方法将执行时间缩短0.5-1.42秒，并在特定引导强度下提升“fast”概念的任务成功率，确立了SAE权重空间引导框架对VLA模型的有效性并揭示了概念可控性的不对称性。",
+      "summary_en": "VLA models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored and scarce robotics data constrains conventional interpretability methods. We propose an inference-time Sparse Autoencoder (SAE)-based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. On OpenVLA-Libero10 long-horizon tasks, our SAE-based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths for the concept 'fast', establishing the effectiveness of SAE-based weight-space steering for VLA models and surfacing fundamental asymmetries in concept controllability.",
+      "highlights_zh": [
+        "SAE直接作用于权重向量而非激活值",
+        "执行时间缩短0.5-1.42秒并提升成功率",
+        "无需额外数据，揭示概念可控性不对称"
+      ]
+    },
+    {
+      "id": "2612.13621",
+      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+      "authors": [
+        "Quan Meng",
+        "Snehal Jauhri",
+        "Angela Dai"
+      ],
+      "abstract": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically interactive twins, with instance, part, articulation, material, and physical property annotations. From a multi-view image capture of a scene, we reconstruct it as an editable, part-based scene program. The scene programs are constructed by multimodal LLM agents orchestrated to create reusable part-based object programs specifying objects, parts, joints, and physical properties. To achieve accurate alignment to the real observations, we introduce a part-aware geometric alignment to fit rigid alignment, joint states, and local nonrigid corrections. To produce physically interactive reconstructions, we use observation-grounded physical refinement, combining visual, geometric, and physical checks to guide reconstruction at both object and scene levels, addressing penetration, instability, and articulation motion.",
+      "published": "2026-12-08T18:09:38Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13621",
+      "pdf_url": "https://arxiv.org/pdf/2612.13621",
+      "summary_zh": "真实场景重建不仅需要几何细节，还需恢复由小物体、可动部件和杂乱布局所体现的物理结构。SimNet++将全部1006个ScanNet++场景重建为物理可交互孪生体，利用多模态LLM智能体生成基于部件的场景程序，并通过部件感知几何对齐与观测驱动的物理精修实现精确对齐和物理合理性。该数据集提供实例、部件、关节、材质与物理属性标注，为构建可编辑、可交互的真实世界数字副本提供了重要基础。",
+      "summary_en": "Real scene reconstruction requires recovering not only detailed geometry but also the physical structure underlying small objects, movable parts, and cluttered arrangements. SimNet++ reconstructs all 1006 ScanNet++ scenes as physically interactive twins, using multimodal LLM agents to build part-based scene programs and introducing part-aware geometric alignment plus observation-grounded physical refinement. The dataset provides instance, part, articulation, material, and physical property annotations, offering a foundation for editable and physically interactive digital twins of real-world scenes.",
+      "highlights_zh": [
+        "LLM智能体生成部件级场景程序",
+        "全量1006场景物理可交互重建",
+        "支撑机器人仿真与场景编辑"
+      ]
+    },
+    {
+      "id": "2612.13675",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "authors": [
+        "Yaoyin Zhang",
+        "Chongjun Tu",
+        "Zhibo Wang",
+        "Wei Cheng",
+        "Shuang Li",
+        "Difan Zou",
+        "Gang Yu"
+      ],
+      "abstract": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns to predict these targets with an autoregressive cross-entropy loss that is optimized jointly with the RL objective, so action learning also receives supervision from multi-step state evolution. With Qwen2.5-7B-Instruct, OSCP reaches average task success rates of 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 percentage points and PaW by 6.5 and 3.4 percentage points, respectively. On ScienceWorld, it needs 40.6% fewer collected rollouts than GRPO to reach a 40% training success rate. OSCP requires no additional environment interaction or separate world model, and it adds no inference-time cost.",
+      "published": "2026-12-08T18:54:25Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.13675",
+      "pdf_url": "https://arxiv.org/pdf/2612.13675",
+      "summary_zh": "基于基础模型的智能体在复杂交互任务中面临环境交互有限、监督信号不足的问题，现有辅助预测方法仅重建下一文本观测，目标冗余且只覆盖单步转移。OSCP从成功轨迹中提取任务相关状态变化并按时间排序，在多个交互步以历史加预测指令为查询、以有序状态变化序列为目标，用自回归交叉熵损失与RL目标联合优化，无需额外交互或独立世界模型。在ALFWorld和WebShop上平均成功率分别达84.6%和73.9%，显著超越GRPO与PaW，并在ScienceWorld上减少40.6%的rollout需求，且不增加推理开销。",
+      "summary_en": "Foundation-model agents in complex interactive tasks need more supervision from limited environment interactions, yet existing auxiliary prediction methods only reconstruct the next textual observation, yielding redundant targets that cover a single transition. OSCP extracts task-relevant state changes from successful trajectories, orders them in time, and at multiple interaction steps uses the history plus a prediction instruction as query with the ordered state-change sequence until task success as target, optimizing an autoregressive cross-entropy loss jointly with the RL objective without extra interaction or a separate world model. It achieves 84.6% on ALFWorld and 73.9% on WebShop, outperforming GRPO by 9.5 and 5.8 points and PaW by 6.5 and 3.4 points, needs 40.6% fewer rollouts than GRPO on ScienceWorld, and adds no inference-time cost.",
+      "highlights_zh": [
+        "有序多步状态变化作为辅助预测目标",
+        "ALFWorld 84.6%、WebShop 73.9%成功率",
+        "无需额外交互与世界模型，零推理开销"
+      ]
+    }
+  ]
+}
