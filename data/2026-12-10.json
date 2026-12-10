@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-10",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.15491",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "authors": [
+        "Yunjae Won",
+        "Hyeonbin Hwang",
+        "Minjoon Seo",
+        "Seong Joon Oh"
+      ],
+      "abstract": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning substantially improves the reward's training effectiveness, whereas positive steering using privileged information or behavioral descriptions yields only marginal gains. We analyze this asymmetry through the Steering-Success Rate, defined as the probability that a completion from the steered policy is preferred over (for positive steering) or dispreferred to (for negative steering) one from the base policy. We theoretically show that this quantity is related to the converged student's win rate over its KL-regularized reference policy under certain conditions. Through ablations, we show that training performance follows the trend of the Steering-Success Rate of its corresponding contrastive reward. In particular, negative steering consistently achieves higher success rates than positive steering, and improving its reliability further enhances the reward's training effectiveness. Together, our results establish natural-language steering as a simple and intuitive approach to contrastive distillation, while highlighting Steering-Success Rate as a useful criterion for designing effective contrastive rewards.",
+      "published": "2026-12-09T18:59:52Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15491",
+      "pdf_url": "https://arxiv.org/pdf/2612.15491",
+      "summary_zh": "对比蒸馏通过两个教师策略的对数概率差定义奖励来训练学生策略，但现有方法需对比任务特定的RL教师与基座策略，难以扩展到更大模型和更广任务。本文提出用自然语言描述将强教师引导为负面版本，与自身对比，从而无需任务特定RL训练，并提供可解释的对比奖励控制方式。在数学推理任务上，负面引导（指向错误或不严谨推理）显著提升奖励训练效果，而正面引导收益甚微；作者通过Steering-Success Rate理论分析并验证训练表现与该指标趋势一致，确立了自然语言引导作为简洁直观的对比蒸馏方法。",
+      "summary_en": "Contrastive distillation trains a student policy with a reward defined by the log-probability gap between two teacher policies, but prior work contrasts a task-specific RL-trained teacher with a base policy, limiting scalability to larger teachers and broader domains. We propose contrasting a strong teacher with a negatively steered version of itself via a natural-language description of undesirable behavior, removing the need for task-specific RL training while giving a simple, interpretable way to control contrastive rewards. On mathematical reasoning tasks, negative steering toward incorrect or non-rigorous reasoning substantially improves training effectiveness whereas positive steering yields only marginal gains; we analyze this asymmetry via Steering-Success Rate, theoretically relate it to the converged student's win rate over its KL-regularized reference, and show training performance follows this metric, establishing natural-language steering as a simple and intuitive approach to contrastive distillation.",
+      "highlights_zh": [
+        "用自然语言负面引导教师替代RL教师",
+        "负面引导显著优于正面引导",
+        "Steering-Success Rate可指导奖励设计"
+      ]
+    },
+    {
+      "id": "2612.15488",
+      "title": "On the science of autonomous research and discovery I",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida",
+        "Sanae Lotfi",
+        "Andrey Gromov"
+      ],
+      "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking into where fresh ideas are generated, we define core diversity metrics that allow us to measure diversity collapse and cluster ideas into identifiable families. Finally, we characterize multiagent acceleration by a tradeoff between computational cost and time and show that compute efficiency and acceleration exhibit a power law scaling with the agent count. In our synthetic model, we find that a tuned single agent is almost always more compute efficient than a multiagent team, while the computational cost of acceleration from parallelization depends on the communication pattern, agent strategy, and the task.",
+      "published": "2026-12-09T18:59:03Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cond-mat.dis-nn",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15488",
+      "pdf_url": "https://arxiv.org/pdf/2612.15488",
+      "summary_zh": "论文针对多智能体自主研究系统（MARS）缺乏统一评估框架的问题，提出将系统性能分解为持续学习、想法多样性和多智能体加速三个可测量维度。作者结合合成物理风格理论模型与前沿LLM在真实优化任务上的爬山实验，系统刻画性能随任务结构、智能体策略和通信模式的变化规律。研究发现持续学习先单调上升后饱和并转为由新想法驱动的极值行为，多智能体加速与计算效率随智能体数量呈幂律缩放，且调优的单智能体在计算效率上几乎总优于多智能体团队。",
+      "summary_en": "The paper addresses the lack of a unified evaluation framework for Multiagent Autonomous Research Systems (MARS) by decomposing performance into continual learning, idea diversity, and multiagent speedup. It combines synthetic physics-style theoretical models with frontier LLMs hill-climbing real optimization tasks in a simple harness loop to characterize how performance depends on task structure, agent strategy, and communication patterns. Results show continual learning rises monotonically then saturates into an extremal regime driven by novel ideas, multiagent acceleration and compute efficiency scale as power laws with agent count, and a tuned single agent is almost always more compute-efficient than a multiagent team.",
+      "highlights_zh": [
+        "三维度分解MARS性能并定义核心多样性指标",
+        "持续学习先升后饱和，转为新想法驱动",
+        "单智能体计算效率几乎总优于多智能体团队"
+      ]
+    },
+    {
+      "id": "2612.15470",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Rongze Tang",
+        "Wentao Jiang",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Xinchang Zhang",
+        "Zekai Chen",
+        "Lihong Wang",
+        "Liangwei Qin",
+        "Yiping Ma",
+        "Shuohang Zhang",
+        "Haisheng Su",
+        "Fengli Xu",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "abstract": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%.",
+      "published": "2026-12-09T18:51:44Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15470",
+      "pdf_url": "https://arxiv.org/pdf/2612.15470",
+      "summary_zh": "现有端到端强化学习将历史帧与思考拼接成不断增长的转录，在LIBERO上耗费33k H100 GPU小时并触及256k上下文上限，而蒸馏方法依赖闭源教师与外部3D工具。Phycoder将场景理解编译为可执行的6-DoF运动块，在恒定马尔可夫状态中保留原生<think>，并通过SPARK框架的状态对齐信用分配、平衡思考-动作梯度和前沿自回放进行训练。从Qwen3.8-27B基座在40个LIBERO任务上从零训练，Phycoder以3.1k H100 GPU小时达到75.0%超越PEAR的74.4%，计算量减少10倍以上，并在LIBERO-Plus上以72.5%零样本领先10.3个百分点。",
+      "summary_en": "Existing end-to-end RL pipelines concatenate all past frames and thoughts into a growing transcript, spending 33k H100 GPU-hours on LIBERO and hitting 256k context limits, while distillation pipelines rely on closed-source teachers and external 3D tools. Phycoder compiles scene understanding into executable 6-DoF motion chunks within a constant Markov state of live RGB views and verified physical receipts while preserving native <think>, trained by SPARK via state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay. Trained from Qwen3.8-27B across all 40 LIBERO tasks from Step 0, Phycoder reaches 75.0% versus PEAR's 74.4% in 3.1k H100 GPU-hours with over 10x less compute, and achieves 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 points.",
+      "highlights_zh": [
+        "恒定马尔可夫状态+原生思考的物理编码",
+        "3.1k GPU小时达75.0%，超PEAR且省10倍算力",
+        "零演示零3D工具，但依赖仿真奖励"
+      ],
+      "highlights_en": [
+        "Constant Markov state with native thinking",
+        "75.0% in 3.1k GPU-hours, 10x less compute",
+        "Zero demos/3D tools, but relies on sim rewards"
+      ]
+    },
+    {
+      "id": "2612.15467",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "authors": [
+        "Yongjun He",
+        "Boran Han",
+        "Annan Yu",
+        "Yu Huang",
+        "Xiyuan Zhang",
+        "Bernie Wang",
+        "Shuai Zhang"
+      ],
+      "abstract": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range of accuracy-latency trade-offs, creating an opportunity to accommodate requests with diverse compute budgets. Exploiting this flexibility requires improving both model quality at target recurrence depths and system efficiency when serving requests with heterogeneous compute budgets. This paper presents MixLoop, a system for mixed-depth serving of looped language models (LoopLMs) that efficiently serves requests with heterogeneous, user-specified compute budgets. At its core is a depth-specific low-rank adaptation scheme, which independently trains adapters for each target total recurrence depth on a shared recurrent backbone. We co-design a serving system around this adaptation scheme, adopting loop-level scheduling and a new depth-aware memory-management design. Our theoretical analysis establishes sufficient conditions for depth-specific adaptation to reduce cross-entropy at a fixed depth, accounting for approximation, optimization, and generalization errors. Our evaluation shows that MixLoop achieves up to 2.36x the throughput of prior approaches built on state-of-the-art serving systems, with lower latency when serving requests with heterogeneous compute budgets.",
+      "published": "2026-12-09T18:50:22Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15467",
+      "pdf_url": "https://arxiv.org/pdf/2612.15467",
+      "summary_zh": "循环语言模型通过可变循环深度提供精度-延迟权衡，但需同时提升目标深度下的模型质量和异构计算预算请求的服务效率。MixLoop提出深度特定低秩适配方案，在共享循环主干上为每个目标总循环深度独立训练适配器，并协同设计循环级调度与深度感知内存管理。实验表明其吞吐量最高达现有先进服务系统的2.36倍，且异构预算请求下延迟更低。",
+      "summary_en": "Looped language models offer accuracy-latency trade-offs via variable recurrence depth, but require both better model quality at target depths and efficient serving of requests with heterogeneous compute budgets. MixLoop introduces depth-specific low-rank adaptation, training independent adapters for each target total recurrence depth on a shared recurrent backbone, co-designed with loop-level scheduling and depth-aware memory management. Evaluation shows up to 2.36x throughput over prior approaches on state-of-the-art serving systems with lower latency for heterogeneous-budget requests.",
+      "highlights_zh": [
+        "深度特定低秩适配共享循环主干",
+        "吞吐量最高提升2.36倍",
+        "支持异构计算预算的高效服务"
+      ]
+    },
+    {
+      "id": "2612.15445",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "authors": [
+        "Yuxiao Qu",
+        "David Acuna",
+        "Jan Kautz",
+        "Ruslan Salakhutdinov",
+        "Aviral Kumar"
+      ],
+      "abstract": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient reliable, not noisy feedback is quite expensive. We introduce PESTO, or \"Paper-Extracted Surrogate Task Optimization\", an approach for improving a model's ability to provide research guidance by learning from focused research tasks from scientific papers. We decompose papers into connected decisions such as identifying literature gaps, proposing methods, designing experiments, and interpreting results, and turn them into shorter-horizon problems with criterion-level rubric rewards. Applying this construction across many papers makes individual decisions easier to evaluate while drawing supervision from a broad range of published research approaches. We train a 27B-parameter model with SFT followed by RL on tasks derived from ICML, ICLR, NeurIPS, and arXiv papers on AI/ML. Training improves performance on held-out research tasks and transfers to more open-ended settings where proposed ideas need to be implemented and evaluated. PESTO improves downstream research outcomes and shows qualitative evidence of broader exploration. In a case study, it develops an extension that improves upon the reproduced baseline of an ICML 2026 oral paper excluded from our training corpus.",
+      "published": "2026-12-09T18:40:59Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15445",
+      "pdf_url": "https://arxiv.org/pdf/2612.15445",
+      "summary_zh": "训练语言模型解决开放式研究问题很困难，因为难以将有效反馈可靠归因于具体研究决策，直接指定中间奖励又过于规定性且获取可靠反馈成本高昂。PESTO将论文分解为文献空白识别、方法提出、实验设计等相互关联的决策，转化为带准则级评分奖励的短周期任务，并在ICML、ICLR、NeurIPS和arXiv论文衍生的任务上以SFT加RL训练27B参数模型。训练提升了留出研究任务表现并迁移到更开放式场景，下游研究结果改善且展现出更广探索，案例研究中甚至改进了未纳入训练语料的ICML 2026口头论文复现基线。",
+      "summary_en": "Training language models to make progress on open-ended research problems is hard because useful feedback is difficult to reliably attribute to individual research decisions, and directly specifying intermediate rewards can be overly prescriptive while reliable feedback is expensive to obtain. PESTO decomposes papers into connected decisions such as identifying literature gaps, proposing methods, designing experiments, and interpreting results, turning them into shorter-horizon problems with criterion-level rubric rewards, and trains a 27B-parameter model with SFT followed by RL on tasks derived from ICML, ICLR, NeurIPS, and arXiv papers. Training improves performance on held-out research tasks, transfers to more open-ended settings, improves downstream research outcomes with qualitative evidence of broader exploration, and in a case study develops an extension improving upon the reproduced baseline of an ICML 2026 oral paper excluded from the training corpus.",
+      "highlights_zh": [
+        "论文决策分解为短周期评分任务",
+        "27B模型经SFT+RL训练效果提升",
+        "可迁移至开放式研究但依赖论文"
+      ],
+      "highlights_en": [
+        "Decomposes paper decisions into rubric-scored short tasks",
+        "27B model trained with SFT then RL improves results",
+        "Transfers to open-ended research but depends on papers"
+      ]
+    },
+    {
+      "id": "2612.15433",
+      "title": "Can Language Models Learn from Failures Alone at Test Time?",
+      "authors": [
+        "Songtao Wang",
+        "Quang Hieu Pham",
+        "Xi Ye"
+      ],
+      "abstract": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only from failures, without such fine-grained feedback? We adapt a range of existing optimization methods to this regime and propose Controlled Redistribution (CoRed), which treats failure-only TTT as controlled reshaping of the model's token-level predictive distribution. Across countdown games, math, and code tasks, CoRed improves both solvability and sample efficiency. On challenging math problems, CoRed enables Qwen3-4B-Instruct to solve more than as many problems as the frozen base model within 4,096 attempts, while substantially reducing the number of attempts required to reach the first correct solution on problems that the base model can eventually solve within 4,096 attempts. Our results demonstrate that substantial test-time adaptation is possible even when learning from failures alone.",
+      "published": "2026-12-09T18:33:24Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15433",
+      "pdf_url": "https://arxiv.org/pdf/2612.15433",
+      "summary_zh": "测试时训练通常依赖细粒度标量奖励进行爬山式优化，本文研究仅从失败信号中学习时测试时训练能达到何种程度。作者将多种现有优化方法适配到该场景，并提出受控重分配（CoRed），将仅失败TTT视为对模型词级预测分布的受控重塑。在倒计时游戏、数学和代码任务上，CoRed提升了可解性和样本效率，使Qwen3-4B-Instruct在4096次尝试内解决更多数学难题并显著减少首次正确所需尝试数，表明仅凭失败也能实现可观的测试时自适应。",
+      "summary_en": "Test-time training (TTT) typically relies on fine-grained scalar rewards in hill-climbing settings; this paper asks how far TTT can go when learning only from failures without such feedback. The authors adapt existing optimization methods to this regime and propose Controlled Redistribution (CoRed), which treats failure-only TTT as controlled reshaping of the model's token-level predictive distribution. Across countdown games, math, and code tasks, CoRed improves solvability and sample efficiency, enabling Qwen3-4B-Instruct to solve more challenging math problems within 4,096 attempts and substantially reducing attempts to the first correct solution, showing substantial test-time adaptation is possible from failures alone.",
+      "highlights_zh": [
+        "仅用失败信号做测试时训练",
+        "4096次内解更多数学难题",
+        "减少首次正确尝试次数"
+      ]
+    },
+    {
+      "id": "2612.15490",
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "authors": [
+        "Xuyi Yang",
+        "Xiaohan Wang",
+        "Wenhao Zhang",
+        "Chenlong Wang",
+        "Ziyu Xu",
+        "Hohin Kwan",
+        "Zheng Ji",
+        "Songlin Yang",
+        "Anyi Rao"
+      ],
+      "abstract": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate answer generation in parallel on shared visual features, moving part of answer computation before triggering while maintaining continuous observation. A temporal notification module learns when to deliver these candidates through request-level sequence supervision, treating valid notification times for each event as alternatives while jointly constraining event coverage, response timing, and notification counts. We further introduce JIT-Respond and request fulfillment rate (RFR) to evaluate complete request fulfillment across single-occurrence, recurring-event, and no-event monitoring scenarios. On JIT-Respond, StreamJIT achieves an RFR of 38.96%, compared with 15.58% for its Qwen3-VL-4B-Instruct backbone baseline. This work highlights the effectiveness of duplex architecture for streaming video models, paving the way for future bounded-memory streaming systems.",
+      "published": "2026-12-09T18:59:31Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15490",
+      "pdf_url": "https://arxiv.org/pdf/2612.15490",
+      "summary_zh": "主动流式视频交互要求系统持续监控并在目标事件发生时及时响应，但现有方法将答案生成置于触发后的关键路径上，且仅靠事件覆盖率无法判断通知时机与频率是否满足监控请求。StreamJIT提出双工架构，在共享视觉特征上并行推进感知与候选答案生成，将部分答案计算前移至触发之前，并用时序通知模块通过请求级序列监督学习何时投递候选答案，同时约束事件覆盖、响应时机与通知次数。在JIT-Respond基准上，StreamJIT的请求满足率（RFR）达到38.96%，显著高于Qwen3-VL-4B-Instruct基线的15.58%，凸显了双工架构在流式视频模型中的有效性，为未来有界内存流式系统奠定基础。",
+      "summary_en": "Proactive streaming video interaction requires systems to continuously monitor and respond promptly when target events occur, yet existing methods place answer generation on the post-trigger critical path and event coverage alone cannot establish whether notification timing and frequency satisfy the monitoring request. StreamJIT introduces a duplex architecture that advances perception and candidate answer generation in parallel over shared visual features, moving part of answer computation before triggering, and a temporal notification module that learns when to deliver candidates via request-level sequence supervision while jointly constraining event coverage, response timing, and notification counts. On JIT-Respond, StreamJIT achieves a request fulfillment rate (RFR) of 38.96% versus 15.58% for its Qwen3-VL-4B-Instruct backbone baseline, demonstrating the effectiveness of duplex architecture for streaming video models and paving the way for future bounded-memory streaming systems.",
+      "highlights_zh": [
+        "双工架构并行感知与候选答案生成",
+        "RFR达38.96%，基线仅15.58%",
+        "面向有界内存流式视频系统"
+      ],
+      "highlights_en": [
+        "Duplex architecture parallelizes perception and answer generation",
+        "RFR 38.96% vs. 15.58% backbone baseline",
+        "Paves way for bounded-memory streaming systems"
+      ]
+    },
+    {
+      "id": "2612.15489",
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "authors": [
+        "Thao Nguyen",
+        "Viet Nguyen",
+        "Krishna Kumar Singh",
+        "Eli Shechtman",
+        "Alexei A. Efros",
+        "Yong Jae Lee",
+        "Yuheng Li"
+      ],
+      "abstract": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage. Our results highlight the importance of learning not just what to see, but what to remember for personal AI agents.",
+      "published": "2026-12-09T18:59:28Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15489",
+      "pdf_url": "https://arxiv.org/pdf/2612.15489",
+      "summary_zh": "标准图像描述只孤立地描述单张图片，忽略了让图像有意义的个人上下文与跨图像关联。本文提出pix2mem-agent记忆写作智能体，通过强化学习与兼顾上下文信息量和视觉保真度的双重奖励训练，自主探索用户长期照片历史并连接跨图像、跨时间的相关观察，将孤立描述转化为个性化视觉记忆。实验表明下游问答得分提升12.3%且减少任务智能体token消耗，说明个人AI智能体不仅要学会看什么，更要学会记住什么。",
+      "summary_en": "Standard image captioning describes images in isolation, overlooking the personal context and cross-image connections that make them meaningful. We introduce pix2mem-agent, a memory-writing agent trained with reinforcement learning under a dual reward balancing contextual informativeness and visual fidelity, which autonomously explores users' long-term photo histories and enriches captions with personalized information. Experiments show a 12.3% improvement in downstream question-answering scores while reducing task-agent token usage, highlighting that personal AI agents must learn not just what to see but what to remember.",
+      "highlights_zh": [
+        "强化学习双奖励训练记忆写作智能体",
+        "下游问答提升12.3%且省token",
+        "提升个人AI长期记忆能力"
+      ]
+    },
+    {
+      "id": "2612.15479",
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
+      "authors": [
+        "Pang-Chi Lo",
+        "Kashu Yamazaki",
+        "Yash Jangir",
+        "Brian Yang",
+        "Yidi Zhang",
+        "Katerina Fragkiadaki"
+      ],
+      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost.",
+      "published": "2026-12-09T18:55:23Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15479",
+      "pdf_url": "https://arxiv.org/pdf/2612.15479",
+      "summary_zh": "机器人策略的大规模评估仍是瓶颈：真实测试成本高且难复现，仿真基准又需大量环境工程和手工任务评估器。RobotArena∞ 360 仅凭单张真实操作环境图像，结合生成式高斯重建、度量对齐与碰撞感知几何构建3D交互数字孪生，并引入编码智能体将自然语言任务翻译为基于仿真状态的确定性程序，实现可解释的里程碑分解与连续进度评分。在DROID的20个环境上评测六种先进策略，揭示了二元成功率掩盖的性能差异，且智能体生成的评估器比VLM评分更贴近人类判断，同时指出阴影、控制器动力学与推理延迟等仿真失配来源，将现有机器人数据集转化为可编程评估平台。",
+      "summary_en": "Evaluating robot policies at scale remains a bottleneck: real-world testing is costly and hard to reproduce, while simulation benchmarks demand heavy environment engineering and hand-designed task evaluators. RobotArena∞ 360 builds a fully 3D interactive digital twin from a single real manipulation image via generative Gaussian reconstruction with metric alignment and collision-aware geometry, and introduces agentic scoring in which a coding agent translates natural-language tasks into deterministic programs over simulator state for interpretable milestone decomposition and continuous progress measurement. Benchmarking six state-of-the-art policies across 20 DROID environments reveals performance differences hidden by binary success, shows agent-generated evaluators align better with human judgment than VLM-based scoring, and identifies key simulation-mismatch sources (shadows, controller dynamics, inference latency), turning existing robot datasets into programmable evaluation platforms with far less human effort and cost.",
+      "highlights_zh": [
+        "单图构建3D数字孪生并支持任意视角",
+        "智能体生成确定性程序替代VLM评分",
+        "揭示二元成功率掩盖的策略差异"
+      ]
+    },
+    {
+      "id": "2612.15420",
+      "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+      "authors": [
+        "Aurora Rossi",
+        "Rohit Menon",
+        "Petra Mutzel",
+        "Maren Bennewitz"
+      ],
+      "abstract": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do not explicitly exploit them. We analyze how respecting these symmetries affects not only prediction consistency but also the architectural complexity. We show that, with an appropriate geometric representation, a simple per-organ linear projection followed by leaf self-attention matches the leaf-ranking performance of state-of-the-art graph neural network (GNN) architectures. Combined with a Vector Neuron (VN) encoder, the model guarantees invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0° and 90°, whereas the scene-graph model SG-DOR drops from 0.906 to 0.817. Trained only on synthetic peppers, it transfers without fine-tuning to real tomato and maize scans (0.939 and 0.833 versus 0.412 and 0.615), outperforming SG-DOR even after it is fine-tuned on these crops. In iterative viewpoint selection, starting from a single partial view, it finds a view with less than 20\\% occlusion for 96.9\\% of fruits within three choices.",
+      "published": "2026-12-09T18:22:17Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.15420",
+      "pdf_url": "https://arxiv.org/pdf/2612.15420",
+      "summary_zh": "农业机器人采摘或监测果实时需处理叶片遮挡，但现有学习模型未显式利用该问题固有的几何对称性。作者提出几何感知3D场景图，用逐器官线性投影加叶片自注意力配合Vector Neuron编码器，保证绕重力旋转下的不变遮挡预测与等变视角选择。该方法在0°和90°均达0.942 NDCG@3，仅用合成辣椒训练即可零微调迁移到真实番茄和玉米（0.939/0.833），三轮视角选择内为96.9%果实找到遮挡低于20%的视角。",
+      "summary_en": "Agricultural robots harvesting or monitoring fruits must handle leaf-induced occlusions, yet existing learned models do not explicitly exploit the inherent geometric symmetries of this problem. The authors propose a geometry-aware 3D scene graph using a simple per-organ linear projection with leaf self-attention and a Vector Neuron encoder, guaranteeing invariant occlusion predictions and equivariant viewpoint selection under rotations about gravity. It achieves 0.942 NDCG@3 at both 0° and 90°, transfers from synthetic peppers to real tomato and maize scans without fine-tuning (0.939 and 0.833), and finds views with under 20% occlusion for 96.9% of fruits within three choices.",
+      "highlights_zh": [
+        "几何对称性显式建模简化架构",
+        "0°/90°均达0.942 NDCG@3",
+        "零微调跨作物迁移，需真实数据验证"
+      ],
+      "highlights_en": [
+        "Explicit geometric symmetry simplifies architecture",
+        "0.942 NDCG@3 at both 0° and 90°",
+        "Zero-shot crop transfer; real-data validation needed"
+      ]
+    }
+  ]
+}
