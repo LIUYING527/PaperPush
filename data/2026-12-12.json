@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-12",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.17347",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "authors": [
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou",
+        "Vishal M. Patel",
+        "Lunbo Xu",
+        "Xiaohui Tao",
+        "Zhe Gan"
+      ],
+      "abstract": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
+      "published": "2026-12-10T18:59:59Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17347",
+      "pdf_url": "https://arxiv.org/pdf/2612.17347",
+      "summary_zh": "现有多模态深度研究系统多依赖单图检索并在文本域推理，缺乏跨图像证据聚合与视觉消歧能力。作者提出MI-MMSearch基准，含339个覆盖1至3图设置的问题，要求联合推理分散于多图与外部知识源的视觉与文本证据。评测显示先进多模态搜索智能体随图像数量增加性能显著下降，暴露跨图 grounding、规划与多模态工具使用缺陷，凸显未来研究智能体需更深整合视觉证据。",
+      "summary_en": "Existing multimodal deep research systems mostly rely on single-image retrieval and text-domain reasoning, lacking cross-image evidence aggregation and visual disambiguation. The authors introduce MI-MMSearch, a 339-question benchmark spanning 1- to 3-image settings that requires joint reasoning over visual and textual evidence distributed across multiple images and external knowledge sources. Evaluations show state-of-the-art multimodal search agents degrade significantly as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use, highlighting the need for deeper visual evidence integration in future research agents.",
+      "highlights_zh": [
+        "多图联合推理基准MI-MMSearch",
+        "图像增多时先进智能体性能显著下降",
+        "暴露跨图grounding与规划短板"
+      ]
+    },
+    {
+      "id": "2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "authors": [
+        "Cheng-De Fan",
+        "Mian-Heng Shan",
+        "Ming-Lun Lee",
+        "Kun-Ru Wu",
+        "Yu-Chee Tseng",
+        "Yao-Chih Lee",
+        "Jia-Bin Huang",
+        "Yu-Lun Liu"
+      ],
+      "abstract": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+      "published": "2026-12-10T18:59:33Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17336",
+      "pdf_url": "https://arxiv.org/pdf/2612.17336",
+      "summary_zh": "许多视频编辑需要改变动作与事件（如传球到位、球击倒球瓶），而非仅改变外观，但现有指令式编辑器和视频生成模型难以胜任这类运动编辑任务。本文提出一个智能体框架：先用编码智能体借助视觉工具将源视频运动测量为点轨迹，并编写代码把源轨迹转换为符合提示的目标轨迹，再用轨迹条件化的视频到视频模型生成编辑结果，最后智能体复查并按用户反馈修正轨迹。实验表明，该方法在动作、交互和物理事件编辑上相比开源编辑器与商业视频生成模型提升了编辑准确性和场景保持性。",
+      "summary_en": "Many video edits change what happens rather than how things look, such as making a pass reach another player or a ball knock down all ten pins, yet existing instruction-based editors and video generation models struggle with such motion edits. We present an agentic framework in which a coding agent measures source motion as point tracks using vision tools and writes code to convert them into target tracks for the prompt, followed by a track-conditioned video-to-video model that follows these tracks while unchanged tracks preserve the rest of the scene, with a fresh agent session reviewing and revising results. Experiments on edits to actions, interactions, and physical events show improved edit accuracy and preservation compared with open video editors and commercial video generation models.",
+      "highlights_zh": [
+        "用点轨迹显式指定运动，替代文本推断",
+        "编辑准确性与场景保持性优于基线",
+        "适用于动作、交互与物理事件编辑"
+      ]
+    },
+    {
+      "id": "2612.17344",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "authors": [
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan",
+        "Ivan Laptev",
+        "Fabio Pizzati"
+      ],
+      "abstract": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+      "published": "2026-12-10T18:59:55Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17344",
+      "pdf_url": "https://arxiv.org/pdf/2612.17344",
+      "summary_zh": "视频扩散模型能生成视觉逼真的场景，但常难以产生物理上合理的运动与交互，现有方法依赖单独预训练的视频理解模型来迁移知识。SoPhy提出自蒸馏方法：先将预训练视频扩散模型适配为关键帧插值模型作为教师，再让无关键帧信息的学生模型对齐二者中间特征的成对关系，从而把插值带来的物理合理性迁移到普通生成中，教师通过学生的指数移动平均更新。实验表明，该方法在大型预训练模型上相比表征对齐基线提升了物理合理性。",
+      "summary_en": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions, and existing approaches transfer knowledge from separately pretrained video understanding models. SoPhy introduces self-distillation: a pretrained video diffusion model is adapted to keyframe interpolation and used as a teacher for a student without keyframe information, with pairwise relations between their intermediate features aligned to transfer the physical plausibility benefits of interpolation, while the teacher is updated via an exponential moving average of the student. Experiments with large pretrained models show improved physical plausibility over representation alignment baselines.",
+      "highlights_zh": [
+        "用生成模型自身做物理合理性自蒸馏",
+        "大型预训练模型上超越表征对齐基线",
+        "无需外部理解模型，但依赖关键帧适配"
+      ],
+      "highlights_en": [
+        "Self-distills physical plausibility from the generative model itself",
+        "Outperforms representation alignment baselines on large pretrained models",
+        "No external understanding model needed, but relies on keyframe adaptation"
+      ]
+    },
+    {
+      "id": "2612.17340",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "authors": [
+        "Alejandro J. Garza",
+        "Duccio Malinverni",
+        "Nidhin Thomas",
+        "Franco Pellegrini",
+        "Debojyoti Das",
+        "Ishan Nadkarni",
+        "Mario Geiger",
+        "Mohammad Ghazi-Vakili",
+        "Roman Zubatyuk",
+        "Darcie Miller",
+        "M. Madan Babu",
+        "Emine Kucukbenli",
+        "Christoph Gorgulla"
+      ],
+      "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials. RhoVER also reproduces the noncovalent interactions that ab initio methods find where the antiviral drug lenacapavir binds the capsid of human immunodeficiency virus, which superposed atomic densities do not. In X-ray crystallography, RhoVER densities reproduce the improvements of explicit quantum calculations over conventional spherical-atom models, while in electron diffraction they reveal a hydrogen bond absent from a previously deposited structure. These results establish electron-density learning as a physics-based framework for predicting diverse observables without property-specific training, making electronic structure accessible at biological scales.",
+      "published": "2026-12-10T18:59:51Z",
+      "primary_category": "physics.chem-ph",
+      "categories": [
+        "physics.chem-ph",
+        "cs.LG",
+        "q-bio.BM"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17340",
+      "pdf_url": "https://arxiv.org/pdf/2612.17340",
+      "summary_zh": "所有基态性质都编码在电子密度中，但从头算方法计算昂贵，限制了模拟规模。作者提出RhoVER框架，从原子坐标直接预测小分子和蛋白质的电子密度，实现快速且达到从头算精度的性质预测。该方法在99%以上平衡结构上达到化学精度，可处理数十亿原子体系，并在X射线晶体学和电子衍射中复现量子计算改进、发现新氢键，使电子结构计算可扩展到生物尺度。",
+      "summary_en": "All ground-state properties are encoded in electron density, but ab initio methods are computationally expensive, restricting simulations to small systems and short timescales. The authors introduce RhoVER, a machine-learning framework that predicts electron densities of small molecules and proteins directly from atomic coordinates with ab initio-level accuracy. It achieves chemical accuracy for over 99% of equilibrium structures, scales to billions of atoms, reproduces quantum-level improvements in X-ray crystallography and reveals a hydrogen bond in electron diffraction, making electronic structure accessible at biological scales.",
+      "highlights_zh": [
+        "等变表示直接从坐标预测电子密度",
+        "99%以上平衡结构达化学精度",
+        "可扩展至数十亿原子生物体系"
+      ]
+    },
+    {
+      "id": "2612.17287",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "authors": [
+        "Masao Someki",
+        "Samuele Cornell",
+        "Kuang-Da Wang",
+        "Shinji Watanabe"
+      ],
+      "abstract": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe, ATLAS executes experiments and accumulates empirical knowledge to guide subsequent decisions. We evaluate ATLAS in two complementary settings: low-resource ASR tasks on seven languages for assessing the agent's capability to autonomously adapt systems, and the 100-hour subset of LibriSpeech as a controlled setting for analyzing compute and research labor efficiency. We compare against Optuna, a standard hyperparameter-optimization framework, zero-shot multilingual ASR baselines and expert human tuning in terms of ASR performance. Results suggest that autonomous agents can reduce manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages while requiring substantially less human effort.",
+      "published": "2026-12-10T18:47:10Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17287",
+      "pdf_url": "https://arxiv.org/pdf/2612.17287",
+      "summary_zh": "多语言ASR模型虽覆盖广泛，但适配新的低资源语言仍依赖大量人工试错，难以规模化。作者提出ATLAS——基于ESPnet3的开源智能体工作流，能根据自然语言目标和初始配方自动执行迭代实验并积累经验指导决策。在七种低资源语言及LibriSpeech 100小时子集上，ATLAS以显著更少的人力接近强非智能体基线性能，表明自主智能体可减少人工试错。",
+      "summary_en": "Multilingual ASR models cover many languages, but adapting them to a new low-resource language still requires substantial human trial-and-error that does not scale. The authors introduce ATLAS, an open-source agent workflow built on ESPnet3 that automates iterative experimentation, using a natural-language objective and initial recipe while accumulating empirical knowledge to guide decisions. Evaluated on seven low-resource languages and the 100-hour LibriSpeech subset against Optuna, zero-shot baselines, and expert tuning, ATLAS approaches strong non-agent performance on most languages with substantially less human effort, showing that autonomous agents can reduce manual trial-and-error in low-resource ASR.",
+      "highlights_zh": [
+        "智能体自动迭代实验并积累经验",
+        "多数语言接近强非智能体基线",
+        "大幅减少人工试错但仍有差距"
+      ]
+    },
+    {
+      "id": "2612.17271",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "authors": [
+        "Hanav Modasiya",
+        "R. Patrick Xian",
+        "Ahmed Alaa",
+        "Reza Abbasi-Asl"
+      ],
+      "abstract": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we consider measuring agent reliability in multi-turn interactions as life testing and construct local insertion fixes through agent-agent interactions. Inspired by repair mechanisms in conversations and programs, we propose an offline replay method to produce quality instruction interventions using best-of-N sampling, which induce behavioral changes in the agent trajectory leading to repair. Our replay-based approach delegates trajectory intervention to a separate agent, thereby eliminating the cognitive capacity needed for self-initiated repair. Using a single, localized feedback around the failure onset within the agent trajectory, we reduce the inference cost and demonstrate significant performance improvement on existing long-horizon agent tasks without any model capability enhancement, as quantified by the success rate and turn-indexed survival metrics. The results offer insights to designing verbalized controls to shape multiagent interactions that underlie many existing AI agent operations.",
+      "published": "2026-12-10T18:41:41Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17271",
+      "pdf_url": "https://arxiv.org/pdf/2612.17271",
+      "summary_zh": "多轮AI智能体的失败往往发生在难以预见的长期交互中，且逐案修复成本高昂。本文提出离线回放方法，借助另一个智能体在失败起点附近进行局部插入式干预，通过best-of-N采样生成高质量指令来诱导轨迹修复。实验表明该方法在长程智能体任务上显著提升成功率和生存指标，且无需增强模型能力，为设计多智能体交互中的言语控制提供了新思路。",
+      "summary_en": "Failures in multi-turn AI agents often occur at long horizons that are hard to foresee and laborious to fix case by case. This paper proposes an offline replay method that delegates trajectory intervention to a separate agent, using best-of-N sampling to insert localized instruction fixes near failure onset and induce repair. Experiments show significant gains in success rate and turn-indexed survival on long-horizon agent tasks without any model capability enhancement, offering insights for designing verbalized controls in multi-agent interactions.",
+      "highlights_zh": [
+        "离线回放+局部插入式干预修复轨迹",
+        "长程任务成功率与生存指标显著提升",
+        "无需增强模型能力，降低推理成本"
+      ]
+    },
+    {
+      "id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "authors": [
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong",
+        "Shihang Gui",
+        "Shitian Zhao",
+        "Vitor Guizilini",
+        "Chen Wei",
+        "Junjie Ye",
+        "Yue Wang"
+      ],
+      "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+      "published": "2026-12-10T18:59:58Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17346",
+      "pdf_url": "https://arxiv.org/pdf/2612.17346",
+      "summary_zh": "扩散与流匹配模型在图像生成中占主导，但难以通过自然语言提示精确控制文本、布局和结构，潜在空间中的反转、速度编辑或注意力操纵因表示纠缠而难以精确控制。作者提出Code as Pixels，一个免训练框架，在中间步骤解码一步干净潜在估计，让编码智能体在像素空间检查和编辑，再重编码并仅对修改区域去噪。该方法在七个基准中的六个上取得开源最优，超越Qwen-Image和Nano-Banana-Pro，并能在三轮内实现无漂移多轮编辑，超越Nano-Banana-2和GPT-Image-2，扩展测试时计算还可使冻结模型超越专有Nano-Banana-3。",
+      "summary_en": "Diffusion and flow-matching models dominate image generation but struggle with precise text, layout, and structure, since natural-language prompts cannot specify exact glyphs, counts, or coordinates and entangled latent representations resist control via inversion, velocity editing, or attention manipulation. The authors introduce Code as Pixels, a training-free framework that decodes the one-step clean latent estimate at an intermediate step for a coding agent to inspect and edit pixels, then re-encodes and denoises only the modified region. It sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro, enables frozen models to perform single-turn and drift-free multi-turn editing within three rounds, beating Nano-Banana-2 and GPT-Image-2, and scaling test-time compute lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3.",
+      "highlights_zh": [
+        "像素空间编码智能体精确编辑",
+        "六/七基准开源SOTA超Qwen-Image",
+        "免训练多轮编辑无漂移"
+      ],
+      "highlights_en": [
+        "Pixel-space coding-agent editing for precise control",
+        "Open-source SOTA on 6/7 benchmarks",
+        "Training-free drift-free multi-turn editing"
+      ]
+    },
+    {
+      "id": "2612.17345",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "authors": [
+        "Li-Zhong Szu-Tu",
+        "Ting-Lin Wu",
+        "Chia-Jui Chang",
+        "He Syu",
+        "Yi-Ruei Liu",
+        "Wei-Lun Chao",
+        "Yu-Lun Liu"
+      ],
+      "abstract": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/",
+      "published": "2026-12-10T18:59:56Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17345",
+      "pdf_url": "https://arxiv.org/pdf/2612.17345",
+      "summary_zh": "封装在折射容器（如保存液罐或树脂）中的博物馆标本只能透过容器拍摄，直线光线方法会把折射效应固化到物体中，而隐式方法虽能追踪折射光线但渲染速度不足每秒一帧，快速高斯方法又只能处理单一开放水面或不弯光的薄玻璃。VITRO提出一种高斯光线追踪方法，让每条光线穿过封闭容器并限制介质仅存在于容器内部，将容器、介质与物体分离建模，使物体单独渲染达到394 FPS；针对真实拍摄中遮挡与反射造成的半透明雾霾，引入折射视觉外壳（RVH）与参考迭代数据集更新（Ref-IDU）两种适配折射光线的先验来抑制雾霾。在七个水罐物体的伪真值测试中，VITRO将最佳基线（隐式、高斯或编码智能体）的Chamfer距离减半（1.96 vs. 3.86 mm），在真实标本上RVH与Ref-IDU使雾霾强度降低约三分之二，尤其在新视角下效果显著。",
+      "summary_en": "Museum specimens sealed in preserving fluid or resin can only be photographed through their containers, where straight-ray methods bake refraction into the object, implicit methods trace refracted rays but render below one frame per second, and fast Gaussian methods handle only a single open water surface or thin non-bending glass. VITRO is a Gaussian ray tracing method that refracts each ray through a closed container and confines the medium to its interior, keeping container, medium, and object separate so the object renders alone at 394 FPS (over 4,000x faster than implicit methods); to suppress the semi-transparent haze left by poorly observed directions in real captures, it adapts two priors to refracted rays: a Refracted Visual Hull (RVH) marking empty space during training and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm), and on real specimens, including three jars imaged by the authors, RVH and Ref-IDU reduce haze magnitude by about two-thirds, particularly in novel views.",
+      "highlights_zh": [
+        "分离容器/介质/物体并追踪折射光线",
+        "物体渲染394 FPS，Chamfer距离减半",
+        "抑制雾霾，适用于折射容器内文物"
+      ],
+      "highlights_en": [
+        "Separates container/medium/object with refracted ray tracing",
+        "Renders object at 394 FPS, halves Chamfer distance",
+        "Suppresses haze for specimens in refractive containers"
+      ]
+    },
+    {
+      "id": "2612.17334",
+      "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+      "authors": [
+        "Elvis Hsieh",
+        "Wen-Han Hsieh",
+        "Zu Wang",
+        "Jiahe Pan",
+        "André Gonçalves Gomes",
+        "Xiaowen Qiu",
+        "Preston Culbertson",
+        "Zhenjia Xu"
+      ],
+      "abstract": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io",
+      "published": "2026-12-10T18:59:32Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17334",
+      "pdf_url": "https://arxiv.org/pdf/2612.17334",
+      "summary_zh": "运动捕捉手套和外骨骼等运动学演示比机器人遥操作更易采集，但只记录观测到的手部运动，缺少接触时至关重要的关节指令。本文提出生成式动作合成（GAS），从遥操作数据中学习指令与观测状态之间残差的条件生成模型，结合过去和未来视觉观测及关节状态，为纯运动学演示逐帧采样合理的指令残差以合成动作标签。GAS 在抓杯、叠毛巾、拧瓶盖、试管插入、拔USB、魔方操作等任务上零样本合成有效动作，训练出的策略成功率高，优于状态即动作基线和固定启发式偏移，表明机器人数据可为无动作运动学演示提供监督。",
+      "summary_en": "Kinematic demonstrations from motion-capture gloves and exoskeletons are easier to collect than robot teleoperation data, but they record only observed hand motion and lack the joint commands that are crucial during contact. We propose Generative Action Synthesis (GAS), which learns a conditional generative model of the residual between commanded joint targets and observed hand states from teleoperation data, and uses past and future visual observations plus joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks such as mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation, and policies trained with these synthesized actions achieve high success rates, outperforming naive state-as-action baselines and constant heuristic offsets, suggesting robot data can supervise the conversion of action-free kinematic demonstrations into useful policy training data.",
+      "highlights_zh": [
+        "从遥操作数据学习残差生成模型合成动作标签",
+        "多任务零样本合成动作，策略成功率优于基线",
+        "为无动作运动学演示提供监督，拓展数据来源"
+      ]
+    },
+    {
+      "id": "2612.17331",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "authors": [
+        "Clinton Enwerem",
+        "John S. Baras",
+        "Calin Belta"
+      ],
+      "abstract": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT).",
+      "published": "2026-12-10T18:59:12Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "eess.SY",
+        "math.OC"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.17331",
+      "pdf_url": "https://arxiv.org/pdf/2612.17331",
+      "summary_zh": "任务驱动的多指操作需要接触在摩擦锥和力限内维持给定任务旋量，但接触雅可比和重力矩沿运动链变化，导致浮动手负载检查在手臂IK后失效，下游约束无法验证。DexReach提出GPU加速的任务驱动全身抓取、接触感知运动与在线安全框架，通过批量GPU符号距离闭合、手臂IK、姿态再闭合、批量内点LP认证多面体任务旋量集，并以带状GPU高斯-牛顿求解器联合优化运动与力，复用共享GPU原语实现在线倾斜、屏障和旋量安全滤波。在177个物体和四种本体上，DexReach迁移完成率提升24%至182%，约束运动查询求解率达99.2%（对比87.5%），并在物理26自由度双臂机器人上实现闭环避障重定位（4.3 ms求解，24.3 ms RTT）。",
+      "summary_en": "Task-driven multifingered manipulation requires contacts that sustain prescribed task wrenches within friction cones and effort bounds, but contact Jacobians and gravity torques vary along the chain, so floating-hand load checks can fail after arm IK and leave downstream constraints unverified. DexReach is a GPU-accelerated, task-driven framework for whole-body grasp, contact-aware motion, and online safety, combining batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets, ranking grasps over receptacle-filtered GPU transfers and parallel perturbed rollouts, co-optimizing motion and forces via a banded GPU Gauss-Newton solver, and reusing shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection, solved 99.2% vs. 87.5% of constrained motion queries, lifted 88% vs. 56% of HOPE trials, and achieved closed-loop relocation around moving obstacles on a physical 26-DoF bimanual robot (4.3 ms solve, 24.3 ms RTT).",
+      "highlights_zh": [
+        "GPU批量LP认证任务旋量集",
+        "迁移完成率最高提升182%",
+        "实时闭环双臂避障重定位"
+      ]
+    }
+  ]
+}
