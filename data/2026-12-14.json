@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-14",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.19037",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "authors": [
+        "Qinpei Luo",
+        "Ruichun Ma",
+        "Xinyu Zhang",
+        "Lili Qiu"
+      ],
+      "abstract": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.",
+      "published": "2026-12-11T18:59:57Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19037",
+      "pdf_url": "https://arxiv.org/pdf/2612.19037",
+      "summary_zh": "视觉语言模型在复杂视觉理解上进展显著，但从图像重建可验证的PCB原理图这类实际工程设计任务仍缺乏系统评估。论文提出SCHetch基准，包含2171个真实硬件设计样本，要求模型识别电路符号、网络标签与连线，推理元件关系并生成可产出KiCad原理图的结构化Python代码，从符号检索、电气规则合规、布局重叠和网表准确率四个维度评测13个代表性VLM。结果显示最强模型GPT-6-Astra在检索模式下的平均网表Jaccard仅51.9%，错误分布在重建流程多个环节，表明复杂工程任务需要多种VLM能力的组合，并提供了具有挑战性的端到端能力测试。",
+      "summary_en": "Vision-language models have advanced in visual understanding, yet their ability to interpret complex visual artifacts and produce practical engineering designs remains under-explored. The paper introduces SCHetch, a benchmark of 2171 real hardware design samples for verifiable PCB schematic reconstruction from images, requiring models to recognize circuit symbols, net labels and wiring, reason about element relationships, and generate structured Python code that yields native KiCad schematics, evaluated across 13 representative VLMs on symbol retrieval, electrical rule compliance, layout overlap and netlist accuracy. Even the strongest model, GPT-6-Astra, reaches only 51.9% mean netlist Jaccard in retrieval-mode reconstruction, with errors spanning multiple pipeline stages, highlighting that complex engineering tasks demand a composition of VLM capabilities and offering a challenging end-to-end capability test.",
+      "highlights_zh": [
+        "首个可验证PCB原理图重建基准",
+        "最强模型网表Jaccard仅51.9%",
+        "揭示工程任务需多能力组合"
+      ]
+    },
+    {
+      "id": "2612.19034",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "abstract": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+      "published": "2026-12-11T18:59:41Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19034",
+      "pdf_url": "https://arxiv.org/pdf/2612.19034",
+      "summary_zh": "视觉-语言-动作模型（VLA）擅长高效执行动作，但在长时程推理与失败恢复上存在局限，而通用智能体虽具备推理与适应能力，直接控制机器人却带来高昂推理开销。PLAMI提出一种智能体框架，对冻结的VLA策略进行规划、监控与干预，通过结构化执行报告和紧凑视觉摘要评估进度、诊断失败，并在失败时决定重试策略或直接控制进行针对性修正。在RoboCasa365、RoboVoLo及真实UR5机器人上，PLAMI取得最先进性能，长时程任务提升尤为显著，在RoboCasa365上任务成功率提升16.7个百分点，同时推理成本较基础工具智能体降低3.6倍。",
+      "summary_en": "Vision-language-action models execute actions efficiently but struggle with long-horizon reasoning and failure recovery, while general-purpose agents offer complementary reasoning yet incur high inference overhead when directly controlling robots. PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen VLA policy, delegating subtasks and using structured execution reports and compact visual summaries to assess progress and diagnose failures, deciding whether to retry the policy or apply targeted direct-control corrections. It achieves state-of-the-art performance on RoboCasa365, RoboVoLo, and a real UR5 robot, with particularly strong gains on long-horizon tasks, improving task success by 16.7 points on RoboCasa365 while reducing inference cost by 3.6x compared with an agent using basic observation and control tools.",
+      "highlights_zh": [
+        "规划-监控-干预协同冻结VLA策略",
+        "成功率提升16.7点，推理成本降3.6倍",
+        "无需特权状态，可迁移至真实机器人"
+      ]
+    },
+    {
+      "id": "2612.19029",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "authors": [
+        "Daniel Sanchez",
+        "Tolga Birdal",
+        "Stefanos Zafeiriou",
+        "Simone Foti",
+        "Massimiliano Esposito"
+      ],
+      "abstract": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\\%$ on Navier-Stokes, by $13\\%$ and $22\\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\\times$ to $3.7\\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.",
+      "published": "2026-12-11T18:59:04Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19029",
+      "pdf_url": "https://arxiv.org/pdf/2612.19029",
+      "summary_zh": "神经算子作为PDE代理模型虽已广泛应用，但难以严格刻画非线性导致的跨尺度频率交互。本文提出基于仿微分演算的傅里叶神经算子ParaNO，利用Bony分解高效学习非线性引发的跨尺度频率交互，并构建NL6基准以隔离不同代数非线性类别。ParaNO在Navier-Stokes上较SotA提升23%，在The Well两个基准上提升13%和22%，在NL6六个PDE中的五个上将误差降低1.6至3.7倍。",
+      "summary_en": "Neural operators are widely used as PDE surrogates but struggle to rigorously capture cross-scale frequency interactions induced by non-linearities. We introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus that leverages Bony's decomposition to efficiently learn these cross-scale interactions, together with The Non-Linear Six (NL6), a benchmark isolating distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by 23% on Navier-Stokes, by 13% and 22% on two The Well benchmarks, and reduces errors by factors of 1.6x to 3.7x on five of six NL6 PDEs.",
+      "highlights_zh": [
+        "Bony分解建模跨尺度频率交互",
+        "Navier-Stokes上较SotA提升23%",
+        "NL6基准隔离非线性类别"
+      ],
+      "highlights_en": [
+        "Bony decomposition for cross-scale interactions",
+        "23% improvement over SotA on Navier-Stokes",
+        "NL6 benchmark isolates non-linearity classes"
+      ]
+    },
+    {
+      "id": "2612.19018",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "authors": [
+        "João Viterbo Vieira",
+        "José P. Carvalho",
+        "A. Pedro Aguiar"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+      "published": "2026-12-11T18:56:09Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19018",
+      "pdf_url": "https://arxiv.org/pdf/2612.19018",
+      "summary_zh": "大语言模型缺乏持续学习与持久记忆，其推理能力有限且难以审计，而现有上下文工程中的harness设计仍高度依赖人工决策。论文提出HarnessKG，将外部记忆组织为知识超图，通过进化循环对记忆候选进行修改、由模型自身在验证集上评估，并仅在实证性能提升时保留，使记忆结构与内容本身成为搜索和优化对象。在医学、化学和法律基准上，该方法均取得所评估检索方法中的最高准确率，并在统一协议下取得harness优化方法中的最高平均准确率，且所选超图可迁移至第二个冻结模型并提升其平均准确率，表明经验获得的任务知识可被审查并跨模型复用。",
+      "summary_en": "Large language models lack continuous learning and persistent memory, and their reasoning can be limited and hard to audit, while harness design in context engineering still relies heavily on manual decisions. The paper introduces HarnessKG, which structures external memory as a knowledge hypergraph and uses an evolutionary loop to modify memory candidates, evaluate them with the model itself on validation data, and retain only changes with empirical evidence of improvement, making memory structure and content objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG achieves the highest observed accuracy among evaluated retrieval methods and the highest average accuracy among harness optimization methods under a shared protocol, and the selected hypergraphs transfer unchanged to improve a second frozen model's average accuracy, showing that task knowledge acquired through experience can be inspected and reused across models.",
+      "highlights_zh": [
+        "记忆超图结构与内容本身成为搜索优化对象",
+        "三大基准上检索方法最高准确率、harness优化最高均值",
+        "经验知识可审查并跨模型迁移复用"
+      ]
+    },
+    {
+      "id": "2612.19027",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "authors": [
+        "Jenny Kunz"
+      ],
+      "abstract": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across related languages, covering 21 Slavic and Germanic languages in Latin and Cyrillic script. We use it in ABX-style meaning-discrimination probes on matched models that differ only in their input representation, probing isolated words, words in context, full sentences, and isolated letters across scripts. We find that character and PIXEL models align isolated true friends almost perfectly, whereas the subword model is not as aligned, especially across scripts. In context and at the sentence level, however, the differences largely disappear. At the level of single letters, character and subword models learn Latin--Cyrillic correspondences without shared input units. PIXEL models confuse letters that look alike but have different sounds in a standalone setup, but this is resolved when the script is clear from the context.",
+      "published": "2026-12-11T18:58:56Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19027",
+      "pdf_url": "https://arxiv.org/pdf/2612.19027",
+      "summary_zh": "子词分词器常将形态相近的词拆成完全不同的词元，这促使研究者探索字符或视觉文本等替代输入表示。本文构建了覆盖21种斯拉夫和日耳曼语言（拉丁与西里尔字母）的“真朋友”词对数据集，并在仅输入表示不同的匹配模型上开展ABX式语义辨别探测，涵盖孤立词、语境词、完整句子和孤立字母。结果显示字符与PIXEL模型对孤立真朋友词对的跨语言对齐近乎完美，子词模型较弱（尤其跨文字系统），但在语境和句子层面差异基本消失，且PIXEL模型在语境明确时可消解形似异音字母的混淆。",
+      "summary_en": "Subword tokenizers often split closely related word forms into entirely different tokens, motivating alternative input representations such as characters or visually rendered text. The authors build a dataset of 'true friends'—word pairs with similar form and shared meaning across 21 Slavic and Germanic languages in Latin and Cyrillic scripts—and run ABX-style meaning-discrimination probes on matched models differing only in input representation, covering isolated words, words in context, full sentences, and isolated letters. Character and PIXEL models align isolated true friends almost perfectly while the subword model lags, especially across scripts, but these differences largely vanish in context and at the sentence level, and PIXEL models' confusion of visually similar but phonetically distinct letters in isolation is resolved when script is clear from context.",
+      "highlights_zh": [
+        "构建21语种真朋友词对跨文字数据集",
+        "字符与PIXEL孤立词对齐近乎完美",
+        "语境下表示差异消失，PIXEL依赖上下文消歧"
+      ]
+    },
+    {
+      "id": "2612.18963",
+      "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+      "authors": [
+        "Sanjay Raghavendra",
+        "Zefang Liu",
+        "Kushal Chawla",
+        "Sangwoo Cho",
+        "Shi-Xiong Zhang",
+        "Sambit Sahu"
+      ],
+      "abstract": "Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the user later brings the original date back. We introduce SGD-RA (Schema-Guided Dialogue, revision-augmented), 1,065 such revisions built from the Schema-Guided Dialogue dataset, whose gold states a symbolic operator computes, and we score every turn with every-turn joint goal accuracy (JGA). Out of the box, Opus-4.6 and Sonnet-4.5 find the changed value in 74-81% of test items but return the right state in only 9-11%. We split the work: a large language model (LLM) reports the one slot each user turn sets, and a justification ledger, a symbolic truth maintenance system, keeps the receipts, a record of why each belief holds, so it can retract and restore the beliefs a change touches. We optimize every prompt, flat and ledger alike, with GEPA under one budget. With the ledger, four open models with thinking disabled or at default effort come within 0.021 JGA of tuned Opus-4.6 on single revisions when given an oracle note naming the dependent slots, and GPT-OSS-120B ties it on restate-then-revert conversations, which test the benchmark's dependency rule. On single revisions, the ledger beats a model's own tuned flat prompt significantly only for Gemma-26B and GPT-OSS-120B. On restate-then-revert, tuned flat prompts alone leave three of the four open models up to 0.32 behind tuned Opus-4.6, and the ledger adds 0.08-0.24 JGA for them. The ledger's extractor writes 4-52x fewer output tokens than a flat prompt per restate-then-revert conversation. Our claims cover value copies that a schema can declare: with links that the LLM infers itself, the open models' ledgers reach only 0.33-0.71 JGA on single revisions. We will release SGD-RA and the ledger code.",
+      "published": "2026-12-11T18:27:19Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.18963",
+      "pdf_url": "https://arxiv.org/pdf/2612.18963",
+      "summary_zh": "用户改主意时，对话助手需更新被牵连的多个槽位并支持回退，但前沿LLM虽能找到变更值，正确返回完整状态的比例仅9-11%。论文提出SGD-RA基准（1,065条修订）与“理由账本”符号真值维护系统，让LLM只报告每轮设置的槽位，由账本记录信念依据并自动撤回/恢复受影响信念，并用GEPA统一优化提示。结果显示，四个开源模型在单次修订上距调优Opus-4.6仅0.021 JGA，在“重述后回退”对话上账本带来0.08-0.24 JGA提升且输出token少4-52倍，但依赖LLM自行推断链接时性能降至0.33-0.71 JGA。",
+      "summary_en": "When users change their minds, assistants must update dependent slots and support later reverts, yet frontier LLMs find the changed value in 74-81% of items but return the correct state only 9-11% of the time. We introduce SGD-RA (1,065 revisions with symbolic gold states) and a justification ledger—a symbolic truth maintenance system where an LLM reports only the slot each turn sets while the ledger records why beliefs hold so it can retract and restore affected beliefs, with all prompts tuned by GEPA under one budget. With the ledger, four open models come within 0.021 JGA of tuned Opus-4.6 on single revisions given an oracle dependency note, GPT-OSS-120B ties it on restate-then-revert conversations, the ledger adds 0.08-0.24 JGA there while using 4-52x fewer output tokens, though performance drops to 0.33-0.71 JGA when the LLM must infer dependency links itself.",
+      "highlights_zh": [
+        "符号账本分离槽位提取与真值维护",
+        "开源模型距调优Opus仅0.021 JGA",
+        "依赖LLM自推链接时性能明显下降"
+      ]
+    },
+    {
+      "id": "2612.19038",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "authors": [
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao",
+        "Luofei Tan",
+        "Xin Zhou",
+        "Xianjin Wu",
+        "Yiran Guan",
+        "Xiang Bai"
+      ],
+      "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+      "published": "2026-12-11T18:59:59Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19038",
+      "pdf_url": "https://arxiv.org/pdf/2612.19038",
+      "summary_zh": "现有MLLM以2D视觉理解为主，难以满足需与物理世界交互的空间智能系统对3D物体定位的需求。本文提出3D原生MLLM ArcheOne-3D，可根据图像与自然语言指令直接输出结构化3D边界框，并支持深度输入，同时构建了含858K图像、4.69M 3D框和8.50M指令-响应对的大规模数据集。实验表明其在七类指令和四个基准上优于专用单目3D定位与空间理解模型，基于其构建的VLA模型在RoboTwin2.0上成功率提升4.2%。",
+      "summary_en": "Most existing MLLMs remain 2D-centric and cannot meet the needs of spatial intelligence systems that must ground instructions to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that takes an image and a natural-language instruction and directly outputs structured 3D bounding boxes, optionally leveraging depth input, supported by a large-scale dataset of 858K images, 4.69M 3D boxes, and 8.50M instruction-response pairs. Experiments across seven instruction types and four grounding benchmarks show it outperforms specialist monocular 3D grounding and spatial understanding models, and VLA models built on it improve RoboTwin2.0 success rate by 4.2%.",
+      "highlights_zh": [
+        "3D原生MLLM直接输出3D边界框",
+        "优于专用单目3D定位与空间理解模型",
+        "VLA下游任务成功率提升4.2%"
+      ]
+    },
+    {
+      "id": "2612.19012",
+      "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+      "authors": [
+        "Ünsal Öztürk",
+        "Hatef Otroshi Shahreza",
+        "Sébastien Marcel"
+      ],
+      "abstract": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, δ)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone under DP on real identities by forming groups of identities with a public hash and clipping the gradients per group, with a person and all of their images as the unit of privacy accounting. Unlike regular FR training, FaceDiP computes margin losses over ad-hoc prototypes estimated from the images of each training step, instead of storing class centers. We pretrain FaceDiP on eight synthetic datasets and fine-tune on WebFace42M, to our knowledge the largest FR training under an identity-level DP guarantee. FaceDiP raises the true match rate of its pretrained backbone to 90.31% at a false match rate of $10^{-4}$ on IJB-C at $\\varepsilon=8$, with an accuracy of 99.37% on LFW. At equal budget and compute, FaceDiP exceeds the best of six prior methods by 3.32% at this false match rate on IJB-C. We will release source code.",
+      "published": "2026-12-11T18:55:07Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19012",
+      "pdf_url": "https://arxiv.org/pdf/2612.19012",
+      "summary_zh": "人脸识别模型在数百万张图像上训练会带来隐私风险，而差分隐私（DP）可限制单个训练样本对模型的影响。FaceDiP先用合成身份预训练人脸识别骨干网络，再在真实身份上以“一个人及其所有图像”为隐私核算单元进行DP微调，通过公开哈希对身份分组并逐组裁剪梯度，同时用每步图像估计的临时原型计算间隔损失而非存储类中心。在WebFace42M上微调后，ε=8时IJB-C在FMR=10⁻⁴下TAR达90.31%、LFW准确率99.37%，同等预算与算力下比六种先前方法中最佳者高3.32%，是目前已知最大规模的身份证级别DP人脸识别训练。",
+      "summary_en": "Face recognition models trained on millions of images pose privacy risks, and differential privacy (DP) bounds how much any single training entry can influence the model. FaceDiP pretrains an FR backbone on synthetic identities and then fine-tunes it under DP on real identities, grouping identities via a public hash, clipping gradients per group, and accounting privacy at the level of a person and all their images, while computing margin losses over ad-hoc prototypes estimated from each step's images instead of storing class centers. Fine-tuned on WebFace42M, it reaches 90.31% TAR at FMR 10⁻⁴ on IJB-C at ε=8 and 99.37% on LFW, exceeding the best of six prior methods by 3.32% at equal budget and compute, making it to our knowledge the largest identity-level DP FR training.",
+      "highlights_zh": [
+        "身份级DP分组裁剪与临时原型损失",
+        "IJB-C TAR 90.31%（ε=8，FMR 10⁻⁴）",
+        "大规模开放集人脸识别的隐私合规训练"
+      ]
+    },
+    {
+      "id": "2612.19032",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "authors": [
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao",
+        "Heyuan Yao",
+        "Hao Luo",
+        "Zhilong Zhang",
+        "Guanghao Li",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
+      ],
+      "abstract": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond costly robot demonstrations. Yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors in robot manipulation through visual thought, a dense spatiotemporal representation capturing both what to accomplish and how to accomplish it. VTA organizes manipulation into agent-defined semantic subtasks, each imagined as a coherent visual event, preserving the native joint generation paradigm of pretrained video models. An inverse dynamics model compiles each visual plan into compact, action-grounded memory, which a vision-language-action expert reuses for high-frequency feedback control. This design decouples the semantic horizon of visual planning from the frequency of physical execution. With only approximately 20 hours of target-embodiment adaptation data, the MiniMax H3 video expert achieves 88.13% visual instruction following on RoboDojo-Open. VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning. Compared with GPT-6 Astra direct control, VTA achieves comparable success (81% vs. 84%) with an approximately 36x speedup, reducing average task completion time from approximately 15 minutes to 25 seconds. Beyond execution, visual thought serves as a reusable interface for multimodal in-context learning, dense reward guidance, and synthetic demonstration generation. These results suggest that broad manipulation knowledge can be acquired through large-scale video pretraining and grounded in efficient robot control with limited embodiment-specific data.",
+      "published": "2026-12-11T18:59:17Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19032",
+      "pdf_url": "https://arxiv.org/pdf/2612.19032",
+      "summary_zh": "通用视频基础模型蕴含可迁移的操作知识，但视觉指令跟随难以直接转化为有效的闭环机器人控制。本文提出视觉思维动作（VTA）框架，通过密集时空“视觉思维”表征将视频先验落地为机器人操作，将任务分解为语义子任务并想象为连贯视觉事件，再由逆动力学模型编译为动作记忆供VLA专家高频反馈控制，从而解耦语义规划与物理执行频率。仅用约20小时目标本体适配数据，VTA在RoboTwin Clean2Random达83.8%成功率、五个未见真实任务达81%，相比GPT-6 Astra直接控制成功率相当（81% vs 84%）但提速约36倍，任务耗时从约15分钟降至25秒。",
+      "summary_en": "General-purpose video foundation models offer transferable manipulation knowledge, yet visual instruction following does not directly translate into effective closed-loop robot control. We introduce Visual Thought Action (VTA), an agentic framework that grounds pretrained video priors through a dense spatiotemporal visual thought representation, decomposing manipulation into semantic subtasks imagined as coherent visual events and compiling them via an inverse dynamics model into action-grounded memory for high-frequency VLA feedback control, decoupling semantic planning horizon from execution frequency. With only ~20 hours of target-embodiment adaptation data, VTA achieves 83.8% success on RoboTwin Clean2Random and 81% across five unseen real-world tasks without task-specific fine-tuning, matching GPT-6 Astra direct control (81% vs 84%) with ~36x speedup (from ~15 minutes to 25 seconds), and visual thought further serves as a reusable interface for in-context learning, dense reward guidance, and synthetic demonstration generation.",
+      "highlights_zh": [
+        "视觉思维解耦语义规划与执行频率",
+        "RoboTwin 83.8%，真实任务81%",
+        "提速36倍，可复用为奖励与数据接口"
+      ]
+    },
+    {
+      "id": "2612.19001",
+      "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+      "authors": [
+        "Rodrigo Da-Silva-Gomez",
+        "Javier Melero-Deza",
+        "Rafael Perez-Segui",
+        "Miguel Fernandez-Cortizas",
+        "Martín Molina",
+        "Pascual Campoy"
+      ],
+      "abstract": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at known positions can remove this drift, as each detection provides an absolute, drift-free geometric constraint. Several recent systems still keep VIO alongside the gates, with its cost and blur sensitivity, while gate-only pipelines are limited by how precisely gates are detected and how fully their geometry is used. We present a gate-only real-time system using just a monocular rolling-shutter camera and an inertial measurement unit, with three contributions. First, we introduce a gate-corner detector trained predominantly on synthetic imagery, with domain adaptation to bridge the sim-to-real gap and a keypoint loss for geometric precision. Second, we propose a multi-gate global Perspective-n-Point formulation that fuses the corners of all visible gates into a single, well-conditioned pose. Third, we develop a dual-state Kalman filter that compensates for perception latency and shields the flight controller from the abrupt corrections of sparse updates. On a public high-speed racing dataset, the system achieves decimetre-level accuracy, comparable to the strongest prior monocular approach but without a VIO front-end, whereas inertial and visual-inertial baselines drift by metres. A robustness study shows graceful degradation as detections worsen. Deployed onboard at the Abu Dhabi Autonomous Racing League (A2RL), the system ran in real time and completed full multi-lap races from qualifying to the finals.",
+      "published": "2026-12-11T18:50:37Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.19001",
+      "pdf_url": "https://arxiv.org/pdf/2612.19001",
+      "summary_zh": "自主无人机竞速需要在无GPS条件下高速穿越已知门序列并机载定位，传统VIO会累积漂移且在激进飞行中受运动模糊影响而退化。本文提出仅依赖单目卷帘快门相机与IMU的门控实时系统，包含以合成图像为主训练并做域适应的门角点检测器、融合所有可见门角点的多门全局PnP位姿求解，以及补偿感知延迟并平滑稀疏更新的双状态卡尔曼滤波。在公开高速竞速数据集上达到分米级精度，与最强单目方法相当但无需VIO前端，惯性及视觉惯性基线漂移达米级，并在A2RL赛事中机载实时完成多圈比赛。",
+      "summary_en": "Autonomous drone racing requires high-speed traversal of a known gate sequence with onboard localization and no GPS, where small errors quickly cause failure and standard VIO accumulates drift and degrades under motion blur. We present a gate-only real-time system using a monocular rolling-shutter camera and an IMU, with a gate-corner detector trained mainly on synthetic imagery with domain adaptation and a keypoint loss, a multi-gate global PnP formulation fusing all visible gate corners into one well-conditioned pose, and a dual-state Kalman filter that compensates perception latency and shields the controller from sparse-update jumps. On a public high-speed racing dataset it achieves decimetre-level accuracy comparable to the strongest prior monocular approach without a VIO front-end, while inertial and visual-inertial baselines drift by metres, and it ran in real time onboard at the Abu Dhabi Autonomous Racing League, completing full multi-lap races from qualifying to the finals.",
+      "highlights_zh": [
+        "仅用门检测的纯门控定位，去除VIO前端",
+        "高速竞速数据集达分米级精度",
+        "A2RL机载实时完成多圈比赛"
+      ]
+    }
+  ]
+}
