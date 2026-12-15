@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-15",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.22959",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "authors": [
+        "Wenrui Bao",
+        "Anh Dao",
+        "Chetan Choudhary",
+        "Huanrui Yang",
+        "Di Wu",
+        "Yuzhang Shang"
+      ],
+      "abstract": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.",
+      "published": "2026-12-14T18:59:36Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22959",
+      "pdf_url": "https://arxiv.org/pdf/2612.22959",
+      "summary_zh": "现有智能体机器人依赖LLM逐步调用工具与解析原语来控制机械臂，虽鲁棒但昂贵且缓慢，核心问题是LLM是否真的需要每一步都调用。作者将任务拆解为具有单一可检验效果的原子动作，发现执行原子动作需要精确控制而非推理，且解析原语与冻结VLA在不同原子类型上各有优势，据此提出AtomHarness：LLM规划器生成任务级计划，各原子由解析原语或冻结VLA按优势执行，LLM仅在失败恢复时介入。该方法无需任务记忆或微调，将冻结π0.5在LIBERO-PRO上的成功率提升48.0个百分点、在RoboTwin 2.0上提升15.8个百分点，并以七分之一的LLM调用量和约八十分之一的输入token达到与Harness VLA相当的性能。",
+      "summary_en": "Agentic robots that call an LLM at every step are robust but expensive and slow, raising the question of whether per-step LLM invocation is truly necessary. The authors decompose tasks into atomic actions with a single checkable effect, find that executing atoms demands precise control rather than reasoning and that analytic primitives and a frozen VLA excel on different atom types, and propose AtomHarness, where an LLM planner produces a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and the LLM is invoked only for failure recovery. Without task memory or fine-tuning, AtomHarness raises a frozen π0.5's success rate by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, matching Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.",
+      "highlights_zh": [
+        "以原子动作为调度单元替代逐步LLM调用",
+        "LIBERO-PRO成功率提升48.0个百分点",
+        "LLM调用降至1/7，token降约80倍"
+      ]
+    },
+    {
+      "id": "2612.22952",
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "authors": [
+        "Arkan Kautsar",
+        "Shibo Jin"
+      ],
+      "abstract": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conventions do not settle. Asking solvers to compare two explicit readings restores gap flagging without raising false alarms, and flagging drops away when the alternative reading does not change the physical answer. Asking models to state their assumptions before solving has a different effect: it makes the adopted premise visible in worked solutions far more often, yet raises false alarms on intact problems and does not improve gap detection. Recording assumption disclosure and gap flags alongside accuracy lets physics benchmarks see which physical choices a model makes, instead of grading only whether it shares an unstated convention.",
+      "published": "2026-12-14T18:59:13Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22952",
+      "pdf_url": "https://arxiv.org/pdf/2612.22952",
+      "summary_zh": "物理题常省略标准理想化前提（如无摩擦斜面），模型只需套用惯例即可匹配答案，而最终答案评分无法察觉这一选择。作者将每道物理题配对两个单编辑版本（删除一个物理前提、注入一个物理矛盾），在四个前沿语言模型上研究这种“静默补全”。结果显示模型几乎都能识别矛盾，却大多不标记被删除的前提，即使教科书惯例也无法确定；要求比较两种显式解读可恢复缺口标记且不增加误报，而先陈述假设只让前提更可见却不提升缺口检测。",
+      "summary_en": "Physics problems often omit standard idealisations such as frictionless ramps, and a solver can match the reference key simply by applying the usual convention, which final-answer grading cannot detect. The authors pair each physics problem with two single-edit versions—one deleting a physical premise and one injecting a physical contradiction—and study this silent completion across four frontier language models. Solvers catch nearly every contradiction yet largely fail to flag deleted premises, even on open gaps that conventions do not settle; asking them to compare two explicit readings restores gap flagging without raising false alarms, whereas stating assumptions first only makes the adopted premise more visible without improving gap detection.",
+      "highlights_zh": [
+        "单编辑配对探测静默前提补全",
+        "矛盾几乎全检出，缺口多不标记",
+        "基准可记录假设选择而非仅答案"
+      ],
+      "highlights_en": [
+        "Single-edit pairs probe silent premise completion",
+        "Contradictions caught, deleted premises unflagged",
+        "Benchmarks can log assumptions, not just answers"
+      ]
+    },
+    {
+      "id": "2612.22962",
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "authors": [
+        "Sangli Teng",
+        "Huixuan Cheng",
+        "Andy Yat Ho Liu",
+        "Qiayuan Liao",
+        "Koushil Sreenath"
+      ],
+      "abstract": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/",
+      "published": "2026-12-14T18:59:51Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22962",
+      "pdf_url": "https://arxiv.org/pdf/2612.22962",
+      "summary_zh": "人形机器人全身控制需要在跟踪多样人体动作的同时保证物理世界中的安全，现有方法难以兼顾敏捷性与安全性。SuperSafe将运动跟踪建模为安全约束最优控制问题，通过双层优化求解其epigraph形式：内层用可微世界模型学习预算条件化跟踪策略，外层搜索最优安全预算，并联合合成前向不变集作为安全证书。实验表明单一策略即可在真实人形机器人上跟踪高敏捷人体动作并在动态环境中保持安全，为安全全身控制提供了可验证的新范式。",
+      "summary_en": "Humanoid whole-body control must track diverse human motions while remaining safe in the physical world, a trade-off that existing methods struggle to balance. SuperSafe formulates motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization, learning a budget-conditioned tracking policy with a differentiable world model in the inner loop and searching for the optimal safety budget in the outer loop, while jointly synthesizing a forward invariant set as a safety certificate. Experiments show a single policy tracks highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments, offering a verifiable paradigm for safe whole-body control.",
+      "highlights_zh": [
+        "双层优化联合学习策略与前向不变集安全证书",
+        "单一策略在真实人形机器人上跟踪高敏捷动作并保安全",
+        "适用于动态环境安全控制，但依赖可微世界模型"
+      ],
+      "highlights_en": [
+        "Bilevel optimization jointly learns policy and forward invariant set certificate",
+        "Single policy tracks agile motions safely on a physical humanoid",
+        "Enables safe control in dynamic environments; relies on differentiable world model"
+      ]
+    },
+    {
+      "id": "2612.22960",
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "authors": [
+        "Ibrahim Engin Taze",
+        "Martin Masanes Didyk",
+        "Yashar Eftekhar Azam"
+      ],
+      "abstract": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limit equivalence and the input-cancellation identities. Two three-story shear-building benchmarks are investigated: a linear mechanical system with unknown stiffness and damping, and a system with first-story Bouc--Wen hysteresis in which the internal state and three shape parameters are additionally estimated. Both algorithms are independently tuned on training records and evaluated on four held-out realizations per damage and noise condition. All 64 held-out runs complete successfully. Stiffness identification is comparable, while the unscented method reduces the mean final joint parameter error from 13.025% to 10.696% in the damaged hysteretic benchmark under elevated noise. The Jacobian method performs better in the healthy hysteretic benchmark under baseline noise. These preliminary results demonstrate feasibility and scenario-dependent trade-offs, rather than universal superiority. The detailed derivation distinguishes exact input cancellation from approximate nonlinear statistical moments.",
+      "published": "2026-12-14T18:59:41Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "eess.SY",
+        "math.OC"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22960",
+      "pdf_url": "https://arxiv.org/pdf/2612.22960",
+      "summary_zh": "仅输出结构状态-参数识别因未知激励而困难，本文针对非线性递归输入拒绝估计器（NRIRE）提出无迹实现，用两次无迹变换替代一阶雅可比矩传播，同时保留代数输入拒绝。两种方法均无需输入演化模型或显式输入估计，增益在保留的无输入线性修正子空间内最小化后验协方差。数值验证确认仿射极限等价与输入抵消恒等式，两个三层剪切建筑基准（线性刚度阻尼系统与首层Bouc-Wen滞回系统）的64次留出运行全部成功，高噪声损伤滞回基准下无迹法将平均最终联合参数误差从13.025%降至10.696%，但基线噪声健康滞回基准下雅可比法更优，表明可行性及场景依赖的权衡而非普遍优越。",
+      "summary_en": "Output-only structural state-parameter identification is complicated by unknown excitation, and this study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE) that replaces first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate, and the gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes affine-limit equivalence and input-cancellation identities, and across two three-story shear-building benchmarks (a linear stiffness-damping system and a first-story Bouc-Wen hysteretic system) all 64 held-out runs complete successfully, with the unscented method reducing mean final joint parameter error from 13.025% to 10.696% in the damaged hysteretic benchmark under elevated noise while the Jacobian method performs better in the healthy hysteretic benchmark under baseline noise, demonstrating feasibility and scenario-dependent trade-offs rather than universal superiority.",
+      "highlights_zh": [
+        "无迹变换替代雅可比矩传播并保留代数输入拒绝",
+        "高噪声损伤滞回基准误差由13.025%降至10.696%",
+        "无需输入模型，但优劣随场景变化非普遍优越"
+      ]
+    },
+    {
+      "id": "2612.22933",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "authors": [
+        "Haoyan Yang",
+        "Sai Akhil Kogilathota",
+        "Xiang Li",
+        "Solha Park",
+        "Tianming Sha",
+        "Jiawei Zhou"
+      ],
+      "abstract": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and law, without imposing preset per-run time or compute budgets to emulate realistic model development. Across 14 runs involving 7 starting models and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours. On independent held-out test sets, models evolved by Zevo and selected based on validation performance outperform their corresponding starting models and human-trained references by an average of 11.79 and 4.57 percentage points, respectively. Importantly, successive experimentation yields further improvements over the first trained checkpoint in all 14 runs, with an average gain of 5.12 percentage points on held-out tests. These results demonstrate the potential of autonomous multi-agent systems to sustain long-horizon experimentation and continuously improve language models beyond initial training. We open-source Zevo and provide an interactive research platform with complete experimental traces to facilitate accessible and reproducible autonomous language model development.",
+      "published": "2026-12-14T18:57:06Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22933",
+      "pdf_url": "https://arxiv.org/pdf/2612.22933",
+      "summary_zh": "尽管语言模型开发各环节的自动化已有进展，但模型改进的整体流程仍主要依赖人类研究者。论文提出Zevo，一个自我改进的多智能体系统，可根据用户目标协调模型改进全生命周期，并基于验证反馈与执行经验自适应调整实验策略，同时提出四级训练自主性框架和ZevoBench基准。在14次运行、7个起始模型和50个评测集上，Zevo完成139次训练迭代、消耗3224 GPU小时，演化模型在独立留出测试集上平均超越起始模型11.79个百分点、超越人工训练参考4.57个百分点，且所有运行中后续实验均较首个检查点进一步提升，平均增益5.12个百分点。",
+      "summary_en": "Although automation has advanced individual aspects of language model development, the broader model improvement process remains largely human-driven. We introduce Zevo, a self-improving multi-agent system that coordinates the full lifecycle of model improvement from a user-defined objective, adapting experimental strategies across iterations using validation feedback and accumulated execution experience, alongside four levels of training autonomy and the ZevoBench benchmark. Across 14 runs with 7 starting models and 50 evaluation sets, Zevo completed 139 training iterations using 3,224 GPU-hours, and evolved models selected on validation outperformed starting models and human-trained references by 11.79 and 4.57 percentage points on held-out tests, with successive experimentation yielding a further 5.12-point average gain over the first checkpoint in all runs.",
+      "highlights_zh": [
+        "多智能体闭环自主迭代改进模型",
+        "留出测试平均超人工参考4.57个百分点",
+        "开源平台与完整实验轨迹可复现"
+      ]
+    },
+    {
+      "id": "2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "authors": [
+        "Jini Yang",
+        "Chenglin Cui",
+        "Seungryong Kim",
+        "Changjae Oh"
+      ],
+      "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
+      "published": "2026-12-14T18:58:06Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22942",
+      "pdf_url": "https://arxiv.org/pdf/2612.22942",
+      "summary_zh": "机器人操作策略需要从少量数据泛化到真实场景，现有视频生成或仿真训练方法在遮挡、干扰物和新布局下表现不佳。TAM将预训练视频扩散3D点跟踪器改造为操作策略，从单张RGB-D观测和指令预测锚定初始场景的稠密3D运动，并由动作头在任务相关点读取运动潜变量以输出完整机器人位姿与夹爪序列。仅用合成数据训练即可零样本迁移到真实任务，在遮挡、干扰物和倾倒任务上超越视频生成流程与仿真训练的VLM策略，十次演示即可学习新任务并适应所有基线失败的布局，且保留稠密跟踪监督同时提升预测精度与任务成功率。",
+      "summary_en": "Robot manipulation policies struggle to generalize from limited data to real-world scenes, where video-generation pipelines and simulation-trained VLM policies fail under occlusion, distractors, and novel layouts. TAM repurposes a pretrained video-diffusion 3D point tracker as a manipulation policy that forecasts dense 3D scene motion anchored to the initial scene from a single RGB-D observation and instruction, with an action head reading motion latents at task-relevant points to predict full robot pose and gripper sequences. Trained only on synthetic data, it transfers zero-shot to real tasks with occlusion, distractors, and pouring, outperforming baselines, learns new tasks from ten demonstrations, adapts to layouts where all baselines fail, and benefits from keeping dense track supervision during action learning.",
+      "highlights_zh": [
+        "复用3D点跟踪器作操作策略",
+        "合成数据零样本迁移超越基线",
+        "十次演示学新任务，保留跟踪监督提效"
+      ]
+    },
+    {
+      "id": "2612.22925",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "authors": [
+        "Qi Wu",
+        "Tarasha Khurana",
+        "Deva Ramanan",
+        "Khiem Vuong"
+      ],
+      "abstract": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything models spanning 0.3B to 6.7B. After further training on the same datasets as MapAnything (Apache), our 14B model achieves the best pointmap accuracy in MapAnything's published benchmark, surpassing VGGT-$Ω$, Depth Anything 3, and MapAnything in both two- and four-view reconstruction. It reduces average pointmap error by over 30% relative to MapAnything (Apache) while seeing substantially fewer training images. These results establish video generative pretraining as a practical foundation for scaling feed-forward 3D reconstruction. Project page: https://gen-map.github.io/",
+      "published": "2026-12-14T18:55:41Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22925",
+      "pdf_url": "https://arxiv.org/pdf/2612.22925",
+      "summary_zh": "现有多视角前馈三维重建模型多依赖DINO等自蒸馏图像编码器，但随模型规模增大，其几何精度提升有限。本文提出GenMap，将预训练视频扩散Transformer与直接几何解码结合，单次前向即可从稀疏无位姿图像联合预测场景几何、相机位姿、内参和度量尺度。在相同数据和训练设置下，1.3B至14B视频扩散骨干的精度提升显著陡于0.3B至6.7B的DINO初始化MapAnything，14B模型在MapAnything公开基准上点图精度最佳，较MapAnything(Apache)平均误差降低超30%且训练图像更少，确立了视频生成预训练作为可扩展三维重建基础的有效性。",
+      "summary_en": "Most multi-view feed-forward 3D reconstruction models rely on self-distilled image encoders such as DINO, which show limited geometric accuracy gains as model capacity scales. This paper introduces GenMap, a feed-forward model that couples pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Under identical data and training schedules, video diffusion backbones from 1.3B to 14B parameters show substantially steeper accuracy scaling than DINO-initialized MapAnything models (0.3B–6.7B), and the 14B model achieves the best pointmap accuracy on MapAnything's published benchmark, reducing average error by over 30% versus MapAnything (Apache) while using far fewer training images, establishing video generative pretraining as a practical foundation for scaling feed-forward 3D reconstruction.",
+      "highlights_zh": [
+        "视频扩散先验替代DINO编码器",
+        "14B模型点图误差降超30%",
+        "单次前向联合预测几何与位姿"
+      ]
+    },
+    {
+      "id": "2612.22954",
+      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+      "authors": [
+        "Wenxuan Hu",
+        "Zhiguo Zeng"
+      ],
+      "abstract": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anchoring wrapper that maps the policy's state and images into the training frame, maps its actions back through the robot's kinematics, and hands the anchor from the object to the target as transport progresses. The interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. On LIBERO-PRO's pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (LLM). Under the official LIBERO-PRO position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-DoF arm, with such views, they raise a single-position SmolVLA from 26 to 235 of 256. Offset errors of 5 mm caused no measurable loss. On an agentic harness's scenes, a two-call harness on the interface solves 10 of a step-by-step planner's 17 at a twentieth of its LLM cost. Geometric messages are a training-free first tier for frozen VLAs, to try before step-by-step planning.",
+      "published": "2026-12-14T18:59:19Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22954",
+      "pdf_url": "https://arxiv.org/pdf/2612.22954",
+      "summary_zh": "基于少量示范微调的VLA策略在物体位置偏移时泛化失败，而现有接口要么不携带坐标系、要么需重训低层策略或剥夺其技能。本文提出一种几何接口：System 2每回合仅发送被抓物体与放置目标的身份及其相对示范位置的偏移，System 1为冻结VLA外加测试时运动学重锚定包装器，将状态与图像映射回训练坐标系、把动作经机器人运动学映射回去，并在搬运过程中把锚点从物体移交到目标，全程免训练且模型无关。在LIBERO-PRO位置偏移7–28cm场景下，pi0.5从335/750提升至713/750（95%），官方协议下从269/2000提升至至少1151/2000，5mm偏移误差无显著损失，且以二十分之一LLM成本达到逐步规划器17题中的10题，可作为冻结VLA免训练的首选几何消息层。",
+      "summary_en": "VLAs fine-tuned from few demonstrations fail when objects move from demonstrated positions, while existing interfaces lack coordinate frames, require retraining the low-level policy, or strip away its skill. We propose a geometric interface in which System 2 sends once per episode the identities of the grasped object and placement target plus their offsets from demonstrated positions, and System 1 is a frozen VLA wrapped in a test-time kinematic re-anchoring module that maps states and images into the training frame, maps actions back through robot kinematics, and hands the anchor from object to target during transport—training-free and model-agnostic. On LIBERO-PRO position shifts of 7–28 cm, pi0.5 rises from 335 to 713 of 750 scenes (95%), under the official protocol from 269 to at least 1151 of 2000 episodes, 5 mm offset errors cause no measurable loss, and a two-call harness solves 10 of a step-by-step planner's 17 scenes at one-twentieth the LLM cost, making geometric messages a training-free first tier for frozen VLAs."
+    },
+    {
+      "id": "2612.22941",
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan",
+        "Jie Hu"
+      ],
+      "abstract": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "published": "2026-12-14T18:58:03Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22941",
+      "pdf_url": "https://arxiv.org/pdf/2612.22941",
+      "summary_zh": "现有开源机器人用智能体直接在基础VLM上做RL，缺乏具身预训练与多任务SFT，泛化受限且每步需数秒CoT推理。SPAR提出覆盖持续预训练、多任务多模态Co-SFT、多轮智能体RL与亚100毫秒边缘部署的全流程范式，并用闭环物理数据引擎将约50万条真实轨迹与7套仿真转成可回放验证的多轮动作对话。9B模型在LIBERO达99.55%（零CoT）、RoboDojo达12.27%（2.95倍于PEAR-27B），零CoT反超Think模式并以92.0毫秒/步在单张RTX 5090D上实时运行，表明全生命周期训练可把3D空间控制从System 2内化到System 1。",
+      "summary_en": "Existing open-weight robot-use agents apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization and requiring multi-second chain-of-thought reasoning per step. SPAR presents a full-pipeline paradigm spanning continual pre-training, multi-task multimodal Co-SFT, multi-turn agentic RL with Frontier-Discounted Policy Optimization, and sub-100 ms edge deployment, backed by a closed-loop data engine that converts ~500K real-robot trajectories across 7 platforms and 7 simulation suites into replay-verified multi-turn action dialogues. The 9B model reaches 99.55% zero-CoT on LIBERO and 12.27% on full dual-arm RoboDojo (2.95x PEAR-27B), with zero-CoT outperforming Think mode and running at 92.0 ms/step (>10 Hz) on a single RTX 5090D, showing that full-lifecycle training internalizes 3D spatial control from System 2 into System 1.",
+      "highlights_zh": [
+        "全流程训练范式+闭环物理数据引擎",
+        "LIBERO 99.55%零CoT，RoboDojo 12.27%",
+        "单卡92ms实时部署，零CoT反超Think"
+      ],
+      "highlights_en": [
+        "Full-lifecycle training pipeline with closed-loop physical data engine",
+        "99.55% zero-CoT on LIBERO; 12.27% on RoboDojo",
+        "92 ms/step on one RTX 5090D; zero-CoT beats Think"
+      ]
+    },
+    {
+      "id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "authors": [
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan",
+        "Chunhua Shen"
+      ],
+      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "published": "2026-12-14T18:59:05Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.22951",
+      "pdf_url": "https://arxiv.org/pdf/2612.22951",
+      "summary_zh": "论文旨在构建一个随用户探索即时生长、可交互且视野外持续演化的世界，但视频模型缺乏显式世界状态，编码智能体又难以实时建模所有表面与运动。作者提出JiT-World，让编码智能体仅指定物体级空间意图（3D框与NPC程序），由世界引擎投影为2D框，流式视频模型据此结合相机位姿检索的历史片段生成画面，且2D框可从野外视频中追踪而无需昂贵3D标注。实验表明该方法将按需世界构建、持久交互与视野外动态统一于一个可连续探索的世界，并可直接受益于智能体与视频模型的未来进步。",
+      "summary_en": "The paper aims for a just-in-time world that grows wherever the user goes, but video models lack explicit world state while coding agents cannot model every surface and motion in real time. It proposes JiT-World, where coding agents specify only object-level spatial intent (3D boxes and NPC programs), a world engine projects them into 2D boxes under the user's camera, and a streaming video model generates clips conditioned on these boxes plus pose-retrieved past clips, learning from trackable 2D boxes without costly 3D annotations. Experiments show JiT-World unifies on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics in one continuously explorable world, and it can directly benefit from future advances in both agents and video models.",
+      "highlights_zh": [
+        "智能体只给物体级空间意图，细节交给视频先验",
+        "2D框可从野外视频追踪，免3D标注与重建",
+        "统一按需构建、持久交互与视野外动态"
+      ],
+      "highlights_zh_note": "",
+      "highlights_en": [
+        "Agents specify object-level intent; video priors handle detail",
+        "2D boxes trackable from in-the-wild video, no 3D annotation",
+        "Unifies on-demand construction, interaction, off-screen dynamics"
+      ]
+    }
+  ]
+}
