@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-16",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.25148",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "authors": [
+        "Ardalan Aryashad",
+        "Parsa Razmara",
+        "Tina Khezresmaeilzadeh",
+        "Sajjad Ghiasvand",
+        "Seyedarmin Azizi"
+      ],
+      "abstract": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.",
+      "published": "2026-12-15T18:59:39Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25148",
+      "pdf_url": "https://arxiv.org/pdf/2612.25148",
+      "summary_zh": "指代视频目标分割要求跟踪器在运动、消失及与相似物体交互时保持目标身份，错误关联会持续多帧。本文提出免训练的智能体框架ReSight，为多模态大模型配备视觉检查、点级掩码编辑、轨迹传播和可编辑文字记忆工具，使其能基于当前与历史观测重新审视目标选择并决定何时再次检查。在ReasonVOS、MeViS和Long-RVOS上分别取得79.6%、88.1%和77.1%的J&F，受控实验中后续决策比仅传播初始选择提升7.5个百分点，凸显了在视频进程中重审目标身份的价值。",
+      "summary_en": "Referring video object segmentation requires a tracker to preserve target identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present ReSight, a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider—combining visual inspection, point-based mask editing, track propagation, and editable written memory—so it can revise its target choice and decide when to inspect again using only current and past observations. It achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS, and a controlled study shows later decisions yield a 7.5 percentage-point absolute J&F gain over propagating the same initial selection, highlighting the value of revisiting target identity as the video unfolds.",
+      "highlights_zh": [
+        "免训练智能体工具集：看、跟踪、重审",
+        "ReasonVOS 79.6% J&F，MeViS 88.1%",
+        "在线因果推理，可标记目标缺失"
+      ]
+    },
+    {
+      "id": "2612.25144",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "authors": [
+        "Yuze Cai",
+        "Zehao Wen",
+        "Justin Ely",
+        "Tuhin Basu",
+        "Yash Jangir",
+        "Homanga Bharadhwaj"
+      ],
+      "abstract": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$20 force probe and a phone/tablet with LiDAR depth. Our key insight is that foundation vision models can now recover object geometry and motion from a phone's color video and depth, while humans can choose informative pushes from our strong object interaction intuitions. Together, these enable system identification with a single force sensor, without motion capture, multi-axis force/torque sensors or robots. PokeBot scales to complex environments and objects. Paired with recent advances in monocular agentic scene-reconstruction methods, PokeBot identifies and produces entire structured scenes with sliding and articulated objects, such as a kitchen counter or an office desk. Across 404 held-out pokes on 35 objects and articulated parts, 21 of them in 3 scanned scenes, the fitted twins reduce the interaction motion prediction error on unseen pokes by 58-72% compared with assets whose physics come from VLM guesses. We also demonstrate sim2real transfer of PokeBot assets in 129 real robot rollouts across three different embodiments.",
+      "published": "2026-12-15T18:59:02Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25144",
+      "pdf_url": "https://arxiv.org/pdf/2612.25144",
+      "summary_zh": "现有real2sim视觉重建只能恢复物体形状，仅凭外观无法唯一确定摩擦、质量分布等交互物理属性。PokeBot用20美元力探针配合手机LiDAR深度与彩色视频，借助基础视觉模型恢复几何与运动，并由人类直觉选择有信息量的推戳动作，实现仅需单个力传感器的系统辨识。在35个物体和关节部件上的404次留出推戳测试中，拟合数字孪生将未见推戳的运动预测误差降低58-72%，并在三种机器人本体的129次真实部署中完成sim2real迁移。",
+      "summary_en": "Visual real2sim reconstruction recovers object shapes, but appearance alone cannot uniquely determine interaction physics such as friction or mass distribution. PokeBot combines human-driven pokes measured by a US$20 force probe with single-phone LiDAR depth and color video, using foundation vision models for geometry and motion recovery and human intuition to select informative pushes, enabling system identification with a single force sensor and no motion capture, multi-axis force/torque sensors, or robots. Across 404 held-out pokes on 35 objects and articulated parts (21 in 3 scanned scenes), the fitted twins reduce unseen-poke motion prediction error by 58-72% versus VLM-guessed physics, and sim2real transfer is demonstrated in 129 real robot rollouts across three embodiments.",
+      "highlights_zh": [
+        "单力传感器+手机完成物理系统辨识",
+        "未见推戳运动预测误差降低58-72%",
+        "低成本可扩展，支持场景级与多本体迁移"
+      ]
+    },
+    {
+      "id": "2612.25139",
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "authors": [
+        "Walter Simoncini",
+        "Dheeraj Varghese",
+        "Pedro M. P. Curvo",
+        "Gertjan J. Burghouts",
+        "Cees G. M. Snoek"
+      ],
+      "abstract": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.",
+      "published": "2026-12-15T18:58:23Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25139",
+      "pdf_url": "https://arxiv.org/pdf/2612.25139",
+      "summary_zh": "扩散Transformer（DiT）在每个采样步都需评估大网络，推理成本高；现有剪枝方法要么为每个目标稀疏度单独校正预训练权重，要么需训练网络本身以支持多种稀疏度。BanDiT提出让预训练DiT保持权重冻结的同时具备弹性：按各组件对生成样本（采样轨迹终点）的影响排序，从最低排名单元开始移除即可得到任意稀疏度，同一套权重服务所有稀疏度且可逐采样步变化，并训练仅占0.9%参数、以当前稀疏度为条件的小型适配器来恢复剪枝损失的质量。在ImageNet 256x256上，单个冻结DiT-XL/2移除40%计算量后达到接近稠密模型的质量，优于为每个稀疏度单独校正权重的方法，为低成本、按预算灵活部署扩散模型提供了新思路。",
+      "summary_en": "Diffusion Transformers (DiTs) incur high inference cost by evaluating a large network at every sampling step, and existing pruning methods either correct pretrained weights separately for each target sparsity or train the network itself to support several sparsities. BanDiT makes a pretrained DiT elastic while keeping its weights frozen: it ranks network components by their effect on the generated sample (the endpoint of the sampling trajectory), obtains any sparsity by removing the lowest-ranked units first so that one set of weights serves all sparsities and can change from step to step, and trains a small adapter with 0.9% of the parameters conditioned on the current sparsity to recover quality lost to pruning. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct weights separately for each sparsity, enabling budget-adaptive deployment of diffusion models.",
+      "highlights_zh": [
+        "冻结权重+按轨迹终点影响排序，一次剪枝适配任意预算",
+        "DiT-XL/2去40%计算量达近稠密质量，优于逐稀疏度校正",
+        "仅0.9%参数适配器恢复质量，支持逐采样步动态稀疏"
+      ],
+      "highlights_zh_note": "",
+      "highlights_zh_comment": ""
+    },
+    {
+      "id": "2612.25133",
+      "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "authors": [
+        "Benjamin Huth",
+        "Daniel Murnane"
+      ],
+      "abstract": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open ColliderML dataset, on simulated top-quark pair events at a pileup of 200, with one common evaluation. We first establish which published models scale to this high-luminosity environment out of the box. To improve performance, we then explore 37 configurations at a pileup of 0, across graph-based models, object condensation, binned track parameters, MaskFormers and others. We select three representative MaskFormers and train them at a pileup of 200. With a matching that requires a track-particle overlap of at least 90%, the most performant of the configurations achieves 93.31% efficiency, compared with 92.73% for the GNN pipeline and 82.92% for the CKF tracks. At high transverse momentum, the CKF tracks are still the most efficient. We release the code, the trained models and the evaluation.",
+      "published": "2026-12-15T18:56:58Z",
+      "primary_category": "hep-ex",
+      "categories": [
+        "hep-ex",
+        "cs.LG",
+        "physics.ins-det"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25133",
+      "pdf_url": "https://arxiv.org/pdf/2612.25133",
+      "summary_zh": "高亮度LHC下机器学习径迹寻找器缺乏统一评测基准，不同论文使用不同数据集、粒子选择和匹配定义，难以比较性能。本文在开放ColliderML数据集上，以堆积200的顶夸克对模拟事件为对象，用统一评测比较GNN与Transformer径迹寻找器及CKF径迹，并先在堆积0下探索37种配置，再选取三种MaskFormer在堆积200下训练。在径迹-粒子重叠至少90%的匹配标准下，最佳配置效率达93.31%，高于GNN流程的92.73%和CKF的82.92%，但高横动量下CKF仍最高效，作者同时开源代码、模型与评测。",
+      "summary_en": "ML track-finders are promising for reconstructing exotic track signatures, but published results use differing datasets, particle selections, and matching definitions, preventing fair comparison. Using the open ColliderML dataset with simulated top-quark pair events at pileup 200, this work benchmarks GNN and transformer track-finders against combinatorial Kalman filter (CKF) tracks under one common evaluation, first exploring 37 configurations at pileup 0 and then training three representative MaskFormers at pileup 200. With a matching requiring at least 90% track-particle overlap, the best configuration reaches 93.31% efficiency versus 92.73% for the GNN pipeline and 82.92% for CKF, though CKF remains most efficient at high transverse momentum; code, trained models, and evaluation are released.",
+      "highlights_zh": [
+        "统一评测基准比较GNN、Transformer与CKF",
+        "最佳配置效率93.31%，超GNN与CKF",
+        "高横动量下CKF仍最优，代码模型开源"
+      ]
+    },
+    {
+      "id": "2612.25141",
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "authors": [
+        "Viet Nguyen",
+        "Chi Tran",
+        "Anh Nguyen",
+        "Vishal M. Patel"
+      ],
+      "abstract": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities.",
+      "published": "2026-12-15T18:58:43Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25141",
+      "pdf_url": "https://arxiv.org/pdf/2612.25141",
+      "summary_zh": "统一多模态模型（UMM）同时具备多模态理解与图像生成能力，但如何在提升两类能力安全性的同时保持实用性仍是难题；直接用GRPO加安全奖励优化可提升理解安全性却无法改善图像安全，而零样本提示改写虽能提升图像安全却损害良性提示的生成质量。SafeUMM提出结合可学习提示精炼与效用感知奖励的安全对齐框架，利用模型的理解能力在图像合成前将有害生成请求改写为更安全的替代请求、对良性请求保持不变，并设计兼顾安全性、有用性、良性意图保留与图像忠实度的奖励，通过GRPO对理解、精炼与生成三个分支分别计算优势进行联合优化。在Janus-Pro与BAGEL上的实验表明，SafeUMM在理解与生成两方面均提升了安全性，同时基本保留了模型的通用能力。",
+      "summary_en": "Unified multimodal models (UMMs) combine multimodal understanding and image generation in one model, but improving safety across both capabilities while preserving utility remains challenging: direct GRPO optimization with safety rewards improves understanding safety but not image safety, while zero-shot prompt rewriting improves image safety at the cost of generation quality on benign prompts. SafeUMM is a safety alignment framework that combines learned prompt refinement with utility-aware reward design, using the model's understanding ability to rewrite harmful generation requests into safer alternatives while leaving benign requests unchanged, guided by rewards balancing safety, helpfulness, benign-intent preservation, and image faithfulness, with understanding, refinement, and generation jointly optimized via GRPO using separate advantages per branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving general capabilities.",
+      "highlights_zh": [
+        "理解能力驱动的可学习提示精炼",
+        "Janus-Pro与BAGEL双模型安全与通用性兼得",
+        "适用于UMM安全对齐，依赖理解能力"
+      ],
+      "highlights_zh_note": "",
+      "highlights_zh_placeholder": ""
+    },
+    {
+      "id": "2612.25145",
+      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+      "authors": [
+        "Mehar Khurana",
+        "Nikhil Keetha",
+        "Khiem Vuong",
+        "Marcel Schreiber",
+        "Tarasha Khurana",
+        "Deva Ramanan"
+      ],
+      "abstract": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or \"2.6D\" reconstructions. Our key insight is that instead of supervising individual 3D point predictions, we can instead predict 3D (Gaussian) primitives that can be differentiably rendered into depth maps and supervised with depth map losses beyond the visible extent. Because our 3D primitives are no longer individually supervised via a 1:1 mapping, they can potentially learn to model occluded geometry. To encourage this behavior, we train our models with rendering losses across N input views and K additional nearby views. From this perspective, differentiable rendering can be seen as a mechanism for \"cheaply\" scaling multi-view geometry predictions from N views into as if it were N+K inputs. In practice, we train MapSplat by adding a lightweight Gaussian prediction head to an existing N-view geometry predictor (MapAnything) and efficiently applying N+K depth rendering losses via splatting. While only requiring a small-scale training on ScanNet++V2, MapSplat achieves a 24% improvement in novel-region depth estimation over existing geometry estimators when evaluated on ScanNet++V2, ETH3D, and TartanAirV2.",
+      "published": "2026-12-15T18:59:02Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25145",
+      "pdf_url": "https://arxiv.org/pdf/2612.25145",
+      "summary_zh": "现有多视图前馈几何重建网络本质上是2.5D的，仅预测各输入视图中的可见表面，缺乏推断被遮挡几何的信号。MapSplat通过预测可微渲染的三维高斯图元并用深度图损失监督，将监督扩展到可见范围之外，并利用N个输入视图加K个邻近视图的渲染损失实现“以N视图规模获得N+K视图监督”的效果。该方法仅在ScanNet++V2上小规模训练，就在ScanNet++V2、ETH3D和TartanAirV2上将新区域深度估计提升24%。",
+      "summary_en": "Existing multi-view feed-forward geometry networks are inherently 2.5D, predicting only visible surfaces per input view with no signal to infer occluded geometry. MapSplat predicts differentiable 3D Gaussian primitives supervised by depth-map losses beyond the visible extent, using rendering losses across N input views plus K nearby views so that differentiable rendering cheaply scales N-view supervision to act like N+K inputs. Trained only with small-scale data on ScanNet++V2, it improves novel-region depth estimation by 24% over existing geometry estimators on ScanNet++V2, ETH3D, and TartanAirV2.",
+      "highlights_zh": [
+        "用可微高斯图元替代逐点监督",
+        "新区域深度估计提升24%",
+        "小规模训练即可泛化，仍限于部分遮挡"
+      ],
+      "highlights_en": [
+        "Differentiable Gaussian primitives replace per-point supervision",
+        "24% gain in novel-region depth estimation",
+        "Small-scale training generalizes; limited to partial occlusion"
+      ]
+    },
+    {
+      "id": "2612.25140",
+      "title": "Tour the World Using Internet Photos",
+      "authors": [
+        "Laith Tahboub",
+        "Vinayak Gupta",
+        "Hadi Alzayer",
+        "Jia-Bin Huang"
+      ],
+      "abstract": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.",
+      "published": "2026-12-15T18:58:38Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25140",
+      "pdf_url": "https://arxiv.org/pdf/2612.25140",
+      "summary_zh": "从稀疏且光照、天气、瞬态内容各异的互联网照片渲染平滑飞越视频很困难：重建方法需要密集视角覆盖，生成模型虽画面清晰却容易产生幻觉。WorldTour 通过微调预训练视频世界模型，以参考照片、辅助照片和自身生成帧为条件，结合点云投影与空间记忆，让模型从所有照片获取场景结构、从参考照片获取外观、从生成帧获取时间连续性，并在训练时编辑辅助照片的光照、天气、季节和瞬态物体以学习这些分工。在 MegaScenes 上可生成包括完整 360 度环绕的连贯飞越视频，并在 NeRF-OSR 和 Wild DL3DV 上优于现有方法，且无需逐场景优化。",
+      "summary_en": "Rendering smooth flythroughs from sparse Internet photos with varying lighting, weather, and transient content is hard: reconstruction methods need dense view coverage, while generative models produce sharp frames but can hallucinate. WorldTour fine-tunes a pretrained video world model conditioned on a reference photo, supporting photos, and its own generated frames, using point-cloud projections and spatial memory so the model takes scene structure from all photos, appearance from the reference, and temporal continuity from generated frames, trained on multiview captures with edited supporting photos to vary lighting, weather, season, and transient objects. On MegaScenes it produces coherent flythroughs including full 360-degree orbits, and it achieves favorable results against state-of-the-art methods on NeRF-OSR and Wild DL3DV without per-scene optimization.",
+      "highlights_zh": [
+        "点云投影+空间记忆的条件化世界模型",
+        "MegaScenes 上生成连贯 360 度环绕飞越",
+        "无需逐场景优化，可泛化到多数据集"
+      ]
+    },
+    {
+      "id": "2612.25122",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "authors": [
+        "Weiye Hu",
+        "Baijun Chen",
+        "Zhangzheng Tu",
+        "Chen Jing",
+        "Zeming Yang",
+        "Zihuan Peng",
+        "Zanxin Chen",
+        "Yuhao Wang",
+        "Shengfang Zhai",
+        "Zihan Yang",
+        "Jiaheng Zhang",
+        "Mingyu Ding",
+        "Weinan Zhang",
+        "Xiaokang Yang",
+        "Yao Mu"
+      ],
+      "abstract": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
+      "published": "2026-12-15T18:54:04Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25122",
+      "pdf_url": "https://arxiv.org/pdf/2612.25122",
+      "summary_zh": "具身智能体可通过迭代改进自身代码、技能或记忆实现递归自我改进（RSI），但重复任务上成功率的提升可能只是轨迹记忆而非可泛化能力。为此提出RoboRSIBench基准与评估框架，基于连续仿真环境构建30个动态、时间敏感、移动操作任务，覆盖厨房、生物实验室和超市三个领域，按三层技能依赖DAG组织并配细粒度物理验证，采用Playground-Exam两阶段协议（6000控制步练习预算、分级重置反馈、版本化快照冻结、隔离单次评估）对比Zero-Shot、Direct Practice与DAG Transfer三种设置。该基准在EmbodiedEvo和RPent两个代表性RSI智能体上揭示了自主练习何时产生可复用技能、何时退化为脆弱专精，为区分可迁移能力增长与单任务过拟合提供了标准化评测手段。",
+      "summary_en": "Foundation models let embodied agents improve by iteratively refining their own code, skills, or memory—recursive self-improvement (RSI)—but rising success on a repeatedly practiced task may reflect narrow trajectory memorization rather than generalizable competence. We introduce RoboRSIBench, a benchmark and evaluation framework built on continuous simulation environments with 30 dynamic, time-critical, mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized as a three-tier skill-dependency DAG with fine-grained physical verification, and evaluated under a two-stage Playground-Exam protocol (6,000-control-step practice budget, graded reset feedback, versioned snapshots, isolated single-attempt evaluation) contrasting Zero-Shot, Direct Practice, and DAG Transfer. Across two representative RSI agents, EmbodiedEvo and RPent, RoboRSIBench reveals when autonomous practice yields reusable skills versus brittle specialization, providing a standardized way to separate transferable capability growth from single-task overfitting.",
+      "highlights_zh": [
+        "三层技能依赖DAG与Playground-Exam隔离评测协议",
+        "30个动态时间敏感任务覆盖三大领域并配物理验证",
+        "区分可迁移技能增长与单任务过拟合，揭示脆弱专精"
+      ],
+      "highlights_en": [
+        "Three-tier skill-dependency DAG with Playground-Exam isolation protocol",
+        "30 dynamic time-critical tasks across three domains with physical verification",
+        "Separates transferable skill growth from brittle single-task overfitting"
+      ]
+    },
+    {
+      "id": "2612.25046",
+      "title": "Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and Multi-Agent Reinforcement Learning",
+      "authors": [
+        "Fabian Konstantinidis",
+        "Moritz Sackmann",
+        "Ulrich Hofmann",
+        "Christoph Stiller"
+      ],
+      "abstract": "Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as roundabouts, poses a significant challenge due to the complex interactions and the variety of traffic situations. To address this task, we propose a combination of graph-based representations of the environment with MARL. By utilizing a graph-based representation of the local environment of each vehicle, our approach efficiently accounts for road structures and a varying number of surrounding vehicles interacting with each other. Building upon this representation, MARL enables us to learn a driving policy based on a minimal set of principles: drivers want to move along the road while avoiding collisions and maintaining comfortable accelerations. Sharing the learned policy among all agents allows us to leverage PPO, a policy gradient RL algorithm. To evaluate our proposed model, we conduct experiments in a roundabout scenario from the INTERACTION dataset and compare it to a model learned via BC. The results demonstrate that our proposed model is capable of maneuvering through dense traffic, indicating that our graph-based representation is well suitable for modeling and understanding complex road layouts and interactions between agents.",
+      "published": "2026-12-15T18:25:18Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25046",
+      "pdf_url": "https://arxiv.org/pdf/2612.25046",
+      "summary_zh": "在环岛等高交互交通场景中，由于复杂的交互和多样的交通状况，建模交通参与者的驾驶行为具有挑战性。本文提出将环境的图表示与多智能体强化学习（MARL）相结合，利用每个车辆局部环境的图表示高效刻画道路结构和数量可变的周围车辆交互，并基于最小原则集（沿路行驶、避免碰撞、保持舒适加速度）用PPO学习共享驾驶策略。在INTERACTION数据集的环岛场景中，该模型能够穿越密集交通，表明图表示适合建模和理解复杂道路布局与智能体间交互。",
+      "summary_en": "Modeling the driving behavior of traffic participants in highly interactive situations such as roundabouts is challenging due to complex interactions and diverse traffic conditions. This paper combines graph-based representations of the local environment of each vehicle with multi-agent reinforcement learning, enabling efficient accounting for road structures and a varying number of interacting surrounding vehicles, and learns a shared driving policy via PPO based on a minimal set of principles (moving along the road, avoiding collisions, maintaining comfortable accelerations). Experiments in a roundabout scenario from the INTERACTION dataset show the model can maneuver through dense traffic, indicating that the graph-based representation is well suited for modeling and understanding complex road layouts and inter-agent interactions.",
+      "highlights_zh": [
+        "图表示与MARL结合建模交互驾驶",
+        "环岛密集交通中成功通行",
+        "适用于复杂道路布局建模"
+      ]
+    },
+    {
+      "id": "2612.25135",
+      "title": "The Case for Machine Cognition",
+      "authors": [
+        "Adrian de Wynter",
+        "Mervat Abassy",
+        "Dominika Agnieszka Długosz",
+        "Xiangjue Dong",
+        "Karolina Drożdż",
+        "Anubhav Jangra",
+        "Jiseon Kim",
+        "Wei Li",
+        "Afra Mashhadi",
+        "Trung V. Phan",
+        "Kunal Samanta",
+        "Sunayana Samavedam",
+        "Tangming Yuan"
+      ],
+      "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence. As a result, findings are difficult to compare and sometimes contradictory, and proposals to improve their rigour have themselves developed largely in parallel. We argue that \\textbf{machine cognition}, the study of the cognitive processes (if any) underlying the behaviour of learnt machines, should be established as a branch of cognitive science, complementary to the study of human and non-human animal cognition. Evidence suggests that machines are not wholly distinct from biological cognisers. Yet their characteristics (they can be copied, reset, ensembled, and inspected at will) mean that theories built for organisms account for only part of their behaviour, and that methods built for organisms do not transfer automatically. The remainder must be studied on its own terms, with methods that neither presuppose nor rule out human-like processes. Bringing existing efforts under shared levels of analysis and principles, and building a community around them, would make results easier to interpret, compare, and build upon. To this end, we propose (i) a scope defined by an explanatory gap rather than by contested notions such as intelligence or consciousness; (ii) Marr's levels of analysis, extended with a learning level, as a common framework for stating claims; (iii) methodological principles adapted from cognitive science and related fields; (iv) an agenda of open problems; and (v) concrete changes to how claims about machine cognition are reported and reviewed.",
+      "published": "2026-12-15T18:57:25Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.25135",
+      "pdf_url": "https://arxiv.org/pdf/2612.25135",
+      "summary_zh": "学习型人工系统已展现出类比、规划、表面心智理论等可作认知描述的能力，也表现出人类和动物不会有的失败，但相关研究分散在机器学习、心理学、神经科学、语言学和哲学中，方法、定义与证据标准各异，导致结果难以比较甚至相互矛盾。作者主张将“机器认知”——研究学习型机器行为背后认知过程（若有）的学科——确立为认知科学的一个分支，并提出以解释性鸿沟界定范围、将Marr分析层次扩展出学习层、借鉴认知科学的方法论原则、列出开放问题议程，以及改革论文报告与评审方式。其意义在于让现有努力共享分析层次与原则并形成共同体，使机器认知的发现更易解释、比较和积累，同时不预设也不排除类人认知过程。",
+      "summary_en": "Learnt artificial systems now display capabilities inviting cognitive description (analogy, planning, apparent theory of mind) alongside failures no human or animal would show, yet research spans machine learning, psychology, neuroscience, linguistics and philosophy with divergent methods, definitions and standards of evidence, making findings hard to compare and sometimes contradictory. The authors argue that machine cognition—the study of the cognitive processes (if any) underlying learnt machines' behaviour—should be established as a branch of cognitive science complementary to human and animal cognition, proposing a scope defined by an explanatory gap, Marr's levels extended with a learning level, adapted methodological principles, an agenda of open problems, and concrete changes to reporting and reviewing claims. This would let existing efforts share levels of analysis and principles and build a community, making results easier to interpret, compare and build upon, with methods that neither presuppose nor rule out human-like processes.",
+      "highlights_zh": [
+        "提出机器认知作为认知科学新分支",
+        "以解释性鸿沟界定范围，扩展Marr层次",
+        "改革报告与评审，促进结果可比可积累"
+      ]
+    }
+  ]
+}
