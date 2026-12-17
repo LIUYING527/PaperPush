@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-17",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.27231",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "authors": [
+        "Shilong Zhang",
+        "Shoufa Chen",
+        "Yatai Ji",
+        "Hui Ding",
+        "Wei Peng",
+        "Fanny Yang",
+        "Lu Guo",
+        "Mindi Yuan",
+        "Wei Liu",
+        "Ping Luo"
+      ],
+      "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
+      "published": "2026-12-16T18:59:56Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.MM"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27231",
+      "pdf_url": "https://arxiv.org/pdf/2612.27231",
+      "summary_zh": "VAE作为潜在扩散模型的核心组件，长期面临重建质量与可扩散性之间的权衡困境，已有工作通过对齐干净潜变量与预训练表征来缓解这一矛盾。本文提出噪声语义学习，利用语义去噪器将噪声潜变量与预训练表征对齐，并识别克服了信息窃取、高噪声偏差、干净目标混淆和通道失衡四个障碍，同时建立了表征目标选择与组合原则。所提出的NoLA-VAE在图像和视频上显著提升了重建-可扩散性上界，并可自然扩展到语音等其他模态。",
+      "summary_en": "As a core component of latent diffusion models, VAEs are widely believed to face a reconstruction-diffusability dilemma, and prior work mitigates this by aligning clean latents with pretrained representations. This paper proposes noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations while overcoming four obstacles—information hacking, high-noise bias, clean-target confusion, and channel imbalance—and establishes a principle for selecting and combining representation targets. The resulting NoLA-VAE substantially raises the reconstruction-diffusability upper bound for images and videos compared with community-released VAEs, and extends naturally to other modalities such as speech.",
+      "highlights_zh": [
+        "提出噪声潜变量语义对齐方法",
+        "图像视频重建-可扩散性上界显著提升",
+        "可扩展至语音等多模态，但依赖预训练表征目标"
+      ]
+    },
+    {
+      "id": "2612.27227",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "authors": [
+        "Akshat Gupta",
+        "Alexander Lu",
+        "Janice May Lin",
+        "Marquita Ellis",
+        "Leshem Choshen",
+        "Gopala Anumanchipalli",
+        "Chun-Liang Li"
+      ],
+      "abstract": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using weight-space sampling perform similar to standard token-space sampling. First, we define a model's top-1 distribution, the frequency with which each token is the top-1 prediction of nearby models, and show that it closely matches the original model's token distribution at some temperature. The top-1 distribution is found by adding isotropic Gaussian perturbations to the original model weights. Second, we show that larger perturbation magnitudes are best matched by higher temperatures, making weight-perturbation magnitude a direct knob for controlling the amount of stochastic variation produced by weight-space sampling. Third, we show that this correspondence extends beyond single-token sampling. In test-time scaling experiments on code and math benchmarks, weight-space sampling reaches similar accuracy to token-space sampling, solving largely the same problems. Finally, we show that perturbing only the normalization layers, which hold less than 0.01% of the parameters in the models we study, recovers most of the variation achieved by perturbing the entire model, giving a parameter-efficient path towards weight-space sampling at test time. With this work, we recast language model sampling from being a choice among tokens to a choice among nearby models.",
+      "published": "2026-12-16T18:59:34Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27227",
+      "pdf_url": "https://arxiv.org/pdf/2612.27227",
+      "summary_zh": "语言模型采样通常在固定权重下从输出分布中抽取token。本文提出权重空间采样：对模型权重施加各向同性高斯扰动，从邻近模型分布中抽取整个模型并始终取top-1预测，其top-1分布与某温度下的原始token分布高度吻合，且扰动幅度可直接对应温度。在代码与数学基准的测试时扩展实验中，该方法达到与token空间采样相近的准确率并解决大致相同的问题，且仅扰动占比不足0.01%的归一化层即可复现大部分变化，为测试时采样提供了参数高效的新路径。",
+      "summary_en": "Language model sampling conventionally draws tokens from an output distribution while weights remain fixed. This work proposes weight-space sampling: perturbing model weights with isotropic Gaussian noise to draw an entire model from a distribution centered on the original and always taking its top-1 prediction, showing that the resulting top-1 distribution matches the original token distribution at some temperature and that perturbation magnitude acts as a direct temperature-like knob. In test-time scaling experiments on code and math benchmarks, weight-space sampling achieves accuracy comparable to token-space sampling while solving largely the same problems, and perturbing only normalization layers (under 0.01% of parameters) recovers most of the variation, offering a parameter-efficient route to test-time sampling.",
+      "highlights_zh": [
+        "提出权重空间采样，以扰动权重替代token采样",
+        "测试时扩展准确率与token采样相当",
+        "仅扰动归一化层即可复现大部分变化"
+      ],
+      "highlights_en": [
+        "Introduces weight-space sampling via weight perturbation",
+        "Matches token-space sampling accuracy in test-time scaling",
+        "Perturbing only normalization layers recovers most variation"
+      ]
+    },
+    {
+      "id": "2612.27220",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "authors": [
+        "Or Tal",
+        "Yossi Adi"
+      ],
+      "abstract": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
+      "published": "2026-12-16T18:59:00Z",
+      "primary_category": "cs.SD",
+      "categories": [
+        "cs.SD",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27220",
+      "pdf_url": "https://arxiv.org/pdf/2612.27220",
+      "summary_zh": "现有音乐源分离系统大多遵循四轨惯例（鼓、贝斯、人声、其他），难以精细区分更多乐器。DeFormer通过扩展分离过程中跨源交互的架构，并采用适配稀疏与偏斜监督的训练方案，实现12个乐器组轨道的分离。在留出集上，DeFormer在12个目标上达到6.59 dB平均cSDR，比四个重训练基线中最佳者高1.06 dB，并在专家主观评测中于整体音质和相邻源串音方面表现更优。",
+      "summary_en": "Most music source separation systems follow a four-stem convention (drums, bass, vocals, other), limiting finer instrument discrimination. DeFormer addresses this by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision, enabling separation into 12 instrument-group stems. On the held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the best of four retrained baselines, and shows notable gains in a human study on overall audio quality and adjacent-source bleeding.",
+      "highlights_zh": [
+        "扩展跨源交互架构并适配稀疏监督",
+        "12目标平均cSDR达6.59 dB，领先基线1.06 dB",
+        "专家主观评测音质与串音表现更优"
+      ]
+    },
+    {
+      "id": "2612.27215",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "authors": [
+        "Chao Liu",
+        "Ying Shen",
+        "Shaowei Liu",
+        "Julius Berner",
+        "Amirmojtaba Sabour",
+        "Liyuan Zhu",
+        "Alex Trevithick",
+        "Rafał Karp",
+        "Enting Liu",
+        "Shalini De Mello",
+        "Ismini Lourentzou",
+        "Arash Vahdat"
+      ],
+      "abstract": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+      "published": "2026-12-16T18:58:10Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27215",
+      "pdf_url": "https://arxiv.org/pdf/2612.27215",
+      "summary_zh": "自回归少步视频扩散模型虽能低延迟流式生成，但长时程下存在视觉漂移和上下文开销大的问题，现有蒸馏方法需额外阶段且牺牲多样性。本文提出单阶段因果并行解码蒸馏（Causal PDD），通过匹配因果教师的块级轨迹与双向教师的窗口级分布，并引入可学习的KV压缩器与选择器压缩旧帧、检索相关历史。该方法在文生视频、相机控制图生视频和深度条件视频生成上达到SOTA，实现实时长时程一致性。",
+      "summary_en": "Autoregressive few-step video diffusion models enable low-latency streaming but suffer from visual drift and large context requirements over long horizons, while existing distillation methods need extra stages and trade diversity for quality. We introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage framework that matches the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher, plus a learnable KV compressor and selector to compress old frames and retrieve relevant history. It achieves state-of-the-art performance and long-horizon consistency in real time across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation.",
+      "highlights_zh": [
+        "单阶段蒸馏同时匹配因果轨迹与双向分布",
+        "多任务达SOTA并保持实时长时程一致性",
+        "可学习KV压缩选择器降低长上下文开销"
+      ],
+      "highlights_en": [
+        "Single-stage distillation matching causal trajectory and bidirectional distribution",
+        "SOTA across tasks with real-time long-horizon consistency",
+        "Learnable KV compressor and selector bounds long-context cost"
+      ]
+    },
+    {
+      "id": "2612.27189",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "authors": [
+        "Renjitha Kulavil",
+        "Hari Prasad"
+      ],
+      "abstract": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved.",
+      "published": "2026-12-16T18:51:33Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27189",
+      "pdf_url": "https://arxiv.org/pdf/2612.27189",
+      "summary_zh": "语言模型中的共形预测常被用于量化不确定性，但当校准样本在微调阶段已被模型见过时，其覆盖率可靠性可能受损，而这一影响的程度尚不清楚。作者通过控制实验，在8种模型-基准设置下的48个微调检查点上固定模型与测试题、仅改变校准池，从而分离出校准数据暴露对经验覆盖率的影响。结果显示，在Qwen2.5-1.5B的MMLU任务上，名义90%目标下暴露校准使覆盖率从90.0%降至59.1%，预测集平均大小从2.28降至0.98且8.2%为空集，即使仅一半样本暴露覆盖率也仅为81.1%，表明校准数据来源对可靠的不确定性量化至关重要。",
+      "summary_en": "Conformal prediction is widely used to quantify uncertainty in language models, but its reliability can be compromised when calibration examples were already seen during fine-tuning, and the extent of this effect remains poorly understood. The authors run controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings, varying only the calibration pool while holding the trained model and test questions fixed to isolate the effect of calibration exposure on empirical coverage. With Qwen2.5-1.5B on MMLU, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed ones at a nominal 90% target, mean prediction set size drops from 2.28 to 0.98 with 8.2% empty sets, and even half-exposed calibration averages 81.1% coverage, underscoring the importance of calibration data provenance for reliable uncertainty quantification.",
+      "highlights_zh": [
+        "控制校准池隔离数据暴露效应",
+        "暴露校准覆盖率从90.0%降至59.1%",
+        "强调校准数据来源对不确定性量化的关键性"
+      ]
+    },
+    {
+      "id": "2612.27167",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "authors": [
+        "Jiaxing Wu",
+        "Wenqi Zhang",
+        "Yucheng Wang",
+        "Rui Lin",
+        "Guancheng Zhou",
+        "Junping Zhang",
+        "Min Zhang",
+        "Xipeng Qiu"
+      ],
+      "abstract": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency.",
+      "published": "2026-12-16T18:43:22Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27167",
+      "pdf_url": "https://arxiv.org/pdf/2612.27167",
+      "summary_zh": "大语言模型日益与人类及其他AI智能体互动，但其内部如何表征社交对象、这种表征如何影响行为仍不清楚，这关系到多智能体安全。本文提出对象侧表征工程（ORepE），从激活空间中提取编码模型对特定对象感知的线性方向，并在三个最大70B参数的开放模型中恢复了170种特质（如乐于助人、能力）的社会表征。这些表征与人类对特定角色的印象一致、具有以效价和支配性为主导的人类式结构且绑定于实体，并能因果性地塑造行为——操控它们可改变模型向谁求助、影响LLM审计员的代码审查、维持或打破策略博弈中的默契合谋，对多智能体安全具有直接意义。",
+      "summary_en": "Large language models increasingly interact with humans and other AI agents, yet little is known about how they internally represent social counterparts and how these representations shape behavior, raising multi-agent safety concerns. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space encoding how a model perceives a given object, and use it to recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters, share a human-like structure led by valence and dominance, are entity-bound, and causally shape behavior—steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games, with direct implications for multi-agent safety.",
+      "highlights_zh": [
+        "提出ORepE提取对象侧线性社会表征方向",
+        "在70B模型恢复170种特质且结构似人类",
+        "可因果操控行为，关乎多智能体安全"
+      ],
+      "highlights_en": [
+        "Introduces ORepE to extract object-side linear social representation directions",
+        "Recovers 170 traits in 70B models with human-like valence-dominance structure",
+        "Causally steers behavior, with direct multi-agent safety implications"
+      ]
+    },
+    {
+      "id": "2612.27229",
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "authors": [
+        "Xiuyu Yang",
+        "Haoyu Zhen",
+        "Yuncong Yang",
+        "Junyi Cao",
+        "Xueyang Yu",
+        "Chuang Gan"
+      ],
+      "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fixed policies exactly, and training only at these ends yields plausible actions at every gate in between. A lightweight gate policy, learned from task success on top of the frozen model, then sets the gate before each action chunk. On RoboTwin 2.0, Cardea reaches a success rate of 63.8% on seven hard tasks, outperforming the best endpoint policies (59.7%) and best-of-three fixed gate oracle (61.3%). On a real robot, Cardea (45%) also outperforms both fixed policies (25.0% and 30.0%). Moreover, the learned gates reveal how the reliance on the imagined future changes as the state evolves. Code and models will be released at https://orangesodahub.github.io/Cardea/",
+      "published": "2026-12-16T18:59:53Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27229",
+      "pdf_url": "https://arxiv.org/pdf/2612.27229",
+      "summary_zh": "联合视频-动作模型（世界动作模型）在每个动作块生成想象未来并让动作关注它，但完全依赖想象或完全不用想象这两种固定策略都无法在所有任务上最优。Cardea 通过一个想象力门控按状态缩放动作 token 对想象未来的注意力（不改变未来本身），两端精确还原两种固定策略，并训练一个轻量门控策略基于任务成功在冻结模型上决定每个动作块的门控值。在 RoboTwin 2.0 七个困难任务上成功率达 63.8%，超过最佳端点策略（59.7%）和固定门控三选一 oracle（61.3%），真机上也以 45% 优于两种固定策略（25.0% 与 30.0%），并揭示了对想象未来的依赖随状态演化的规律。",
+      "summary_en": "Joint video-action (world action) models imagine a future for each action chunk that actions attend to, yet always relying on it or never using it are both suboptimal across tasks. Cardea learns per-state reliance via an imagination gate that scales attention from action tokens to the imagined future without altering the future itself, with its two ends exactly recovering the two fixed policies and a lightweight gate policy trained from task success on the frozen model setting the gate before each chunk. It reaches 63.8% success on seven hard RoboTwin 2.0 tasks, beating the best endpoint policy (59.7%) and best-of-three fixed-gate oracle (61.3%), and on a real robot achieves 45% versus 25.0% and 30.0% for the fixed policies, while revealing how reliance on imagination evolves with state.",
+      "highlights_zh": [
+        "按状态自适应门控想象未来注意力",
+        "RoboTwin 63.8% 超固定门控 oracle",
+        "揭示依赖随状态演化，真机有效"
+      ],
+      "highlights_en": [
+        "Per-state gating of imagination attention",
+        "63.8% on RoboTwin, beats fixed-gate oracle",
+        "Reveals state-dependent reliance; works on real robot"
+      ]
+    },
+    {
+      "id": "2612.27228",
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "authors": [
+        "Zhongxiao Cong",
+        "Alan Z. Song",
+        "Andrew Owens",
+        "Shubham Tulsiani"
+      ],
+      "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models.",
+      "published": "2026-12-16T18:59:37Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27228",
+      "pdf_url": "https://arxiv.org/pdf/2612.27228",
+      "summary_zh": "前馈视觉几何模型依赖大规模3D标注数据训练，成本高且常为专有，难以复现和研究。本文提出OpenVGL，先在数百万视频片段上以稠密对应预测为唯一目标预训练多视图Transformer，再用仅5万条公开3D标注序列进行适配。结果显示其性能匹配或超越用数百万3D标注序列训练的SOTA模型，提供了完全开放高效的视觉几何学习方案。",
+      "summary_en": "Feed-forward visual geometry models rely on ever-larger 3D-labeled datasets that are costly and often proprietary, hindering reproducibility and study. OpenVGL pre-trains a multi-view transformer on millions of video clips using dense correspondence prediction as the sole objective, then adapts it with only 50K public 3D-labeled sequences. The resulting model matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences, offering a fully open and efficient recipe for visual geometry learning.",
+      "highlights_zh": [
+        "无需3D标注的视频预训练",
+        "5万序列媲美百万级3D监督",
+        "开放可复现，降低研究门槛"
+      ]
+    },
+    {
+      "id": "2612.27170",
+      "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Shuai Yang",
+        "Chenzhi Liu",
+        "Zanyi Wang",
+        "Xi Chen",
+        "Xiaojuan Qi",
+        "Yukang Chen",
+        "Zhe Lin",
+        "Manmohan Chandraker"
+      ],
+      "abstract": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a major bottleneck of WAMs' inference efficiency. Simply reducing action denoising to one step can substantially degrade task success. We introduce L1FT ($L_1$-based one-step fine-tuning), a simple fine-tuning recipe that turns pretrained WAMs from iterative action denoising to one-pass prediction. L1FT directly supervises one-step denoised actions with only an $L_1$ loss against demonstrated action chunks. It retains the architecture, task conditioning, and non-action training objectives, without relying on teacher distillation or additional critic models. We evaluate L1FT on FastWAM, ImageWAM, and FasterWAM, where multi-step action denoising dominates the inference time. On LIBERO and RoboTwin 2.0, L1FT matches or exceeds all three models' original multi-step success rates with one-pass action prediction. On RoboTwin 2.0, it improves success over native one-step denoising by 22.2, 57.4, and 24.6 percentage points, respectively, and achieves 3.3$\\sim$4.3$\\times$ speedups over the original multi-step policies. With hardware acceleration, the speedup further becomes 15.6$\\sim$24.4$\\times$ (I/O excluded). Real-world dynamic grasping results with FastWAM also support L1FT's ability to replace iterative action denoising with one-pass prediction while preserving task success. Project page: https://haodong2000.github.io/L1FT.",
+      "published": "2026-12-16T18:43:51Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27170",
+      "pdf_url": "https://arxiv.org/pdf/2612.27170",
+      "summary_zh": "世界动作模型（WAMs）虽已缩短未来想象耗时，但迭代式动作去噪仍是推理效率的主要瓶颈，而简单将去噪降为一步会显著损害任务成功率。本文提出L1FT，一种仅用L1损失直接监督一步去噪动作的简单微调方案，保留原有架构、任务条件与非动作训练目标，无需教师蒸馏或额外评判模型。在LIBERO与RoboTwin 2.0上，L1FT以单次预测达到或超过三个基线模型的多步成功率，较原生一步去噪提升22.2/57.4/24.6个百分点，并实现3.3~4.3倍（硬件加速下15.6~24.4倍）加速，真机动态抓取亦验证其有效性。",
+      "summary_en": "World action models (WAMs) have cut the cost of future imagination, yet iterative action denoising remains a major inference bottleneck, and naively collapsing it to one step substantially degrades task success. We introduce L1FT, a simple fine-tuning recipe that supervises one-step denoised actions directly with an L1 loss against demonstrated action chunks, retaining the original architecture, task conditioning, and non-action objectives without teacher distillation or extra critic models. On LIBERO and RoboTwin 2.0, L1FT matches or exceeds the multi-step success rates of FastWAM, ImageWAM, and FasterWAM with one-pass prediction, improving over native one-step denoising by 22.2, 57.4, and 24.6 percentage points and yielding 3.3~4.3x speedups (15.6~24.4x with hardware acceleration), with real-world dynamic grasping further confirming its practicality.",
+      "highlights_zh": [
+        "仅用L1损失微调实现一步动作去噪",
+        "成功率超多步基线，加速3.3~4.3倍",
+        "无需蒸馏或评判模型，真机验证有效"
+      ]
+    },
+    {
+      "id": "2612.27082",
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "authors": [
+        "Yifeng Liu",
+        "Yuzhen Chen",
+        "Bingyang Wang",
+        "Chengqi Li",
+        "Jingyi Lu",
+        "Han Li",
+        "Yuelei Li",
+        "Mazeyu Ji",
+        "KC Zhou",
+        "Mengyu Wang",
+        "Fangneng Zhan"
+      ],
+      "abstract": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot. The memory comprises an explicit URDF representing the object's geometry and joint parameters, together with separately recorded task progress and interaction outcomes. A mission planner combines this memory with the current observation to decide whether to probe for additional evidence, manipulate the object, or stop interacting with the current target. Each executed interaction updates the structured memory. RGB-D observations and tool-center-point trajectories update its joint estimates, while aligned depth observations are fused to update its part geometry. These geometric and kinematic components are stored in the URDF and guide subsequent linear or circular manipulation. Task progress and action outcomes update the remaining memory components, which the planner uses together with the URDF to select the next action. We evaluate articulated reconstruction and compare two system ablations of sequential planning and reconstruction against Full Act2See and a prior-axis condition initialized from an axis estimated and retained during a preceding Act2See interaction. In fixed real-robot setups, Act2See succeeds in 5/5 drawer runs and 4/5 door runs under a qualitative visual success criterion; single memory-disabled and prior-memory cases illustrate how retained structure changes subsequent behavior. Code and project details are available at https://lauyihong.github.io/act2see/.",
+      "published": "2026-12-16T18:03:34Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.27082",
+      "pdf_url": "https://arxiv.org/pdf/2612.27082",
+      "summary_zh": "铰接物体的外观无法完全确定机器人应如何与之交互，机器人需在交互中保留并更新运动学知识以规划后续动作。本文提出Act2See框架，以视觉语言模型引导，将显式URDF（几何与关节参数）、任务进度和交互结果作为结构化记忆，每次交互后融合RGB-D观测与末端轨迹更新关节估计和部件几何，并由规划器决定探测、操作或停止。在真实机器人固定场景中，抽屉任务5/5成功、门任务4/5成功，消融实验表明保留的结构化记忆会改变后续行为，为长程视觉语言操作提供了可解释的记忆机制。",
+      "summary_en": "An articulated object's appearance does not fully specify how a robot should interact with it, so the robot must retain and update kinematic knowledge across interactions to plan subsequent actions. We present Act2See, a vision-language-model-guided framework that maintains structured memory consisting of an explicit URDF (geometry and joint parameters), task progress, and interaction outcomes, updating joint estimates from RGB-D observations and tool-center-point trajectories and fusing aligned depth to refine part geometry, with a planner deciding whether to probe, manipulate, or stop. In fixed real-robot setups, Act2See succeeds in 5/5 drawer runs and 4/5 door runs, and ablations show that retained structure changes subsequent behavior, offering an interpretable memory mechanism for long-horizon vision-language manipulation.",
+      "highlights_zh": [
+        "以URDF为核心的结构化运动学记忆",
+        "真实机器人抽屉5/5、门4/5成功",
+        "可解释记忆，但依赖固定场景与定性评估"
+      ]
+    }
+  ]
+}
