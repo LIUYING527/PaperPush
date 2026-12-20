@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-20",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.29444",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "authors": [
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker",
+        "Muhammad Haris Khan",
+        "Salman Khan",
+        "Fahad Shahbaz Khan"
+      ],
+      "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end speedup with 59-70\\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays closest to the unaccelerated model on all seven benchmarks.",
+      "published": "2026-12-17T18:59:57Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29444",
+      "pdf_url": "https://arxiv.org/pdf/2612.29444",
+      "summary_zh": "视频世界模型在采样轨迹上需要大量昂贵的神经评估，缓存虽能跳过部分评估，但每次近似输出都会改变后续轨迹，且误差在被跳过时恰好不可观测。本文提出免训练的缺陷自适应重锚定控制器（DARC），将每次新鲜评估同时用作预测完整模型输出的锚点和对其所替代预测的反馈，利用潜在状态与时间步几何预测输出、根据调用前预测误差校准，并在累积暴露表明预测不可靠时重新锚定。在四类世界模型家族和七个基准上，DARC 在边缘级 Jetson AGX Thor 上实现 2.4-3.0 倍端到端加速并降低 59-70% 能耗，跨五个 GPU 平台最高 3.8 倍加速，质量接近参考模型，且在同等速度下始终最接近未加速模型。",
+      "summary_en": "Video world models require many expensive neural evaluations along sampling trajectories; caching skips some, but each approximate output alters the subsequent trajectory and its error is unobservable precisely when evaluation is skipped. We introduce the training-free Defect-Adaptive Reanchoring Controller (DARC), which uses every fresh evaluation twice—as an anchor for predicting complete model outputs and as feedback on the forecast it replaces—predicting from recent anchors via latent-state and timestep geometry, calibrating from pre-call forecast errors, and reanchoring once accumulated exposure indicates unreliable prediction. Across four world-model families and seven benchmarks, DARC achieves 2.4-3.0x end-to-end speedup with 59-70% lower energy on edge-class Jetson AGX Thor and up to 3.8x across five GPU platforms with near-reference quality, remaining closest to the unaccelerated model on all seven benchmarks when all caches are tuned to the same speed.",
+      "highlights_zh": [
+        "免训练双用评估：锚点预测+误差反馈",
+        "边缘端2.4-3.0倍加速、能耗降59-70%",
+        "路由信号与复用误差相关性达0.95"
+      ],
+      "highlights_en": [
+        "Training-free dual-use evaluation: anchor plus feedback",
+        "2.4-3.0x edge speedup, 59-70% lower energy",
+        "Routing signal tracks reuse error at rho=0.95"
+      ]
+    },
+    {
+      "id": "2612.29437",
+      "title": "Joint Discrete Diffusion",
+      "authors": [
+        "Andreas Bjerregaard",
+        "Ole Winther"
+      ],
+      "abstract": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling. Two ideas make this work in practice: a low-rank contextual parameterization of the pairwise transitions that adds little overhead, and a reveal-all objective that scores all missing tokens at once. Standard small-reveal ELBO training rarely reveals neighboring tokens together and therefore weakly supervises token dependence; reveal-all training removes this bottleneck and lets a single head work on any denoising budget. Across four frozen backbones (iLLaDA, Dream, MDLM, and Duo), a single $\\sim$100k-parameter head outperforms native decoding in half the steps ($1.9\\times$ throughput) and matched token entropy. From human text-arena evaluations on iLLaDA, reviewers strongly prefer JoDD over both a $1.7\\times$ slower finetuned model and other joint approaches. Finally, a single cross-domain shared head extends these gains to math and code, matching finetuned accuracy roughly $1.2\\times$ faster --- tasks where sampling multiple tokens per step is inherently difficult.",
+      "published": "2026-12-17T18:59:35Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29437",
+      "pdf_url": "https://arxiv.org/pdf/2612.29437",
+      "summary_zh": "离散扩散语言模型虽能并行生成多个token，但每步内各token独立采样，在低步数下质量急剧下降，亟需对联合token分布建模。JoDD在冻结的扩散骨干上添加小型线性链CRF头，以低秩上下文参数化成对转移并采用reveal-all目标一次性评分所有缺失token，实现精确的全词表归一化、边缘化与采样。在四个冻结骨干上，约10万参数的单个头以一半步数（1.9倍吞吐）超越原生解码，人类评测强烈偏好JoDD，且单个跨域共享头可迁移至数学与代码任务，约1.2倍更快达到微调精度。",
+      "summary_en": "Discrete diffusion language models generate many tokens in parallel but sample each token independently within a step, causing quality to collapse at low step counts and motivating tractable models of the joint token distribution. JoDD adds a small linear-chain CRF head to a frozen diffusion backbone, using a low-rank contextual parameterization of pairwise transitions and a reveal-all objective that scores all missing tokens at once, enabling exact full-vocabulary normalization, marginalization, and sampling. Across four frozen backbones, a single ~100k-parameter head outperforms native decoding in half the steps (1.9x throughput), is strongly preferred by human reviewers, and a single cross-domain shared head extends the gains to math and code at roughly 1.2x faster than finetuning.",
+      "highlights_zh": [
+        "冻结骨干上加小型线性链CRF头建模联合分布",
+        "一半步数达1.9倍吞吐并超越原生解码",
+        "单头跨域共享，数学代码约1.2倍加速"
+      ],
+      "highlights_zh_note": "",
+      "highlights_zh_comment": ""
+    },
+    {
+      "id": "2612.29447",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "authors": [
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "Salman Khan",
+        "Fahad Khan"
+      ],
+      "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\\times$ faster exact search on CPU and $3.1\\times$ faster on GPU, with a $10\\times$ smaller index.",
+      "published": "2026-12-17T18:59:58Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29447",
+      "pdf_url": "https://arxiv.org/pdf/2612.29447",
+      "summary_zh": "在JEPA中，直接控制表示稀疏度（如Rectified LpJEPA）在极端稀疏时性能会下降，作者指出这主要是优化代价而非稀疏编码本身的极限，因为激进稀疏会缩小梯度并阻碍早期特征形成。为此提出S²-JEPA，一种自稀疏化JEPA，依据损失曲率调节稀疏化节奏、依据编码密度校正优化强度，无需标签或参考运行即可自适应调整。在约96%稀疏度下，其冻结编码器和稀疏投影器准确率比固定稀疏训练最高提升14.4和14.5个点，在CIFAR-100和STL-10上超过稠密对应模型，ImageNet-100保留97.2%准确率，ImageNet-1K上提升10.0个点，并实现更快检索与更小存储。",
+      "summary_en": "In joint-embedding predictive architectures (JEPA), directly controlling representation sparsity (e.g., Rectified LpJEPA) degrades performance at extreme sparsity; the authors show much of this is an optimization cost rather than a limit of the sparse code, since aggressive sparsity shrinks gradients and limits early feature formation. They introduce S²-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting throughout learning without labels or reference runs. At ~96% sparsity, S²-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to 14.4 and 14.5 points, exceeds its dense counterpart on CIFAR-100 and STL-10, retains 97.2% of dense accuracy on ImageNet-100, gains 10.0 points on ImageNet-1K at 95% sparsity, and enables faster exact search with smaller storage.",
+      "highlights_zh": [
+        "自稀疏化：按损失曲率与编码密度自适应调节",
+        "96%稀疏度下准确率最高提升14.5个点",
+        "检索快11.4倍、索引小10倍，无需标签"
+      ],
+      "highlights_en": [
+        "Self-sparsifying via loss curvature and code density",
+        "Up to +14.5 points accuracy at ~96% sparsity",
+        "11.4x faster search, 10x smaller index, label-free"
+      ]
+    },
+    {
+      "id": "2612.29435",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "authors": [
+        "Zehao Chen",
+        "Guojun Liu"
+      ],
+      "abstract": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression, versus 28% for a parameter-matched Bernoulli mixture. On frozen BitDance-B and H, the gated eight-channel head generates single images about four times as fast as official 20-step diffusion on an RTX 4090 at a cost of about one ImageNet-1k FID point.",
+      "published": "2026-12-17T18:59:19Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29435",
+      "pdf_url": "https://arxiv.org/pdf/2612.29435",
+      "summary_zh": "视觉token的比特间存在依赖，简单相乘精确比特边缘概率仍会低估常见视觉token的概率。WalshDeg2通过学习到的乘积分布，用二阶Walsh振幅平方和正尾部进行重加权来联合建模比特，每个上下文分支一次网络前向即可支持精确似然和O(Mk²)采样。在两个冻结的Imagenette上下文上，四通道恢复了从独立比特到比特自回归约74%的验证NLL增益（参数匹配的Bernoulli混合仅28%），在BitDance-B和H上八通道门控头生成单图比官方20步扩散快约4倍，仅损失约1个ImageNet-1k FID点。",
+      "summary_en": "Exact bit marginals multiplied together can still underestimate the probability of common visual tokens because bits are dependent. WalshDeg2 jointly models bits by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail, requiring one network pass per context branch for exact likelihoods and O(Mk²) sampling. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression versus 28% for a parameter-matched Bernoulli mixture, and on frozen BitDance-B and H an eight-channel gated head generates single images about four times faster than official 20-step diffusion on an RTX 4090 at a cost of about one ImageNet-1k FID point.",
+      "highlights_zh": [
+        "二阶Walsh振幅平方重加权联合建模比特依赖",
+        "四通道恢复74%自回归NLL增益，远超混合模型28%",
+        "生成快约4倍，仅损约1个FID点"
+      ],
+      "highlights_en": [
+        "Joint bit modeling via squared degree-two Walsh amplitudes",
+        "Four channels recover 74% of autoregressive NLL gain vs 28%",
+        "About 4x faster generation at ~1 FID point cost"
+      ]
+    },
+    {
+      "id": "2612.29450",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "authors": [
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber",
+        "Bill Psomas",
+        "Simon Clematide",
+        "Juri Opitz"
+      ],
+      "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, highlighting their tradeoffs, and shedding light on which tasks are overall more favorable to compressed embeddings. Specifically, we find that our simple method statistically significantly outperforms the others, on average, including in comparisons against more costly and complex non-post-hoc methods. Overall, our study allows to derive practical recommendations for selecting efficient post-hoc dimensionality reduction techniques in text embedding models.",
+      "published": "2026-12-17T18:59:59Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29450",
+      "pdf_url": "https://arxiv.org/pdf/2612.29450",
+      "summary_zh": "文本嵌入维度高达数百至数千，带来存储与效率挑战，亟需系统评估事后降维方法。本文跨多种现代嵌入骨干、压缩比和下游任务系统研究事后降维，并提出GeoPres——一种直接训练以保持成对距离的线性映射，显式保留空间几何。实验显示GeoPres平均显著优于其他方法（包括更昂贵的非事后方法），并给出任务友好度与实用选型建议。",
+      "summary_en": "Text embeddings often have hundreds or thousands of dimensions, creating storage and efficiency challenges at scale. This work systematically studies post-hoc dimensionality reduction across modern embedding backbones, compression ratios, and downstream tasks, and introduces GeoPres, a simple linear map trained directly to preserve pairwise distances and thus spatial geometry. Experiments show GeoPres statistically significantly outperforms other methods on average, including costly non-post-hoc approaches, and yield practical recommendations for selecting efficient reduction techniques.",
+      "highlights_zh": [
+        "提出GeoPres线性映射显式保距",
+        "平均显著优于其他方法含非事后法",
+        "给出任务友好度与实用选型建议"
+      ]
+    },
+    {
+      "id": "2612.29416",
+      "title": "Executable annotations of SAE features",
+      "authors": [
+        "Aditya N. Singh"
+      ],
+      "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+      "published": "2026-12-17T18:56:59Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29416",
+      "pdf_url": "https://arxiv.org/pdf/2612.29416",
+      "summary_zh": "SAE特征在实践中依赖LLM生成的描述，但特征出现率仅约10^-4，而描述在平衡准确率上评估，在自然出现率下F1骤降至0.01-0.05且描述的概念比特征普遍40-200倍。本文将特征标注等价为学习token及其上下文one-hot编码上的布尔函数，用(偏移,token)字面量的单调线性阈值函数（LTF）为三个GemmaScope字典的每个特征学习该函数，并在留出文本上直接作为逐token检测器评估。这些标注在领域自身基准上超过LLM描述，在自然出现率下得分高约5-24倍，揭示了平衡评估无法区分的分层结构，并直接暴露多语言概念、模板和叠加现象；同一方法无需修改即可用于蛋白质语言模型，从纯序列表示中恢复锌指间距、Kelch重复和P-loop等结构基序，147k个特征在单台四卡GH200节点上7小时完成标注与评估，全程无需LLM。",
+      "summary_en": "SAE features are used in practice through LLM-generated descriptions, but features fire at a prevalence of ~10^-4 while descriptions are evaluated on balanced accuracy, causing them to collapse to 0.01-0.05 F1 at natural prevalence and to describe concepts 40-200x more prevalent than the feature. This work shows that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context, and annotates every feature of three GemmaScope dictionaries by learning a monotone linear threshold function (LTF) over (offset, token) literals, evaluated directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks and score ~5-24x higher at natural prevalence, resolving the dictionary into strata invisible to balanced evaluation while exposing multilingual concepts, boilerplate templates, and superposition directly; applied unchanged to a protein language model, the method recovers structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs, with 147k features annotated and evaluated in 7 hours on one quad-GH200 node and no LLM in the pipeline.",
+      "highlights_zh": [
+        "将特征标注形式化为学习单调LTF布尔函数",
+        "自然出现率下F1提升约5-24倍，超越LLM描述",
+        "7小时标注147k特征，无需LLM，可跨领域迁移"
+      ]
+    },
+    {
+      "id": "2612.29449",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "abstract": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
+      "published": "2026-12-17T18:59:59Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29449",
+      "pdf_url": "https://arxiv.org/pdf/2612.29449",
+      "summary_zh": "现有世界运动模型难以从单张RGB图像和语言指令直接预测接触点及后续度量3D运动。AMoMo在预训练视频扩散Transformer的一次前向中聚合未来token对观测token的注意力，并与指令条件特征融合，无需生成未来图像，再由解码器结合观测深度预测路径点热图与深度图并提升为3D，仅用轨迹监督联合训练LoRA适配器。在七个测试集上平均位移误差从最强基线的24.7厘米降至13.8厘米，单次预测耗时0.35秒。",
+      "summary_en": "Existing world motion models struggle to predict contact and subsequent metric 3D motion directly from a single RGB image and a language instruction. AMoMo aggregates attention from future tokens to observed tokens on the image grid in one forward pass of a pretrained video diffusion transformer, fuses it with instruction-conditioned features without generating any future image, and uses a decoder with observed depth to predict per-waypoint heatmaps and depth maps lifted into 3D, trained jointly with LoRA adapters using trajectory supervision only. Across seven test sets it lowers average displacement error to 13.8 cm from 24.7 cm for the strongest baseline while running in 0.35 s per prediction.",
+      "highlights_zh": [
+        "以未来token注意力为查询，免生成未来图像",
+        "平均位移误差13.8cm，较基线24.7cm",
+        "单次预测0.35秒，可实时部署"
+      ],
+      "highlights_zh_note": "",
+      "highlights_en": [
+        "Future-token attention as query, no future image generation",
+        "ADE 13.8 cm vs 24.7 cm strongest baseline",
+        "0.35 s per prediction, real-time capable"
+      ]
+    },
+    {
+      "id": "2612.29448",
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "authors": [
+        "Connor Dunlop",
+        "Pinar Yanardag"
+      ],
+      "abstract": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.",
+      "published": "2026-12-17T18:59:58Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29448",
+      "pdf_url": "https://arxiv.org/pdf/2612.29448",
+      "summary_zh": "GRPO在视频扩散模型上的扩展受限于流匹配模型的确定性ODE采样与策略梯度所需随机性之间的冲突，现有ODE转SDE方案效率低、收敛慢。本文提出RankGPO，直接从同一提示词采样组的相对排序中学习，通过奖励诱导排序分布与模型诱导排序分布间的交叉熵作为可微目标，使奖励模型偏好的样本具有更低的流匹配速度预测误差，全程保留高效确定性ODE采样器。在视频生成基准上，该方法以远少于SDE-based GRPO的GPU时数取得更优的域内与域外性能，显著加速收敛。",
+      "summary_en": "Extending GRPO to video diffusion models is bottlenecked because efficient flow-matching samplers rely on deterministic ODEs, which conflict with the stochastic sampling required by policy-gradient methods, and existing ODE-to-SDE conversions are inefficient and slow to converge. We propose RankGPO, a groupwise policy optimization algorithm that learns directly from the relative ranking of samples drawn for the same prompt, using a cross-entropy between reward-induced and model-induced ranking distributions as a smooth differentiable objective so that reward-favored samples incur lower flow-matching velocity prediction error while preserving the efficient deterministic ODE sampler throughout training. On video generation benchmarks, RankGPO requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior in-domain and out-of-domain performance, substantially accelerating convergence.",
+      "highlights_zh": [
+        "用组内排序交叉熵替代随机策略梯度",
+        "GPU时数远低于SDE-GRPO且性能更优",
+        "保留确定性ODE采样，收敛更快"
+      ],
+      "highlights_zh_note": "",
+      "highlights_en": [
+        "Listwise ranking cross-entropy replaces stochastic policy gradients",
+        "Far fewer GPU-hours than SDE-GRPO with better performance",
+        "Keeps deterministic ODE sampling for faster convergence"
+      ]
+    },
+    {
+      "id": "2612.29441",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "authors": [
+        "Yiwei Lyu",
+        "Stefano Ambrogio",
+        "Ziyun Li",
+        "Anxhelo Diko",
+        "Honglak Lee",
+        "Todd C. Hollon",
+        "Chiao Liu",
+        "Barbara De Salvo",
+        "Jieyu Lin"
+      ],
+      "abstract": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical planning. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation.",
+      "published": "2026-12-17T18:59:45Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29441",
+      "pdf_url": "https://arxiv.org/pdf/2612.29441",
+      "summary_zh": "现有基于潜在世界模型的零样本机器人规划多依赖单视角，三维感知精度与遮挡鲁棒性受限，而简单扩展多视角又会带来高昂计算成本。本文提出MEO-WM，一种基于V-JEPA的高效动作条件世界模型，通过高效预测器架构联合预测多视角未来表征，并引入动态视角加权（DVW）自适应调整各视角贡献。实验表明其预测器FLOPs较朴素三视角扩展降低约6倍、较单视角基线减少2倍，在仿真与真实环境中保持规划精度与成功率的同时降低推理延迟，并能实现非贪心的U形操作轨迹。",
+      "summary_en": "Existing latent world model approaches for zero-shot robotic planning typically rely on a single camera view, limiting 3D perception precision and robustness to occlusion, while naively extending to multiple views incurs prohibitive computational cost. This work introduces MEO-WM, an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple views via a computationally efficient predictor architecture, plus Dynamic View Weighting (DVW) to adaptively adjust each view's contribution to the planning objective. MEO-WM achieves roughly 6x lower predictor FLOPs than a naive three-view V-JEPA-AC extension and 2x less predictor computation than the single-view baseline, while maintaining strong planning accuracy and success rates with reduced inference latency and enabling non-greedy U-shaped manipulation trajectories without explicit subgoals.",
+      "highlights_zh": [
+        "高效多视角预测器架构，FLOPs降约6倍",
+        "较单视角基线预测计算减半且精度保持",
+        "DVW实现无子目标的U形轨迹规划"
+      ],
+      "highlights_zh_note": "",
+      "highlights_zh_placeholder": ""
+    },
+    {
+      "id": "2612.29411",
+      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+      "authors": [
+        "Tian Gao",
+        "Zhengxu Yan",
+        "Anubha Mahajan",
+        "Rohan Tan Bhowmik",
+        "Joey Hejna",
+        "Dorsa Sadigh",
+        "Chelsea Finn"
+      ],
+      "abstract": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations, defined as the extent to which policy observations contain the action-relevant information needed to determine an appropriate action. Our key idea is to test whether an auxiliary observation provides information about the demonstration action beyond what is contained in the policy observation. We instantiate this idea using conditional mutual information between the auxiliary observation and actions given policy observations. We use the resulting observability scores to rank demonstrations, filter those with low observability, and train imitation learning policies on the retained data. Empirically, our scores generally rank demonstrations in agreement with human observability judgments across two simulated and four real-robot manipulation tasks. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points over training on the full dataset while retaining only 60% of the demonstrations.",
+      "published": "2026-12-17T18:56:28Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.29411",
+      "pdf_url": "https://arxiv.org/pdf/2612.29411",
+      "summary_zh": "机器人模仿学习性能高度依赖示范数据质量，但即使成功的示范也可能缺失与动作相关的信息，这一数据质量维度在数据筛选中尚未被充分探索。本文提出FOCUS，一个信息论框架，通过计算辅助观测与动作在给定策略观测下的条件互信息来量化示范的可观测性，并据此对示范排序、过滤低可观测性样本后训练策略。在六个操作任务上，FOCUS仅保留60%的示范即可将闭环策略成功率平均提升20.5个百分点，且评分与人类可观测性判断基本一致。",
+      "summary_en": "Robot imitation learning performance depends critically on demonstration quality, yet even successful demonstrations may omit action-relevant information, a data-quality dimension underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework that quantifies observability in offline demonstrations via conditional mutual information between an auxiliary observation and actions given policy observations, then ranks and filters demonstrations accordingly before training. Across six manipulation tasks, FOCUS improves closed-loop policy success by an average of 20.5 percentage points while retaining only 60% of demonstrations, and its scores align with human observability judgments.",
+      "highlights_zh": [
+        "用条件互信息量化示范可观测性",
+        "保留60%数据成功率提升20.5个百分点",
+        "可用于机器人数据筛选与质量控制"
+      ],
+      "highlights_en": [
+        "Quantifies observability via conditional mutual information",
+        "+20.5pp success while keeping only 60% of data",
+        "Enables robot data curation and quality control"
+      ]
+    }
+  ]
+}
