@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-21",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 4,
+  "papers": [
+    {
+      "id": "2612.31361",
+      "title": "CaRP: Confidence and Reliability in Parsing",
+      "authors": [
+        "Morgan Fung",
+        "Mohammed Wazir Adain",
+        "Ritvik Pandey"
+      ],
+      "abstract": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For blocks, we use normalized character similarity for calibration and apply a similarity threshold to identify errors. Reviewing words with confidence below 0.95 would have flagged 36.17% of scored words and missed 16.82% of observed word errors for one parser. For another, the same cutoff would have flagged 0.19% of scored words and missed 96.05% of errors.",
+      "published": "2026-12-18T18:59:47Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.31361",
+      "pdf_url": "https://arxiv.org/pdf/2612.31361",
+      "summary_zh": "文档解析器整体准确率高，但单词和块级错误仍存在，置信度分数本应反映预测可靠性，然而即使校准良好也未必能指出哪些预测出错。论文提出CaRP基准，在词级和块级评估校准性、错误区分能力及高置信度错误，定义了正确性目标与纳入分析的解析输出，并在300份PDF（644页）上评测三个专用解析服务商和两个提示式视觉语言模型。结果显示，对某解析器以0.95为阈值复核低置信度词会标记36.17%的词却漏掉16.82%的词错误，而另一解析器仅标记0.19%的词却漏掉96.05%的错误，说明置信度分数在错误识别上的信息量差异巨大，凸显了该基准的必要性。",
+      "summary_en": "Document parsers can achieve high overall accuracy while still making word- and block-level errors, and confidence scores meant to signal reliability may be well-calibrated yet still fail to reveal which predictions are wrong. We introduce CaRP, a benchmark evaluating calibration, error discrimination, and high-confidence errors at the word and block levels, defining the correctness target and which parsed outputs are analyzed, and evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. Reviewing words below 0.95 confidence would flag 36.17% of scored words while missing 16.82% of observed word errors for one parser, but flag only 0.19% of words while missing 96.05% of errors for another, showing that confidence scores vary widely in their error-discrimination value and motivating the benchmark.",
+      "highlights_zh": [
+        "提出词级与块级置信度评估基准CaRP",
+        "0.95阈值下两解析器漏检率16.82%与96.05%",
+        "揭示置信度校准与错误区分能力脱节"
+      ],
+      "highlights_zh_note": "",
+      "highlights_zh_extra": ""
+    },
+    {
+      "id": "2612.31360",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "authors": [
+        "Kiet A. Nguyen",
+        "Aneesh Vartakavi",
+        "Serdar Cellat",
+        "Ismini Lourentzou"
+      ],
+      "abstract": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each reference into the target view. These projections form two complementary conditioning inputs: a merged query warp (Q-Warp) providing a target-aligned estimate, and separate reference warps (R-Warps) retaining view-specific details and disagreements that merging would discard. WEAVE combines these inputs with the original references to resolve cross-view discrepancies and synthesize the missing content. Experiments on MegaDepth and RealBench show consistent improvements with both MM-DiT and U-Net backbones. WEAVE achieves state-of-the-art reconstruction performance on both benchmarks, outperforming scene-finetuned methods on RealBench without test-time optimization.",
+      "published": "2026-12-18T18:59:31Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.31360",
+      "pdf_url": "https://arxiv.org/pdf/2612.31360",
+      "summary_zh": "参考引导图像补全需要借助场景的辅助视角忠实重建缺失内容，但现有方法通常依赖逐场景优化、成对对齐或固定数量的参考图，限制了灵活性。WEAVE提出前馈框架，利用冻结几何模型预测的相机位姿与深度将各参考图重投影到目标视角，形成合并查询变形Q-Warp与保留视角细节的独立参考变形R-Warps两类互补条件，并结合原始参考图解决跨视角差异。在MegaDepth和RealBench上，WEAVE在MM-DiT与U-Net骨干下均取得一致提升，达到最先进重建性能，且在无需测试时优化的情况下超越场景微调方法。",
+      "summary_en": "Reference-guided image completion aims to faithfully reconstruct missing content using auxiliary views, but existing methods often require per-scene optimization, pairwise alignment, or a fixed number of references, limiting flexibility. WEAVE is a feed-forward framework that reprojects each reference into the target view using camera poses and depths from a frozen geometry model, producing a merged query warp (Q-Warp) and separate reference warps (R-Warps) that retain view-specific details, which are combined with the original references to resolve cross-view discrepancies. On MegaDepth and RealBench, WEAVE consistently improves results with both MM-DiT and U-Net backbones, achieving state-of-the-art reconstruction and outperforming scene-finetuned methods on RealBench without test-time optimization.",
+      "highlights_zh": [
+        "双路变形条件：Q-Warp与R-Warps互补",
+        "MegaDepth与RealBench双榜SOTA",
+        "免逐场景微调，支持可变参考数"
+      ]
+    },
+    {
+      "id": "2612.31356",
+      "title": "Optimal Sequential Calibration",
+      "authors": [
+        "Georgy Noarov"
+      ],
+      "abstract": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\\ell_1$ calibration error is at most $T^{γ^*+o(1)}$ in expectation and with high probability. It randomizes over at most two forecasts per round, takes logarithmic time per round in the worst case and uses $O(T^{1/3})$ space through round $T$. We next construct an oblivious adversary that forces expected error of at least $T^{γ^*-o(1)}$, even if the forecaster knows the joint distribution of the outcome probabilities in advance and sees each probability before forecasting. Thus adaptivity does not change the minimax calibration exponent. Finally, by deriving and analyzing two further characterizations of $γ^*$, we show that \\[ 0.58008 < γ^* < 0.60791 . \\]",
+      "published": "2026-12-18T18:58:13Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.31356",
+      "pdf_url": "https://arxiv.org/pdf/2612.31356",
+      "summary_zh": "论文研究序贯二元校准问题，旨在刻画自适应对手下累积ℓ1校准误差的极小极大指数γ*。作者通过符号保持与复用（SPR）博弈及其加权变体精确刻画γ*，并构造了一种无需预知γ*的高效随时预测器，每轮至多随机化两个预测、最坏对数时间、空间O(T^{1/3})。结果表明该预测器对任意自适应对手的期望与高概率误差均不超过T^{γ*+o(1)}，且存在 oblivious 对手迫使误差至少T^{γ*-o(1)}，说明自适应性不改变极小极大指数，并给出0.58008<γ*<0.60791的界。",
+      "summary_en": "This paper studies sequential binary calibration and exactly characterizes the minimax exponent γ* for cumulative ℓ1 calibration error via the sign preservation with reuse (SPR) game and a related weighted game. The authors give an efficient anytime forecaster that attains γ* without knowing it, randomizing over at most two forecasts per round, running in logarithmic time per round and using O(T^{1/3}) space. They show the forecaster achieves error at most T^{γ*+o(1)} against any adaptive adversary in expectation and with high probability, while an oblivious adversary forces at least T^{γ*-o(1)}, proving adaptivity does not change the exponent, and establish 0.58008<γ*<0.60791.",
+      "highlights_zh": [
+        "SPR博弈精确刻画极小极大指数γ*",
+        "误差达T^{γ*+o(1)}，空间O(T^{1/3})",
+        "自适应不改变指数，界为0.58<γ*<0.61"
+      ]
+    },
+    {
+      "id": "2612.31348",
+      "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+      "authors": [
+        "Jason Z. Kim",
+        "Nicolas Perrin-Gilbert",
+        "Erkan Narmanli",
+        "Alexandre Lanau",
+        "Philippe Martin",
+        "Christopher R. Myers",
+        "Itai Cohen",
+        "Joshua J. Waterfall",
+        "James P. Sethna"
+      ],
+      "abstract": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimensionality reduction techniques construct models by preserving structure in the measured high-dimensional data along low-dimensional spaces. However, the nonlinearities can produce excess distortions that lead to model parameters that are difficult to interpret, and to inaccurate predictions for new out-of-distribution (OOD) data from previously unseen conditions. We address these limitations through a process we term Structural Curvature Decomposition (SCD). SCD produces a mathematically complete decomposition of all distortions in dimensionality reduction, and selectively regularizes them to model and extrapolate the structure of not only the data, but also of the underlying physical processes that generate the data for accurate OOD prediction. To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outperforms other methods in predicting gene expression profiles in unseen conditions and time points, and more importantly it provides consistent latent embeddings that preserving both local and global structure, and recovers known single-gene and gene program drivers. Broadly, we anticipate that applying SCD to data-driven models will enable more robust, predictive, and generalizable models in any high-dimensional system with emergent low-dimensional behavior.",
+      "published": "2026-12-18T18:54:15Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "math.DG",
+        "q-bio.GN"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.31348",
+      "pdf_url": "https://arxiv.org/pdf/2612.31348",
+      "summary_zh": "高维生物系统常沿低维非线性流形组织，但现有非线性降维方法会产生过度扭曲，导致参数难解释且对未见条件下的分布外（OOD）数据预测不准。作者提出结构曲率分解（SCD），对降维中所有扭曲做数学完备分解并选择性正则化，从而同时建模数据及其生成物理过程的结构以支持外推。在scRNA-seq与bulk RNA-seq数据上，SCD在未见条件和时间点的基因表达预测上优于其他方法，并给出保持局部与全局结构的一致潜嵌入、恢复已知单基因与基因程序驱动因子。",
+      "summary_en": "High-dimensional biological systems often organize along low-dimensional nonlinear manifolds, but existing nonlinear dimensionality reduction methods introduce excess distortions that make parameters hard to interpret and yield inaccurate predictions on out-of-distribution data from unseen conditions. We introduce Structural Curvature Decomposition (SCD), which produces a mathematically complete decomposition of all distortions in dimensionality reduction and selectively regularizes them to model and extrapolate not only the data structure but also the underlying physical processes generating the data. Applied to scRNA-seq and bulk RNA-seq datasets spanning development, cell differentiation, and cancer, SCD outperforms other methods in predicting gene expression in unseen conditions and time points, provides consistent latent embeddings preserving local and global structure, and recovers known single-gene and gene-program drivers.",
+      "highlights_zh": [
+        "提出SCD，完备分解并选择性正则化降维扭曲",
+        "未见条件与时间点基因表达预测优于其他方法",
+        "潜嵌入一致且可恢复已知基因驱动因子"
+      ],
+      "highlights_en": [
+        "SCD: complete decomposition and selective regularization of distortions",
+        "Outperforms other methods on unseen conditions and time points",
+        "Consistent embeddings recovering known gene drivers"
+      ]
+    }
+  ]
+}
