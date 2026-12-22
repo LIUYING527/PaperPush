@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-22",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.35337",
+      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "authors": [
+        "Nhan Pham",
+        "Harikrishna Sivvala",
+        "Manisha Verma",
+        "Biswa Sengupta"
+      ],
+      "abstract": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration. Counterexamples show how local improvements can be reversed downstream and why pooled checks across task types can fail. We analyze fixed-round loops and stopping at first acceptance, and derive criteria for loop placement, verifier quality, and certification from finite data. Lean~4 with Mathlib checks central results under these assumptions; written extensions are identified separately. Exploratory experiments on Grade School Math 8K (GSM8K) found equal observed accuracy across four policies and the lowest realized cost for one-pass generation. A controlled tool-call study compares checking and repair policies across several settings with injected errors.",
+      "published": "2026-12-21T17:50:24Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35337",
+      "pdf_url": "https://arxiv.org/pdf/2612.35337",
+      "summary_zh": "在智能体工作流中，验证器门控循环既能修复错误，也可能破坏原本正确的输出，因此何时该用、放在哪里成为关键问题。论文在二元正确性与给定依赖假设下，建立了局部无害循环联合保持最终准确率的条件，区分链式结构与一般DAG，并分析固定轮次循环与首次接受即停止两种机制，给出循环放置、验证器质量与有限数据认证的判据，核心结果经Lean 4与Mathlib形式化验证。在GSM8K上的探索性实验中四种策略观测准确率相同而单次生成成本最低，受控工具调用实验则比较了不同注入错误设置下的检查与修复策略。",
+      "summary_en": "Verifier-gated loops in agentic workflows can repair errors but also damage correct work, raising the question of when and where to place them. The paper establishes conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, covering chains and general DAGs, analyzing fixed-round loops and stopping at first acceptance, and deriving criteria for loop placement, verifier quality, and certification from finite data, with central results checked in Lean 4 with Mathlib. Exploratory GSM8K experiments found equal observed accuracy across four policies with the lowest realized cost for one-pass generation, while a controlled tool-call study compares checking and repair policies under injected errors.",
+      "highlights_zh": [
+        "给出局部无害循环保持准确率的充分条件",
+        "GSM8K上四策略准确率相同，单次生成成本最低",
+        "核心结论经Lean 4形式化验证，但实验规模有限"
+      ]
+    },
+    {
+      "id": "2612.35332",
+      "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+      "authors": [
+        "Filipe Laitenberger",
+        "Patrick Haller",
+        "Alan Akbik"
+      ],
+      "abstract": "Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embedding predictive architectures (JEPAs), which predict the latent representation of the state that follows an action, so that a planner can search for actions with an outcome close to the goal. We transfer this approach to language, where a single sentence reveals only part of the problem state and where many different sentences can describe the same state. We introduce Language-Reasoning JEPA (LR-JEPA), which treats each derivation step as an action and is trained from scratch to predict the embedding of the sentence that results from it. Its energy head is trained jointly by temporal-difference learning and estimates how many steps remain until the problem is solved. At test time, a planner imagines the outcomes of candidate step sequences in latent space and executes the first step of the sequence for which the imagined states receive the lowest energy. We evaluate the method on chains of deductions and on arithmetic over dependency graphs, both presented as text. LR-JEPA solves all deduction problems with few unnecessary steps, including problems longer than those seen during training, whereas language models trained on the same solutions are optimal at the trained lengths and rarely solve the longer problems within the same step budget. The latent space is informative for planning even without this head, since a planner that only minimizes the distance to the embedding of the solved problem solves more arithmetic problems than a random policy and an untrained network. These results are a first step toward world models with which the consequences of a reasoning step can be evaluated before the step is taken.",
+      "published": "2026-12-21T17:48:09Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35332",
+      "pdf_url": "https://arxiv.org/pdf/2612.35332",
+      "summary_zh": "语言模型逐步生成推理时缺乏对每步后果的显式预测，而视觉规划中的JEPA可通过动作条件预测潜在状态来支持搜索。本文提出语言推理JEPA（LR-JEPA），将每个推导步骤视为动作，从零训练预测结果句子的嵌入，并用时序差分学习训练能量头估计剩余步数，测试时在潜在空间想象候选步骤序列并执行能量最低序列的第一步。在演绎链和依赖图算术任务上，LR-JEPA以很少的多余步骤解决全部演绎问题（包括长于训练的问题），而同等训练的语言模型在训练长度上最优却难以在相同步数预算内解决更长问题，表明潜在空间可用于推理规划。",
+      "summary_en": "Language models generate reasoning steps one at a time by likelihood without explicitly predicting each step's consequences, whereas action-conditioned JEPAs in visual planning predict latent next states to enable search. We introduce Language-Reasoning JEPA (LR-JEPA), which treats each derivation step as an action, is trained from scratch to predict the embedding of the resulting sentence, and trains an energy head jointly via temporal-difference learning to estimate steps remaining to solution; at test time a planner imagines candidate step sequences in latent space and executes the first step of the lowest-energy sequence. On deduction chains and arithmetic over dependency graphs, LR-JEPA solves all deduction problems with few unnecessary steps, including problems longer than those seen in training, while language models trained on the same solutions are optimal at trained lengths but rarely solve longer problems within the same step budget, showing that latent spaces can support planning over language.",
+      "highlights_zh": [
+        "将推导步骤视为动作，用JEPA预测句子嵌入",
+        "全部演绎问题求解，含超训练长度泛化",
+        "为语言推理提供可预判后果的世界模型"
+      ]
+    },
+    {
+      "id": "2612.35338",
+      "title": "Anticipating Domain Shifts via Geometry-Guided Functional Probing",
+      "authors": [
+        "Meng Cao",
+        "Jiexi Liu",
+        "Songcan Chen"
+      ],
+      "abstract": "Domain generalization (DG) aims to learn a model from multiple source domains that remains reliable on unseen target domains. Recent studies have sought flat minima in the loss landscape to enhance robustness to diverse input variations, thereby mitigating domain shift in classification tasks. However, many existing methods rely on generic parameter-space perturbations that are not explicitly guided by the geometry of class decision boundaries and often incur additional computational costs when searching for perturbations. This motivates us to leverage the learned geometry of the classifier's decision boundary to randomly construct diverse predictive variations in anticipation of unseen domain shifts. To this end, we propose Anticipating Shifts via Functional Probing (ASFP), a framework that promotes local flatness along the explored functional directions by jointly optimizing a family of perturbed predictive functions. Specifically, ASFP constructs perturbation directions that evolve with the classifier by randomly combining pairwise differences between its class-weight vectors, enabling structured functional exploration without costly perturbation search. Theoretically, with the SmoothMax objective, we characterize the induced curvature and sensitivity regularization and establish a local bound on loss increases that depends on how well the functional probes cover shift-induced predictive variations. Empirically, we demonstrate through extensive experiments on five benchmarks that ASFP consistently outperforms strong baselines while maintaining low training overhead.",
+      "published": "2026-12-21T17:51:31Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35338",
+      "pdf_url": "https://arxiv.org/pdf/2612.35338",
+      "summary_zh": "域泛化旨在从多个源域学习对未见目标域仍可靠的模型，现有基于平坦极小值的方法多依赖通用参数空间扰动，缺乏对类决策边界几何的显式引导且搜索扰动开销大。本文提出ASFP框架，通过随机组合分类器类权重向量间的成对差异来构造随分类器演化的扰动方向，联合优化一族扰动预测函数以沿探索的功能方向促进局部平坦性，并用SmoothMax目标刻画诱导曲率与敏感性正则。在五个基准上的大量实验表明ASFP持续优于强基线且训练开销低，理论上还建立了依赖功能探针覆盖度的局部损失上界。",
+      "summary_en": "Domain generalization seeks models trained on multiple source domains that remain reliable on unseen target domains, but existing flat-minima methods rely on generic parameter-space perturbations that are not guided by class decision boundary geometry and incur costly perturbation searches. We propose Anticipating Shifts via Functional Probing (ASFP), which randomly combines pairwise differences between class-weight vectors to construct perturbation directions that evolve with the classifier, jointly optimizing a family of perturbed predictive functions to promote local flatness along explored functional directions, with a SmoothMax objective characterizing induced curvature and sensitivity regularization. Extensive experiments on five benchmarks show ASFP consistently outperforms strong baselines with low training overhead, and theory establishes a local loss-increase bound depending on how well functional probes cover shift-induced predictive variations.",
+      "highlights_zh": [
+        "几何引导的功能探针扰动，无需昂贵搜索",
+        "五个基准上持续优于强基线且开销低",
+        "理论给出依赖探针覆盖度的损失上界"
+      ]
+    },
+    {
+      "id": "2612.35319",
+      "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+      "authors": [
+        "Daniel Palamarchuk",
+        "Zhongzheng Xu",
+        "Sarah Wiegreffe"
+      ],
+      "abstract": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discrepancy reflects differences between task families, between tasks within a family, or variants of the same task. We introduce a novel penguin tracking benchmark spanning two task families, four tasks, and 144 minimum-difference variants to study circuit reuse under controlled task variation. We extend overlap metrics to include importance-weighted and unweighted intersection-over-union (IoU), recall, and Graph Edit Distance (GED). Directed and weighted metrics correlate more with CTF when comparing task variants, while IoU and GED are indistinguishable. Localized comparisons reveal components responsible for cross-task performance that whole-circuit overlap and CTF hide. Task-level differences, such as output format and entity tracking direction, alter early and late-layer overlap, with cross-circuit stitching identifying which layer-specific components causally impact cross-task performance. Together, these findings highlight the value of controlled task variation and localized, importance-aware circuit comparisons for understanding cross-task mechanism reuse.",
+      "published": "2026-12-21T17:42:47Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35319",
+      "pdf_url": "https://arxiv.org/pdf/2612.35319",
+      "summary_zh": "电路重叠并不总能预测跨任务忠实性（CTF），且跨不同任务的比较难以区分差异来源是任务族、族内任务还是同一任务的变体。本文提出企鹅追踪基准，涵盖两个任务族、四个任务和144个最小差异变体，并将重叠度量扩展为重要性加权与无权IoU、召回率及图编辑距离（GED）。结果显示，在比较任务变体时，有向和加权度量与CTF相关性更强，而IoU与GED无法区分；局部化比较和跨电路拼接可揭示被整体重叠与CTF掩盖的因果组件，凸显受控任务变化与重要性感知局部比较对理解机制复用的价值。",
+      "summary_en": "Circuit overlap does not always predict cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether discrepancies stem from task families, tasks within a family, or variants of the same task. We introduce a penguin tracking benchmark spanning two task families, four tasks, and 144 minimum-difference variants, and extend overlap metrics to importance-weighted and unweighted IoU, recall, and Graph Edit Distance (GED). Directed and weighted metrics correlate more with CTF when comparing task variants while IoU and GED are indistinguishable, and localized comparisons plus cross-circuit stitching reveal causal components hidden by whole-circuit overlap and CTF, highlighting the value of controlled task variation and importance-aware localized circuit comparison.",
+      "highlights_zh": [
+        "提出企鹅追踪基准与144个最小差异变体",
+        "有向/加权度量与CTF相关性更强",
+        "局部化比较揭示整体重叠掩盖的因果组件"
+      ]
+    },
+    {
+      "id": "2612.35336",
+      "title": "Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres",
+      "authors": [
+        "Fatou Sow",
+        "Yannick Toussaint",
+        "Mathieu Constant"
+      ],
+      "abstract": "Discourse connectives indicate relations between units but their interpretation can vary across contexts and genres. Existing discourse annotated resources are predominantly based on written and journalistic data, limiting the study of connective meaning in other types of discourse. We introduce two French corpora annotated with discourse connectives and their relations: one based on newspaper articles from Le Monde and Le Monde Diplomatique, and one based on online discussions from Wikiconflit and mainly Reddit. Both datasets include monosemous connectives and disambiguated occurrences of polysemous connectives. We describe the annotation protocol, analyze the linguistic properties of the resulting resources and evaluate Large Language Models (LLMs) on relation classification in context.",
+      "published": "2026-12-21T17:50:14Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35336",
+      "pdf_url": "https://arxiv.org/pdf/2612.35336",
+      "summary_zh": "话语连接词的关系解读随语境和体裁变化，但现有标注资源多基于书面和新闻数据，限制了对其在其他话语类型中意义的研究。本文构建了两个法语语料库，分别基于《世界报》等报刊文章和Wikiconflit及Reddit的在线讨论，标注了单义连接词及多义连接词的消歧实例，并描述了标注协议、分析了语言属性。研究还在语境关系分类任务上评估了大语言模型，为跨体裁话语连接词意义研究提供了新资源与基准。",
+      "summary_en": "Discourse connectives signal relations between units, but their interpretation varies across contexts and genres, and existing annotated resources are mostly written and journalistic, limiting study of connective meaning in other discourse types. We introduce two French corpora annotated with discourse connectives and relations—one from Le Monde and Le Monde Diplomatique newspaper articles and one from Wikiconflit and mainly Reddit online discussions—including monosemous connectives and disambiguated occurrences of polysemous ones, with annotation protocol, linguistic analysis, and LLM evaluation on in-context relation classification. These resources enable cross-genre study of connective meaning and provide a benchmark for LLM relation classification.",
+      "highlights_zh": [
+        "构建跨体裁法语连接词标注语料库",
+        "含单义与多义消歧实例并评估LLM",
+        "支持跨体裁连接词意义研究"
+      ],
+      "highlights_en": [
+        "Two French corpora across news and online genres",
+        "Monosemous and disambiguated polysemous connectives",
+        "LLM benchmark for in-context relation classification"
+      ]
+    },
+    {
+      "id": "2612.35317",
+      "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
+      "authors": [
+        "Mahmoud Al Ismail",
+        "Yangyang R. Xia"
+      ],
+      "abstract": "Retrieval-augmented generation (RAG) extends the factual reach of speech language models (SpeechLLMs). Recent speech RAG systems search while the user is speaking but always wait for the result, adding latency even when the model could answer correctly from parametric knowledge. We propose SPAR, a framework that fine-tunes a streaming SpeechLLM for selective and proactive RAG. While the user is speaking, the model initiates retrieval as soon as the partial question is specific enough (proactive). It then drafts an answer and judges whether it can be trusted, waiting for the retrieved passages only when its own knowledge falls short (selective). On two spoken QA datasets, SPAR matches the accuracy of streaming baselines that always retrieve, proactively or at the end of the question, while answering 19-34% of questions without waiting for retrieval. With 3 s of added search latency, it lowers mean time to first token by up to 1.15 s.",
+      "published": "2026-12-21T17:41:56Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35317",
+      "pdf_url": "https://arxiv.org/pdf/2612.35317",
+      "summary_zh": "语音RAG系统虽能在用户说话时检索，但总是等待检索结果，即使模型凭参数知识即可正确作答，也额外增加延迟。SPAR微调流式SpeechLLM实现选择性主动RAG：在用户说话过程中，一旦部分问题足够具体就主动发起检索，同时先起草答案并判断可信度，仅当自身知识不足时才等待检索结果。在两个口语问答数据集上，SPAR达到始终检索的流式基线同等准确率，且19-34%的问题无需等待检索即可作答；在增加3秒搜索延迟时，首token平均时间最多降低1.15秒。",
+      "summary_en": "Speech RAG systems can search while the user is speaking but always wait for retrieval results, adding latency even when the model could answer correctly from parametric knowledge. SPAR fine-tunes a streaming SpeechLLM for selective and proactive RAG: it initiates retrieval as soon as the partial question is specific enough, drafts an answer and judges its trustworthiness, and waits for retrieved passages only when its own knowledge falls short. On two spoken QA datasets, SPAR matches the accuracy of always-retrieving streaming baselines while answering 19-34% of questions without waiting for retrieval, and with 3 s of added search latency it lowers mean time to first token by up to 1.15 s.",
+      "highlights_zh": [
+        "选择性主动检索，按需等待结果",
+        "19-34%问题免检索，首token降1.15秒",
+        "降低流式语音问答延迟，依赖可信度判断"
+      ]
+    },
+    {
+      "id": "2612.35312",
+      "title": "Automatic Calibration for mm-Wave MIMO-SAR Imaging via Inverse Simulation",
+      "authors": [
+        "Mohamed Saleh",
+        "Matthias Kahl",
+        "Muhammad Sabir Sultan Nawaz",
+        "Peter Haring Bolívar",
+        "Andreas Kolb"
+      ],
+      "abstract": "Millimeter-wave multiple-input multiple-output synthetic aperture radar (MIMO-SAR) systems enable high-resolution non-invasive imaging but require precise system calibration to mitigate hardware-induced phase offsets. Conventional calibration techniques typically rely on a measurement of an idealized scatterer such as a metallic plate as calibration target. The analytical compensation factors applied during calibration require precise prior knowledge of the target's distance, tilt, and scattering behavior, as well as of the transmitters' and receivers' phase centers. These requirements limit reconstruction quality in practice, as such prior knowledge always has limited accuracy. We present an inverse simulation calibration framework that jointly estimates the pose of a calibration target, the system phase offsets, and the phase centers, using a differentiable forward simulation of the target in place of the analytical model. We show that this joint problem is ill-posed unless the system phase is restricted to the form supported by the hardware: the phase contributions of the transmitter and receiver channels add separately. This restriction also allows correcting errors in the assumed pose of the calibration target and in the antenna phase centers, provided that such errors change the round-trip path length in a way that cannot be separated into independent transmitter- and receiver-dependent terms. This condition can be evaluated from the array geometry before any measurement is taken. Experimental validation with a $10\\times31$ MIMO-SAR system operating at 235--270~GHz shows that the plate-based auto-calibration improves the focused signal on an extended metallic object by 3.4 dB over a conventional calibration.",
+      "published": "2026-12-21T17:38:09Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "eess.SP"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35312",
+      "pdf_url": "https://arxiv.org/pdf/2612.35312",
+      "summary_zh": "毫米波MIMO-SAR成像需要精确校准以消除硬件相位偏移，但传统基于金属板等理想散射体的校准依赖目标距离、倾角和散射特性的精确先验知识，实际中难以满足。本文提出逆仿真校准框架，用可微前向仿真替代解析模型，联合估计校准目标位姿、系统相位偏移和天线相位中心，并证明需将系统相位限制为收发通道相位可分离相加的硬件支持形式才能使该联合问题良定。在235–270 GHz的10×31 MIMO-SAR系统上实验验证，基于金属板的自动校准使扩展金属目标的聚焦信号比传统校准提升3.4 dB。",
+      "summary_en": "Millimeter-wave MIMO-SAR imaging requires precise calibration to mitigate hardware-induced phase offsets, but conventional calibration with idealized scatterers such as metallic plates relies on accurate prior knowledge of target distance, tilt, scattering behavior, and antenna phase centers, which is rarely available in practice. We present an inverse-simulation calibration framework that jointly estimates the calibration target pose, system phase offsets, and phase centers using a differentiable forward simulation instead of an analytical model, and show the joint problem is ill-posed unless the system phase is restricted to the hardware-supported form where transmitter and receiver phase contributions add separately. Experimental validation on a 10×31 MIMO-SAR system at 235–270 GHz shows that plate-based auto-calibration improves the focused signal on an extended metallic object by 3.4 dB over conventional calibration.",
+      "highlights_zh": [
+        "可微逆仿真联合估计位姿、相位偏移与相位中心",
+        "235–270 GHz系统聚焦信号提升3.4 dB",
+        "可预先由阵列几何判定可校正性"
+      ],
+      "highlights_zh_note": "",
+      "highlights_en": [
+        "Differentiable inverse simulation jointly estimates pose, phase offsets, and phase centers",
+        "3.4 dB focused-signal gain on a 10×31 MIMO-SAR system at 235–270 GHz",
+        "Correctability can be assessed from array geometry before measurement"
+      ]
+    },
+    {
+      "id": "2612.35309",
+      "title": "Classifying Dark Ships in Sentinel-1 Imagery: How Much Does the Image Add Beyond Length, and Does It Hold in New Waters?",
+      "authors": [
+        "Mousa Shaya"
+      ],
+      "abstract": "Ships that switch off their AIS transponder (\"dark\" ships) can only be typed from the image. We ask how much a Sentinel-1 image adds to the one cue that can be measured from it with no AIS at all: ship length. We use 197,701 AIS-matched chips of 16,098 vessels from ten US regions in 2024-2025, plus 2,995 vessels in Danish waters, and test Cargo vs. Tanker. We split by vessel and hold out whole regions. Four results stand out. First, at 10 m pixel spacing most berthed ships cannot be found in the image (22% are found within 50 m of land, 86% beyond 300 m), so we evaluate open water only. Second, exact AIS length is a strong baseline partly because ships are built in series: 98.8% of vessels share their exact length with another vessel, so a length model works partly as a design lookup. Third, when length is known only to about 10 m, as it would be for a dark ship, adding a CNN raises AUC from 81.3 to 92.4 within the training regions and from 76.5 to 85.0 on an untouched New York test. Fourth, this gain is fragile. In the untouched Chesapeake region, where most cargo ships were large vessels at anchor (likely bulk carriers), the image model fell to 65.8 AUC and adding it made the length model worse (-6.3). A post-hoc check suggests the model had learned that stopped ships are usually tankers, which holds in the training regions (54% of stopped ships) but not in the test regions (14%). On higher-resolution Umbra and Capella images the image matches length within one sensor and falls below it across sensors. We recommend held-out regions, per-region reporting and length baselines for any ship-typing claim. Code and data are public.",
+      "published": "2026-12-21T17:36:58Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35309",
+      "pdf_url": "https://arxiv.org/pdf/2612.35309",
+      "summary_zh": "关闭AIS的“暗船”只能靠图像识别，论文追问Sentinel-1图像在船体长度这一无需AIS即可测量的线索之外还能提供多少信息，并检验该增益能否迁移到新海域。作者使用2024-2025年美国十个区域16,098艘船的197,701个AIS匹配切片及丹麦水域2,995艘船，按船划分并留出整片区域，比较货船与油船分类，并以约10米精度的长度作为暗船场景基线。结果显示图像使AUC从81.3升至92.4（训练区域）、从76.5升至85.0（纽约），但在切萨皮克区域因模型学到“停泊船多为油船”的虚假相关而降至65.8且使长度模型变差，说明增益脆弱，呼吁任何船舶分类主张都应报告留出区域、分区结果与长度基线。",
+      "summary_en": "Dark ships that switch off AIS can only be typed from imagery, so this paper asks how much a Sentinel-1 image adds beyond ship length, the one cue measurable without AIS, and whether that gain transfers to new waters. Using 197,701 AIS-matched chips of 16,098 vessels from ten US regions in 2024-2025 plus 2,995 Danish vessels, the authors split by vessel and hold out whole regions to classify Cargo vs. Tanker against a ~10 m length baseline. Adding a CNN raises AUC from 81.3 to 92.4 in training regions and 76.5 to 85.0 in untouched New York, but the gain is fragile: in Chesapeake it drops to 65.8 and worsens the length model (-6.3) because the model learned a spurious 'stopped ships are tankers' cue, so the authors recommend held-out regions, per-region reporting and length baselines for any ship-typing claim.",
+      "highlights_zh": [
+        "以约10米长度基线量化图像增量",
+        "纽约留出区AUC由76.5升至85.0",
+        "增益脆弱，需分区报告与长度基线"
+      ]
+    },
+    {
+      "id": "2612.35284",
+      "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+      "authors": [
+        "Jing Liu",
+        "Toshiaki Koike-Akino",
+        "Ye Wang",
+        "Alexander Schperberg",
+        "Kei Suzuki",
+        "Pu Wang",
+        "Moitreya Chatterjee",
+        "Daniel Nikovski"
+      ],
+      "abstract": "Agentic manipulation policies (AMP), in which a frontier model stays in the control loop and commands the robot through code and tools, have recently achieved strong results, and with a persistent memory they can learn from experience without weight updates. We applied such agents to a humanoid task: rotating a face-down tabletop on a bench while keeping it flat and supported. In our run, AMP with generated fixed skills turned the tabletop 21$^\\circ$ of the required 90$^\\circ$, and AMP with adaptive skills learned from nine trials of experience reached 57$^\\circ$ in its tenth trial, with 96.3% of the tabletop on the bench. We ask whether a single human teleoperation demonstration can help an agent master the needed skills effectively and efficiently, and go beyond imitating it. We propose Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration (AALS-1T): after the initial attempt with fixed skills fails, a skill-learning agent finds the missing skills, looks for them in one demonstration, micro-practices each skill separately in simulation from states it chooses, and then refines the composed skill, as tools/skills for the agentic manipulation policy, through curriculum learning on the whole task: e.g., first efficacy & efficiency, then safety, then robustness to the initial state. In the tabletop rotation experiment, AALS-1T consistently outperformed the baselines in rotation accuracy, reaching the target orientation from all seven tested starting orientations with the entire tabletop on the bench at the end of each run. The learned skills also generalize to unpracticed reverse-direction rotation target.",
+      "published": "2026-12-21T17:25:56Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35284",
+      "pdf_url": "https://arxiv.org/pdf/2612.35284",
+      "summary_zh": "前沿模型驱动的智能体操作策略（AMP）虽能通过持久记忆从经验中学习，但在人形机器人旋转桌面等任务中，固定技能仅完成21°、自适应技能经九次试验也仅达57°，难以掌握所需技能。本文提出AALS-1T：在固定技能首次失败后，技能学习智能体从单次人类遥操作演示中寻找缺失技能，在仿真中针对自选状态分别微练习各技能，再通过课程学习（先有效性效率、再安全性、后初始状态鲁棒性）精炼组合技能，作为AMP的工具。在桌面旋转实验中，AALS-1T在旋转精度上持续优于基线，从全部七种起始朝向均达到目标朝向且桌面全程完整留在台面上，所学技能还可泛化到未练习的反向旋转目标。",
+      "summary_en": "Agentic manipulation policies (AMP) with persistent memory can learn from experience without weight updates, but on a humanoid tabletop-rotation task fixed skills reached only 21° and adaptive skills 57° of the required 90°. We propose AALS-1T: after an initial fixed-skill attempt fails, a skill-learning agent identifies missing skills, finds them in a single human teleoperation demonstration, micro-practices each skill separately in simulation from self-chosen states, and refines the composed skill via curriculum learning on the whole task (efficacy and efficiency, then safety, then robustness to initial state). In the tabletop rotation experiment, AALS-1T consistently outperformed baselines, reaching the target orientation from all seven tested starting orientations with the entire tabletop on the bench, and the learned skills generalized to an unpracticed reverse-direction rotation target.",
+      "highlights_zh": [
+        "单次演示+仿真微练习+课程学习",
+        "七种起始朝向全部达标，桌面完整留台",
+        "可泛化至反向旋转，但限于仿真微练习"
+      ],
+      "highlights_en": [
+        "Single demo + simulation micro-practice + curriculum",
+        "All 7 starting orientations succeeded, tabletop fully on bench",
+        "Generalizes to reverse rotation; limited to simulated practice"
+      ]
+    },
+    {
+      "id": "2612.35259",
+      "title": "RoboNemesis: Active Testing of Agentic Robotics",
+      "authors": [
+        "Cunjun Yu",
+        "Yuyao Liu",
+        "Anxing Xiao",
+        "Yiqing Xu",
+        "David Hsu"
+      ],
+      "abstract": "Robotic benchmarks evaluate policies by their success rate on fixed test instances, yet coding agents writing robot programs are rapidly saturating these benchmarks. Once saturated, a benchmark can neither rank programs nor provide useful feedback for improvement. Reaching a 100% success rate, however, does not mean a task is solved, because no fixed test set can cover every valid instance of the task. Instead, different coding agents may overfit to the sampled instances by exploiting different hidden physical assumptions. We therefore hypothesize that harder passive benchmarks of the same task quickly re-saturate, whereas an active benchmark adapting to each program more effectively overcomes saturation. To test this, we present RoboNemesis, an active testing system with two components. First, to expose hidden assumptions, a coding agent inspects a fixed program and its rollouts, builds valid instances where the program fails, and explains each failure (the nemesis). Second, to ensure every failing instance is solvable, an independent solver checks that a solution exists (the validator). A validated failure breaks the program, allowing RoboNemesis to compare programs by how often and how quickly they break and to test whether failures transfer across programs. In preliminary experiments on LIBERO-Plus and KinDER, RoboNemesis breaks most programs with a 100% success rate, showing that failures rarely transfer across programs and stem from recurring physical assumptions of the coding agent. For more details, see our project page at https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/",
+      "published": "2026-12-21T17:17:53Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.35259",
+      "pdf_url": "https://arxiv.org/pdf/2612.35259",
+      "summary_zh": "机器人基准测试用固定实例的成功率评估策略，但编码智能体编写的机器人程序正迅速使这些基准饱和，而100%成功率并不意味着任务真正解决，因为不同程序可能利用不同的隐藏物理假设过拟合采样实例。作者提出RoboNemesis主动测试系统，由编码智能体检查程序及其执行轨迹、构造程序失败的有效实例并解释失败原因，再由独立求解器验证每个失败实例确实可解，从而打破程序并比较其脆弱性。在LIBERO-Plus和KinDER上的初步实验中，RoboNemesis打破了大多数成功率达100%的程序，且失败很少在不同程序间迁移，表明失败源于编码智能体反复出现的物理假设，为超越基准饱和提供了新评估范式。",
+      "summary_en": "Robotic benchmarks evaluate policies by success rate on fixed test instances, but coding agents writing robot programs are rapidly saturating them, and 100% success does not imply a task is solved since no fixed test set covers every valid instance and agents may overfit via different hidden physical assumptions. We present RoboNemesis, an active testing system in which a coding agent inspects a fixed program and its rollouts to construct valid failing instances and explain each failure, while an independent solver validates that every failing instance is solvable, breaking the program and enabling comparison of programs by how often and how quickly they break. Preliminary experiments on LIBERO-Plus and KinDER show RoboNemesis breaks most programs with 100% success rates, with failures rarely transferring across programs and stemming from recurring physical assumptions of the coding agent, offering an active evaluation paradigm that overcomes benchmark saturation.",
+      "highlights_zh": [
+        "主动构造失败实例打破饱和基准",
+        "打破多数100%成功率的程序",
+        "揭示编码智能体隐藏物理假设"
+      ],
+      "highlights_en": [
+        "Active failing-instance generation breaks saturated benchmarks",
+        "Breaks most programs reporting 100% success",
+        "Exposes hidden physical assumptions of coding agents"
+      ]
+    }
+  ]
+}
