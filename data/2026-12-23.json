@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-23",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.37735",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "authors": [
+        "Adnan Faisal",
+        "Shiti Chowdhury",
+        "Ajwad Abrar"
+      ],
+      "abstract": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFace, and zero-shot CLIP, supported by human validation. Prompt-based and embedding-based approaches are evaluated for gender debiasing. Baseline results reveal substantial male overrepresentation, with female representation ranging from 6.9% to 15.7% across all prompting conditions. Under neutral occupational prompts, prompt-based mitigation increases female representation from 5.3-17.5% to 41.5-50.8%, reducing Mean Absolute Deviation (MAD) from gender parity by 81-98% across the four models. Religion-conditioned prompts show lower female representation than neutral prompts, highlighting the influence of contextual framing. These findings demonstrate that improved overall gender balance does not necessarily eliminate occupation-specific disparities, emphasizing the importance of culturally sensitive demographic auditing and responsible T2I evaluation.",
+      "published": "2026-12-22T18:57:35Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37735",
+      "pdf_url": "https://arxiv.org/pdf/2612.37735",
+      "summary_zh": "文本到图像模型在教育和广告等场景中广泛使用，但可能复制职业刻板印象并强化性别、年龄和种族的不平衡表征。本研究构建统一评估框架，用四个T2I模型生成84,000张图像（420个职业提示），结合DeepFace、FairFace和零样本CLIP并辅以人工验证，评估性别、年龄和种族表征，并比较基于提示与基于嵌入的性别去偏方法。基线显示男性严重过度表征（女性仅占6.9%-15.7%），中性职业提示下基于提示的缓解将女性比例提升至41.5%-50.8%，使性别均等MAD降低81%-98%，但宗教条件提示下女性比例更低，且整体平衡改善并不消除职业特异性差异，凸显文化敏感的人口统计审计与负责任评估的重要性。",
+      "summary_en": "Text-to-image models are widely used in education, advertising, and digital communication but can reproduce occupational stereotypes and reinforce imbalanced gender, age, and racial representations. This study presents a unified framework generating 84,000 images from 420 occupational prompts across four T2I models, assessing gender, age, and race via DeepFace, FairFace, and zero-shot CLIP with human validation, and comparing prompt-based and embedding-based gender debiasing. Baselines reveal substantial male overrepresentation (female representation 6.9%-15.7%), while prompt-based mitigation under neutral occupational prompts raises female representation to 41.5%-50.8% and reduces gender-parity MAD by 81%-98%, yet religion-conditioned prompts yield lower female representation and improved overall balance does not eliminate occupation-specific disparities, underscoring the need for culturally sensitive demographic auditing and responsible T2I evaluation.",
+      "highlights_zh": [
+        "统一跨模型、跨分类器的人口统计偏差评估框架",
+        "女性表征由6.9%-15.7%提升至41.5%-50.8%，MAD降81%-98%",
+        "整体平衡改善不消除职业特异性差异，需文化敏感审计"
+      ]
+    },
+    {
+      "id": "2612.37731",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "authors": [
+        "Zhiyang Chen",
+        "Fan Long",
+        "Zhendong Su"
+      ],
+      "abstract": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug (\\$2.84 vs. \\$13.16 for standalone Claude Code), though small-sample variance remains wide. Across our project, our agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports (87 confirmed, 36 fixed), 71 LLVM reports (44 confirmed, 15 fixed), and 40 reports across Solidity compilers, SMT solvers, and the formally verified C compiler CompCert (2 fixed).",
+      "published": "2026-12-22T18:56:53Z",
+      "primary_category": "cs.PL",
+      "categories": [
+        "cs.PL",
+        "cs.AI",
+        "cs.CR",
+        "cs.SE"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37731",
+      "pdf_url": "https://arxiv.org/pdf/2612.37731",
+      "summary_zh": "LLM编码智能体在编译器错误代码测试中表现优异，但扩展时面临吞吐悖论：简单CPU卸载虽降低成本并提升候选量3.6倍，却因有效性从68%骤降至22%而发现更少有效缺陷。FARM提出解耦式编译器测试框架，结合软倍增Thompson采样、有效性门控调度、事件触发构建回调与四级惰性在线去重，将昂贵LLM生成与CPU物理验证分离。在16轮端到端对比中，2-worker FARM在平均产出、跨轮缺陷并集与单有效缺陷成本（$2.84 vs $13.16）上全面领先，项目累计提交218份真实缺陷报告（156确认、68修复）。",
+      "summary_en": "LLM coding agents excel at compiler wrong-code testing, but scaling them reveals a throughput paradox: naive CPU offloading cuts token cost and raises candidate volume 3.6x yet finds fewer distinct valid bugs because validity collapses from 68% to 22%. FARM formulates this two-level orchestration problem and presents a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. In a 16-run end-to-end comparison, 2-worker FARM leads every arm in mean yield, cross-run bug union, and cost per valid bug ($2.84 vs. $13.16 for standalone Claude Code), with the project filing 218 real-world bug reports (156 confirmed, 68 fixed).",
+      "highlights_zh": [
+        "解耦LLM生成与CPU验证的双层编排框架",
+        "单有效缺陷成本$2.84，较基线降约78%",
+        "累计218份真实缺陷报告，156确认68修复"
+      ]
+    },
+    {
+      "id": "2612.37744",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "authors": [
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou",
+        "Tao Chen"
+      ],
+      "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
+      "published": "2026-12-22T18:59:11Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37744",
+      "pdf_url": "https://arxiv.org/pdf/2612.37744",
+      "summary_zh": "MoE模型虽每token仅激活少量专家，却需在内存中保留全部路由专家，单一checkpoint无法适配不同内存预算，而分档训练、宽度切片、一次性剪枝和常规联合蒸馏各有缺陷。Nested-MoE提出两阶段轻量框架：先用重校准反向专家排序（结合有符号跨专家交互、刷新层输入与末位保留）按内存边界移除完整专家以保持推理闭合，再用验证器保护的联合蒸馏，在小子模型通过验证时阻断大子模型重叠专家的直接权重梯度。在7个多模态MoE骨干和9个基准上，该方法恢复后超越宽度切片超网10至36点，并在6个模型上优于Sandwich KD，如Qwen3.5-35B-A3B半容量下保留97.1%教师精度且BF16权重内存减少45.9%。",
+      "summary_en": "MoE models activate few experts per token but keep all routed experts in memory, so a single checkpoint cannot serve diverse memory budgets, while per-tier training multiplies storage and width-slicing, one-shot pruning, and conventional joint distillation each distort or disrupt pretrained behavior. Nested-MoE is a lightweight two-stage framework that first removes intact experts across memory boundaries via recalibrated backward expert ordering using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure, then applies verifier-protected joint distillation that blocks the larger sub-model's direct weight gradients on overlapping routed experts whenever the smaller sub-model passes verification. Across seven multimodal MoE backbones and nine benchmarks, it outperforms width-sliced supernets by 10 to 36 points after recovery and beats Sandwich KD on six models, with Qwen3.5-35B-A3B retaining 97.1% of teacher accuracy at half capacity with 45.9% less BF16 weight memory.",
+      "highlights_zh": [
+        "反向专家排序保推理闭合",
+        "半容量保留97.1%精度",
+        "一套权重适配多内存档位"
+      ]
+    },
+    {
+      "id": "2612.37718",
+      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+      "authors": [
+        "Mehrdad Mohammadi",
+        "Douglas G. Simpson"
+      ],
+      "abstract": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and optimization error affect origin recovery and prediction. DReg avoids specifying a parametric longitudinal biomarker model. In simulations, it outperforms mixed-model landmarking, joint-model and machine-learning competitors in most settings, and nearly always when the mixed and joint models use misspecified longitudinal working models. In the Multicenter AIDS Cohort Study, calibrated landmarking substantially improves discrimination relative to landmarking on the recorded clock. The approach is most useful when origin-time error affects prediction and the biomarker history contains information about biological progression.",
+      "published": "2026-12-22T18:53:32Z",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "stat.AP",
+        "stat.ME",
+        "stat.OT"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37718",
+      "pdf_url": "https://arxiv.org/pdf/2612.37718",
+      "summary_zh": "纵向研究中的动态预测常以估计而非观测的年龄或病程为条件，导致系统性时间误差。本文提出分布配准（DReg）方法，通过核均值嵌入间的加权最大均值差异准则，将个体生物标志物历史与按年龄索引的人群模板对齐，从分布变化中提取时间信息，无需指定参数化纵向模型。模拟中DReg在多数设定下优于混合模型标志法、联合模型和机器学习竞争者，在MACS队列中显著提升判别能力，适用于起源时间误差影响预测且生物标志物历史含生物进展信息的场景。",
+      "summary_en": "Dynamic prediction in longitudinal studies often conditions on an estimated rather than observed time origin, causing systematic timing errors. We propose distributional registration (DReg), a modular approach that aligns individual biomarker histories with age-indexed population templates via a weighted maximum mean discrepancy criterion between kernel mean embeddings, extracting timing information from distributional changes without specifying a parametric longitudinal model. DReg outperforms mixed-model landmarking, joint models, and machine-learning competitors in most simulation settings and substantially improves discrimination in the Multicenter AIDS Cohort Study, making it most useful when origin-time error affects prediction and biomarker history carries biological progression information.",
+      "highlights_zh": [
+        "用分布配准从生物标志物历史恢复时间原点",
+        "多数模拟设定下优于联合模型与机器学习方法",
+        "适用于起源时间误差影响预测的纵向研究"
+      ],
+      "highlights_en": [
+        "Recovers time origin via distributional registration of biomarker histories",
+        "Outperforms joint models and ML competitors in most simulations",
+        "Useful when origin-time error affects prediction in longitudinal studies"
+      ]
+    },
+    {
+      "id": "2612.37656",
+      "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+      "authors": [
+        "Dylan Bouchard",
+        "Huiwen Hu"
+      ],
+      "abstract": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals about individual decisions and collective outcomes in strategic games. We evaluate uncertainty quantification methods based on self-consistency, reflexive assessment, and token-probabilities across nine classical game families and five open-weight LLMs. Self-consistency in strategy space predicts best responses to specified opponent strategies with a mean AUROC of 0.89. When averaged across the two players, it predicts whether they reach a Nash equilibrium with a mean AUROC of 0.81 in single-turn games. In repeated games, this mean AUROC increases from 0.82 in the first round to 0.89 in the fifth. In common-value auctions, however, self-consistency can decrease as bidders receive more information. Uninformed bidders exhibit higher self-consistency than informed bidders, and providing an additional public signal further reduces self-consistency. Among LLM bidders with the same information, self-consistency nonetheless predicts whether a bidder correctly estimates the expected value of the auctioned item given its information, with a mean AUROC of 0.88. These findings suggest that LLM uncertainty can reveal both individual rationality and collective strategic outcomes, while greater self-consistency need not imply an informational advantage.",
+      "published": "2026-12-22T18:24:47Z",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37656",
+      "pdf_url": "https://arxiv.org/pdf/2612.37656",
+      "summary_zh": "大语言模型日益参与策略性决策，但其不确定性如何揭示个体决策与集体博弈结果尚不清楚。本文在九类经典博弈和五个开源权重LLM上，评估了基于自一致性、反思性评估和token概率的不确定性量化方法。结果显示，策略空间自一致性预测最佳响应的平均AUROC达0.89，预测纳什均衡达0.81（重复博弈中从0.82升至0.89），但在共同价值拍卖中信息增加反而降低自一致性，表明更高自一致性未必意味着信息优势。",
+      "summary_en": "Large language models increasingly make strategic decisions, yet how their uncertainty reveals individual decisions and collective outcomes in strategic games remains unclear. The authors evaluate uncertainty quantification methods based on self-consistency, reflexive assessment, and token probabilities across nine classical game families and five open-weight LLMs. Self-consistency in strategy space predicts best responses with a mean AUROC of 0.89 and Nash equilibrium reach with 0.81 (rising from 0.82 to 0.89 across repeated rounds), but in common-value auctions it can decrease with more information, showing that greater self-consistency need not imply an informational advantage.",
+      "highlights_zh": [
+        "跨九类博弈评估三类不确定性量化方法",
+        "自一致性预测最佳响应AUROC达0.89",
+        "高自一致性未必代表信息优势"
+      ],
+      "highlights_en": [
+        "Evaluates three UQ methods across nine game families",
+        "Self-consistency predicts best responses at 0.89 AUROC",
+        "Higher self-consistency need not imply informational advantage"
+      ]
+    },
+    {
+      "id": "2612.37651",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "authors": [
+        "Yifeng Ding",
+        "Zhe Wang",
+        "Haoyu Zhai",
+        "Xinzhuo Li",
+        "Xiaona Zhou",
+        "Ismini Lourentzou",
+        "Lingming Zhang",
+        "Gang Wang"
+      ],
+      "abstract": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and leading open-source models of comparable size on both metrics. Third-party red-teaming further shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0% with PurpAgent 27B, demonstrating improved robustness against adaptive exploitation attempts.",
+      "published": "2026-12-22T18:21:19Z",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.CL",
+        "cs.LG",
+        "cs.SE"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37651",
+      "pdf_url": "https://arxiv.org/pdf/2612.37651",
+      "summary_zh": "LLM编码智能体虽能自动生成功能正确的代码，却可能引入安全漏洞，而现有安全审查反馈难以在有限执行预算内支持有效修复。论文提出PurpAgent Harness，将仓库证据转化为显式安全义务以指导验证与修复，并通过合成编码与安全审查轨迹的互监督微调训练出原生兼具两种角色的PurpAgent 27B。在SusVibes上，该框架使SecPass提升2.15-14.52个百分点且FuncPass不降，PurpAgent 27B达36.56% FuncPass与17.74% SecPass，红队测试中安全应用比例由35.0%升至55.0%。",
+      "summary_en": "LLM coding agents increasingly automate software development, yet functionally correct code can still contain security vulnerabilities, and existing security feedback often fails to enable repair within a limited execution budget. The paper introduces PurpAgent Harness, which translates repository evidence into explicit security obligations that guide verification and repair within the original coding trajectory, and trains PurpAgent 27B via mutual supervised fine-tuning on synthesized coding and security-review trajectories so one model natively performs both roles. On SusVibes, the harness raises SecPass by 2.15-14.52 percentage points over mini-SWE-agent across seven backends while maintaining or improving FuncPass, PurpAgent 27B reaches 36.56% FuncPass and 17.74% SecPass, and third-party red-teaming shows Secure Apps rising from 35.0% to 55.0%.",
+      "highlights_zh": [
+        "安全义务显式化指导修复",
+        "SecPass提升最高14.52个百分点",
+        "红队安全应用率升至55%"
+      ],
+      "highlights_en": [
+        "Explicit security obligations guide repair",
+        "SecPass up to 14.52 points higher",
+        "Red-team secure apps rise to 55%"
+      ]
+    },
+    {
+      "id": "2612.37754",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "authors": [
+        "Kyungwon Cho",
+        "Byungjun Kim",
+        "Shengze Wang",
+        "Taeksoo Kim",
+        "Hyunsoo Cha",
+        "Alex Trevithick",
+        "Shalini De Mello",
+        "Hanbyul Joo"
+      ],
+      "abstract": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video that follows a given camera and body motion. Our key idea is to represent camera and body pose as video-like 2D maps. We introduce a canonical body map that stores the full body, including the parts outside the view, and process the maps with an embodied tower coupled to a pretrained video transformer to leverage its strong priors. We further apply flow matching on the manifold of camera and body poses, tightly coupling the three signals through these maps. On NymeriaPlus and Ego-Exo4D, EgoUniVerse outperforms specialized estimators and video generators in reconstruction and simulation and generates consistent video, camera, and body motion.",
+      "published": "2026-12-22T18:59:59Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37754",
+      "pdf_url": "https://arxiv.org/pdf/2612.37754",
+      "summary_zh": "第一人称视频中佩戴者的运动同时决定相机轨迹与视觉观测，视频、相机与全身运动天然耦合，但现有方法通常分开建模。EgoUniVerse将相机与身体姿态表示为类视频的2D图（含覆盖视野外部位的规范身体图），用与预训练视频Transformer耦合的具身塔处理，并在姿态流形上做流匹配，以单一模型统一生成、重建与条件合成三类任务。在NymeriaPlus和Ego-Exo4D上，该方法在重建与仿真上优于专用估计器和视频生成器，并能生成一致的视频、相机与身体运动。",
+      "summary_en": "In egocentric video, the wearer's motion jointly determines camera trajectory and visual observations, yet prior work typically models video, camera, and body motion separately. EgoUniVerse represents camera and body pose as video-like 2D maps, including a canonical body map covering out-of-view body parts, processed by an embodied tower coupled to a pretrained video transformer, with flow matching on the pose manifold to tightly couple the three signals in one model for generation, reconstruction, and conditional synthesis. On NymeriaPlus and Ego-Exo4D it outperforms specialized estimators and video generators in reconstruction and simulation while producing consistent video, camera, and body motion.",
+      "highlights_zh": [
+        "姿态转为类视频2D图，统一三信号",
+        "NymeriaPlus与Ego-Exo4D上超越专用方法",
+        "可用于具身仿真与第一人称数据生成"
+      ],
+      "highlights_en": [
+        "Poses as video-like 2D maps unify three signals",
+        "Outperforms specialized baselines on two benchmarks",
+        "Enables embodied simulation and egocentric data synthesis"
+      ]
+    },
+    {
+      "id": "2612.37755",
+      "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+      "authors": [
+        "Chaohao Yang",
+        "Jin Hong Moon",
+        "Anand Bhattad"
+      ],
+      "abstract": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same local filters, the receptive field grows with every pass, with no additional layers or parameters. We introduce Looped ConvNeXt, a ConvNeXt V2 backbone in which we choose, stage by stage, how many distinct blocks to learn and how often to apply them. At comparable parameter counts, Looped ConvNeXt outperforms the strongest ViT we evaluate on ImageNet-1K at every pass count from one to six. At roughly 10 GFLOPs per image, our 12M-parameter model achieves 81.53% top-1 accuracy, compared with 79.50% for the looped ViT. Under DINO self-supervision, our 3.39M-parameter backbone achieves higher $k$-NN accuracy (67.72% vs. 66.66%) with 38% fewer inference FLOPs. For class-conditional ImageNet generation at $256 \\times 256$, our 104M-parameter ConvNeXt outperforms a parameter-matched looped SiT both without classifier-free guidance (18.93 vs. 24.97) and with guidance (3.80 vs. 4.67).",
+      "published": "2026-12-22T18:59:59Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37755",
+      "pdf_url": "https://arxiv.org/pdf/2612.37755",
+      "summary_zh": "卷积网络受限于局部感受野，通常需要堆叠多层才能实现全局交互，而自注意力虽能单层建模全局却参数开销大。作者提出Looped ConvNeXt，在ConvNeXt V2骨干中逐阶段选择学习多少个不同块以及重复应用次数，通过循环复用同一组局部滤波器让感受野随遍数增长而不增加参数。在参数量匹配下，该模型在ImageNet-1K上1至6遍均优于最强ViT，12M参数模型达81.53% top-1（对比79.50%），DINO自监督下3.39M模型k-NN更高且推理FLOPs少38%，并在类条件生成中优于参数匹配的循环SiT。",
+      "summary_en": "Convolutional networks are limited by local receptive fields and typically need many layers to achieve global interaction, whereas self-attention models global context in one layer at higher parameter cost. The authors introduce Looped ConvNeXt, a ConvNeXt V2 backbone that, stage by stage, chooses how many distinct blocks to learn and how often to apply them, so repeatedly applying the same local filters grows the receptive field with each pass without adding layers or parameters. At matched parameter counts it outperforms the strongest ViT evaluated on ImageNet-1K at every pass count from one to six, reaching 81.53% top-1 with a 12M-parameter model versus 79.50% for looped ViT, achieving higher k-NN accuracy under DINO self-supervision with 38% fewer inference FLOPs, and outperforming a parameter-matched looped SiT in class-conditional ImageNet generation.",
+      "highlights_zh": [
+        "循环复用局部滤波器扩展感受野",
+        "12M参数达81.53% top-1超ViT",
+        "省算力但依赖循环遍数调优"
+      ],
+      "highlights_en": [
+        "Loops reuse local filters to grow receptive field",
+        "12M params reach 81.53% top-1, beating ViT",
+        "Saves FLOPs but needs pass-count tuning"
+      ]
+    },
+    {
+      "id": "2612.37738",
+      "title": "Ordered Action Transport for Generative Robot Policies",
+      "authors": [
+        "Guanting Ye",
+        "Wenhao Yu",
+        "Fangchuan Wang",
+        "Jiahao Li",
+        "Haohan Geng",
+        "Sai Li",
+        "Qiyan Zhao",
+        "Xiaofeng Zhang",
+        "Mingkai Li",
+        "Sin-Chi Kuok",
+        "Jianmin Ji",
+        "Ka-Veng Yuen"
+      ],
+      "abstract": "Generative robot policies, including vision-language-action models (VLAs) and world-action models (WAMs), generate an action chunk by jointly refining a sequence of action tokens, one per future action. These tokens inherit rotary position encoding (RoPE), which relates two tokens by how many steps apart they are. However, existing positional encodings represent action-token relations primarily by their positions in the sequence, overlooking the motion induced by the actions are taken and in what order. We propose Action-Transport RoPE (AT-RoPE), which advances the encoding at each step by a rotation determined by the action rather than by a fixed one. Each current noisy action parameterizes an orthogonal operator, and these operators are composed in execution order, so that the prefix transformations of two tokens differ by the composition of the actions between them. AT-RoPE reduces to RoPE-style rotation when the step is action-independent and to an order-insensitive summed prefix when the operators commute. For backbones with rotary attention, a complementary pathway further conditions query-key matching on the actions being compared. Across four VLA and WAM backbones, AT-RoPE improves success on LIBERO and RoboTwin 2.0 for every backbone, with consistent gains on long-horizon tasks, and improves zero-shot robustness on LIBERO-Pro and LIBERO-Plus. Ablations confirm that ordered composition outperforms prefix-free and summed-prefix alternatives, and rollouts with AT-RoPE are smoother.",
+      "published": "2026-12-22T18:58:10Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37738",
+      "pdf_url": "https://arxiv.org/pdf/2612.37738",
+      "summary_zh": "生成式机器人策略（如VLA和WAM）在联合精炼动作序列时，现有位置编码（RoPE）仅按序列位置表示动作token间关系，忽略了动作本身诱导的运动及其执行顺序。本文提出Action-Transport RoPE（AT-RoPE），让每个当前噪声动作参数化一个正交算子并按执行顺序复合，使两个token的前缀变换之差等于其间动作的复合，并在旋转注意力骨干上增加一条以被比较动作为条件的互补通路。在四个VLA和WAM骨干上，AT-RoPE在LIBERO和RoboTwin 2.0上均提升成功率，长时程任务增益一致，并改善LIBERO-Pro与LIBERO-Plus的零样本鲁棒性，消融证实有序复合优于无前缀与求和前缀方案，且 rollout 更平滑。",
+      "summary_en": "Generative robot policies such as VLAs and WAMs refine an action chunk jointly, but existing positional encodings like RoPE relate action tokens only by sequence position, ignoring the motion induced by the actions and the order in which they are taken. We propose Action-Transport RoPE (AT-RoPE), in which each current noisy action parameterizes an orthogonal operator and these operators are composed in execution order, so the prefix transformations of two tokens differ by the composition of the actions between them, plus a complementary pathway that conditions query-key matching on the compared actions for rotary-attention backbones. Across four VLA and WAM backbones, AT-RoPE improves success on LIBERO and RoboTwin 2.0 for every backbone, yields consistent gains on long-horizon tasks, improves zero-shot robustness on LIBERO-Pro and LIBERO-Plus, and ablations confirm ordered composition outperforms prefix-free and summed-prefix alternatives while rollouts are smoother.",
+      "highlights_zh": [
+        "动作参数化正交算子并按执行顺序复合",
+        "四个VLA/WAM骨干在LIBERO与RoboTwin 2.0全面提升",
+        "提升长时程与零样本鲁棒性，rollout更平滑"
+      ]
+    },
+    {
+      "id": "2612.37736",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "authors": [
+        "Robin Courant",
+        "Vicky Kalogeiton",
+        "Iasonas Kokkinos"
+      ],
+      "abstract": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both agents operate in this space, which is learned from single-human motion data. The same representation enables us to generate synthetic interaction demonstrations through centralized trajectory optimization in the joint latent action space of the two agents, and use these demonstrations to bootstrap online RL. Across nine tasks with variation in body shape and initial pose, this combination increases success over online RL from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks.",
+      "published": "2026-12-22T18:58:03Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.37736",
+      "pdf_url": "https://arxiv.org/pdf/2612.37736",
+      "summary_zh": "接触密集型交互是物理辅助与紧密协作的核心，但面临协调难题：智能体需主动接触、避免穿透并持续适应对方，且仅能获取部分自我中心观测。本文将其建模为去中心化多智能体控制任务，提出共享潜在动作空间（由单人动作数据学习），通过联合潜在空间中的集中式轨迹优化生成合成交互示范，并用其引导在线多智能体强化学习训练单一策略服务双方。在九项任务中，该方法将双接触任务成功率从40%提升至82%，四接触任务从20%提升至69%，表明无需采集双人交互数据即可实现复杂接触协作。",
+      "summary_en": "Contact-rich interaction is central to physical assistance and close cooperation but poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another using only partial egocentric observations. We formulate this as a decentralized multi-agent control task with two virtual humans, introducing a shared latent action space learned from single-human motion data that enables centralized trajectory optimization to generate synthetic interaction demonstrations for bootstrapping online multi-agent reinforcement learning of a single shared policy. Across nine tasks with varied body shapes and initial poses, this raises success from 40% to 82% on two-contact tasks and from 20% to 69% on four-contact tasks, showing that complex contact coordination can be learned without captured two-person interaction data.",
+      "highlights_zh": [
+        "共享潜在动作空间生成合成示范引导RL",
+        "双接触成功率40%→82%，四接触20%→69%",
+        "无需双人交互数据，可推广至物理辅助"
+      ],
+      "highlights_en": [
+        "Shared latent action space bootstraps RL with synthetic demos",
+        "Two-contact success 40%→82%; four-contact 20%→69%",
+        "No two-person data needed; applicable to physical assistance"
+      ]
+    }
+  ]
+}
