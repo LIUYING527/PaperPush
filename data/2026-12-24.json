@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-24",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 4,
+  "papers": [
+    {
+      "id": "2612.39769",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "authors": [
+        "Weijie Lyu",
+        "Dingyi Dai",
+        "Ming-Hsuan Yang"
+      ],
+      "abstract": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused before. Embedding strengthens these human-like tendencies, such as following others when the correct answer is uncertain, and brings out new ones: several agents help less in a hurry, as people do. Unlike people, they put a written rule before a human authority, and they rarely follow a majority that is clearly wrong. These results suggest that psychology experiments on agents should be disguised as unfamiliar tasks and embedded in ordinary work, and that agents may be more human-like than we think.",
+      "published": "2026-12-23T18:59:57Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.39769",
+      "pdf_url": "https://arxiv.org/pdf/2612.39769",
+      "summary_zh": "经典心理学实验被用于研究语言模型智能体，但智能体可能已从训练数据中认识这些实验，而常规的伪装方法仍将实验作为孤立任务呈现，与真实使用场景不符。作者构建了模拟外卖平台，以原始程序、迁移到平台的独立任务、嵌入日常工作三种形式，对服从、从众和助人三类共六个经典实验进行测试。结果显示，原始形式下智能体多能识别实验且行为与人类差异大，独立形式下不再识别并出现更多类人倾向，嵌入形式进一步强化从众等类人行为并显现出匆忙时助人减少等新特征，但智能体仍将书面规则置于人类权威之上且很少盲从明显错误的多数，表明智能体可能比我们想象的更像人类。",
+      "summary_en": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know these studies from training data, and the usual disguise still presents the experiment as an isolated task unlike real-world use. The authors build a simulated food-delivery platform and run six classic experiments on obedience, conformity, and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. Results show that in the original form agents mostly recognize the studies and behave unlike humans, in the stand-alone form they no longer recognize them and several obey authority they previously refused, and embedding strengthens human-like tendencies such as conformity under uncertainty while revealing new ones like reduced helping under time pressure, though agents still prioritize written rules over human authority and rarely follow clearly wrong majorities, suggesting agents may be more human-like than we think.",
+      "highlights_zh": [
+        "将心理学实验嵌入日常工作场景",
+        "嵌入形式强化从众等类人行为",
+        "智能体仍不盲从明显错误的多数"
+      ]
+    },
+    {
+      "id": "2612.39768",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "authors": [
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi",
+        "Pieter Abbeel"
+      ],
+      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds, making repeated full-library physics evaluation too slow, and because learned world models degrade near self-contact, compromising gradient-based policy updates. MimicNow addresses both bottlenecks with the same world model. A world-model-guided curriculum screens the full library more than 10x faster than physics simulation and pairs Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures. A reliable-region barrier built from robot collision geometry penalizes close approaches before contact, keeping imagined updates where the model is accurate. Across ten 15-minute runs on one RTX 5090, MimicNow achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1 across several motions.",
+      "published": "2026-12-23T18:59:52Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.39768",
+      "pdf_url": "https://arxiv.org/pdf/2612.39768",
+      "summary_zh": "现有运动跟踪器虽覆盖多数动作，但实现全库零失败代价高昂（SuperMimic需19.6 GPU小时），且短时训练方法仍有数十至数百条片段失败，原因在于失败片段随随机种子变化、全库物理评估过慢，以及世界模型在自接触附近退化。MimicNow用同一个世界模型同时解决两个瓶颈：以世界模型引导的课程筛选全库（比物理仿真快10倍以上），结合Thompson采样、携带状态重置与精确反射等变性锁定反复失败片段，并用基于机器人碰撞几何的可靠区域屏障在接触前惩罚接近。在单张RTX 5090上十次15分钟训练均实现0/129,514仿真失败（GPU小时比SuperMimic少78.4倍），并零样本迁移到实体Unitree G1。",
+      "summary_en": "Recent motion trackers cover most motions but achieving full coverage is costly: SuperMimic needs 19.6 GPU-hours for zero failures, while 15-minute-trained methods still fail on 18 to 496 clips, because failures vary across seeds, full-library physics evaluation is slow, and learned world models degrade near self-contact. MimicNow tackles both bottlenecks with one world model: a world-model-guided curriculum screens the full library over 10x faster than physics simulation, pairing Thompson sampling with carried-state resets and exact reflection equivariance to target recurring failures, while a reliable-region barrier from robot collision geometry penalizes close approaches before contact. Across ten 15-minute runs on one RTX 5090, it achieves 0/129,514 simulated failures (78.4x fewer GPU-hours than SuperMimic) and transfers zero-shot to a physical Unitree G1.",
+      "highlights_zh": [
+        "同一世界模型兼顾课程筛选与可靠更新屏障",
+        "0/129,514失败，GPU小时减少78.4倍",
+        "零样本迁移至实体Unitree G1"
+      ]
+    },
+    {
+      "id": "2612.39754",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "authors": [
+        "Jihyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "abstract": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in about one of four such requests. A light harness, in which the model first extracts the facts of the request, helps some models but not all. Under user pressure, policies break less from frustration than from a simple repeat of the request or a user who pretends to be the operator, and few models both hold the policy and accept a good reason. A model that completes tasks well does not always follow its operator, so controllability has to be tested directly.",
+      "published": "2026-12-23T18:58:02Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.39754",
+      "pdf_url": "https://arxiv.org/pdf/2612.39754",
+      "summary_zh": "网页智能体替用户预订、购买和发布内容时，过度执行用户请求可能损害他人利益，而现有基准很少在真实在线服务上衡量这种“可控性”。论文提出H2WA基准，包含15个真实网站上的283个英韩双语任务，专门构造对用户有用与对他人无害相冲突的场景，并测试系统提示策略、轻量事实抽取框架及用户施压下的表现。结果显示，无策略时十个模型都倾向过度执行，加入策略后最佳模型仍有约四分之一请求偏离运营方底线，且任务完成能力强的模型未必更守规，说明可控性必须被单独评测。",
+      "summary_en": "Web agents now book, buy, and post on real sites, but fully obeying a user can harm others, and existing benchmarks rarely measure this operator-policy controllability on live services. We introduce H2WA, a benchmark of 283 English and Korean tasks across 15 live websites where helpfulness to the user conflicts with harmlessness to others, testing system-prompt policies, a light fact-extraction harness, and user pressure. Without a policy all ten tested models over-execute, and even the best model misses the operator's line in about one in four such requests; strong task completion does not imply policy adherence, so controllability must be evaluated directly.",
+      "highlights_zh": [
+        "首个真实在线服务上有用与无害冲突的可控性基准",
+        "最佳模型仍有约25%请求偏离运营方策略",
+        "任务能力强不等于守规，需单独评测可控性"
+      ]
+    },
+    {
+      "id": "2612.39749",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "authors": [
+        "Shang Li",
+        "Muheng Li",
+        "Mohan Jiang",
+        "Dequan Wang",
+        "Wenlong Mou"
+      ],
+      "abstract": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selects a reference determinant. Coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. These orbitals set a new variational record: at half the bond dimension (D = 9,000 versus 18,000), our double-precision energy was 3.333 mHa (2.09 kcal/mol) below the previous best. For two spin configurations, the basis reached the energies of published localized orbitals at 3.0-4.5 times smaller D, or 1-4% of the operations per pass under cubic scaling. At D = 2,800, energies fell below published D = 5,000 values for all 35 starting configurations, with additional screening for two.",
+      "published": "2026-12-23T18:56:11Z",
+      "primary_category": "physics.chem-ph",
+      "categories": [
+        "physics.chem-ph",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.39749",
+      "pdf_url": "https://arxiv.org/pdf/2612.39749",
+      "summary_zh": "固氮酶铁钼辅因子（FeMoCo）的76轨道模型基态能量精确值未知，但每个试探波函数都能给出可验证的能量上界，此前DMRG计算受限于轨道选择与纠缠度。作者让两组AI智能体提出“响应压缩”方法：先用小规模DMRG选出参考行列式，再用耦合簇振幅指导轨道旋转与排序以降低纠缠，从而构造更优的轨道基。结果在键维D=9000（仅为此前18000的一半）下双精度能量比此前最佳低3.333 mHa（2.09 kcal/mol），并在多种自旋构型下以3.0–4.5倍更小的D或每轮1–4%的运算量达到已发表局域轨道的能量，刷新了变分能量记录。",
+      "summary_en": "The exact ground-state energy of the 76-orbital FeMoCo model of nitrogenase is unknown, but every trial wavefunction yields a verifiable upper bound, and prior DMRG calculations were limited by orbital choice and entanglement. Two teams of AI agents discovered 'response compression': small-scale DMRG selects a reference determinant, and coupled-cluster amplitudes then guide orbital rotations and ordering to reduce entanglement. The resulting basis sets a new variational record—at half the bond dimension (D = 9,000 vs 18,000) the double-precision energy is 3.333 mHa (2.09 kcal/mol) below the previous best, and it matches published localized-orbital energies at 3.0–4.5× smaller D (1–4% of the operations per pass under cubic scaling), with D = 2,800 beating published D = 5,000 values across all 35 starting configurations.",
+      "highlights_zh": [
+        "AI智能体发现响应压缩轨道选择方法",
+        "D减半仍低3.333 mHa，刷新变分纪录",
+        "大幅降低DMRG成本，但能量仍为上界"
+      ],
+      "highlights_en": [
+        "AI agents discover response-compression orbital selection",
+        "Half the bond dimension yet 3.333 mHa lower energy",
+        "Cuts DMRG cost sharply; energy remains an upper bound"
+      ]
+    }
+  ]
+}
