@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-26",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.41455",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "authors": [
+        "Kiymet Akdemir",
+        "Yusuf Dalva",
+        "Pinar Yanardag"
+      ],
+      "abstract": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.",
+      "published": "2026-12-24T18:59:54Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41455",
+      "pdf_url": "https://arxiv.org/pdf/2612.41455",
+      "summary_zh": "自回归世界模型能由单张参考图生成可探索环境，但已生成内容的修改仍很困难，现有方法需专门训练或依赖破坏交互生成的离线编辑流程。WorldShop提出免训练框架，将模型上下文记忆作为编辑接口，把重叠记忆观测投影为统一全景图、施加编辑并同步到存储的潜在历史，再借模型自回归检索机制使修改在相机移动与重访中持续生效。实验显示局部与全局编辑成功率分别达97.0%和99.0%，远超最强基线的80.0%和38.0%，无需额外训练或架构改动即可支持替换、插入、删除与重风格化。",
+      "summary_en": "Autoregressive world models turn a single reference image into an explorable environment, yet revising already-generated content remains difficult, as existing methods require specialized training or offline editing pipelines that disrupt interactive generation. WorldShop is a training-free framework for in-rollout editing that treats the model's context memory as the editing interface: it projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes changes across the stored latent history so the model's existing autoregressive retrieval mechanism propagates them persistently across camera motion and revisits. Experiments show 97.0% local and 99.0% global edit success versus 80.0% and 38.0% for the strongest baseline, enabling object replacement, insertion, removal, and restyling without additional training or architectural changes.",
+      "highlights_zh": [
+        "以上下文记忆为编辑接口，免训练",
+        "局部97.0%、全局99.0%编辑成功率",
+        "支持交互式持久编辑，无需改架构"
+      ]
+    },
+    {
+      "id": "2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "authors": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu",
+        "Yuanhao Guo",
+        "Junyi Hu",
+        "Weijia Wu",
+        "Zhenxiong Tan",
+        "Weihao Yu"
+      ],
+      "abstract": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA",
+      "published": "2026-12-24T18:59:52Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41454",
+      "pdf_url": "https://arxiv.org/pdf/2612.41454",
+      "summary_zh": "VLA与WAM的对比常受预训练骨干、动作专家和训练数据差异的干扰，难以公平评估。本文基于Qwen3-VL-8B与Wan2.2-TI2V-5B两个规模相当的预训练骨干，搭配相同设计的638M参数流匹配动作专家，在相同机器人演示与训练计划下训练Q-VLA与W-WAM，且W-WAM仅在训练时预测未来帧。结果显示W-WAM在LIBERO、RoboTwin、RoboCasa的114项任务中赢62项、平20项，三个基准总体成功率均更高，扰动下优势扩大，真实任务标准试验78%对72%、干扰下40%对26.67%，且优势源于视频监督。",
+      "summary_en": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) are usually confounded by differences in pretrained backbones, action experts, and training data. This paper builds a controlled comparison using two comparable-scale pretrained backbones (Qwen3-VL-8B and Wan2.2-TI2V-5B with its frozen UMT5-XXL text encoder), each paired with an identically designed 638M-parameter flow-matching action expert and trained as Q-VLA and W-WAM on the same robot demonstrations and schedules, with W-WAM predicting future frames only during training. W-WAM wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa with 20 ties and higher overall success on all three benchmarks, widens its lead under perturbations (29/40 on LIBERO-Plus, 32/40 on LIBERO-Pro), reaches 78% vs 72% on real-world standard trials and 40% vs 26.67% with distractors, and its advantage stems from video supervision, which adds 10.65-16.00 points across six settings.",
+      "highlights_zh": [
+        "同骨干同动作专家的受控对比",
+        "114任务赢62项，真实任务78%对72%",
+        "优势源于视频监督，需训练时预测未来帧"
+      ],
+      "highlights_en": [
+        "Controlled comparison with matched backbones and action experts",
+        "Wins 62 of 114 tasks; 78% vs 72% on real-world trials",
+        "Gain comes from video supervision, requiring future-frame prediction during training"
+      ]
+    },
+    {
+      "id": "2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "authors": [
+        "Abdelrahman Elsayed",
+        "Ahmed Heakl",
+        "Abdelrahman Shaker",
+        "Fahad Khan",
+        "Salman Khan"
+      ],
+      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+      "published": "2026-12-24T18:56:31Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41432",
+      "pdf_url": "https://arxiv.org/pdf/2612.41432",
+      "summary_zh": "大语言模型能解释算法却难以在文本中可靠执行，现有训练方法在长程算法推理上表现不佳。作者提出“循环权重空间编程”：让LLM把算法的单步逻辑直接写入一个Transformer块的权重，再由循环Transformer按输入规模重复该块。在Maze-Hard上，仅2万权重的写入式Transformer解出100%测试迷宫，而梯度下降训练的同等架构为0%（即使16倍宽、算力更强仍为0%），并可泛化到10万×10万迷宫，另在8个基准上以1至37美元成本达到100%。",
+      "summary_en": "LLMs can explain an algorithm far better than they can execute it in text, and gradient-trained models struggle on long algorithmic reasoning. The authors propose looped weight-space programming, where an LLM writes a single algorithmic step directly into the weights of one transformer block that a looped transformer repeats as many times as the input requires. On Maze-Hard, a written transformer with 20K weights solves 100% of test mazes while gradient descent on the same architecture solves 0% (even a 16x wider, heavily trained variant), generalizes to 100,000 x 100,000 mazes, and reaches 100% on eight more benchmarks for $1-$37 in tokens each.",
+      "highlights_zh": [
+        "LLM将算法单步写入权重并由循环块重复",
+        "2万权重解100%迷宫，梯度训练为0%",
+        "可泛化至10万×10万迷宫，成本低至1美元"
+      ],
+      "highlights_en": [
+        "LLM writes one algorithmic step into block weights, looped to repeat",
+        "20K-weight written transformer solves 100% mazes vs 0% trained",
+        "Generalizes to 100,000x100,000 mazes at $1-$37 per benchmark"
+      ]
+    },
+    {
+      "id": "2612.41428",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "authors": [
+        "Shabnam Hassani",
+        "Amin Nikanjam",
+        "Soroosh Shahtalebi"
+      ],
+      "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
+      "published": "2026-12-24T18:55:17Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41428",
+      "pdf_url": "https://arxiv.org/pdf/2612.41428",
+      "summary_zh": "大语言模型对提示设计高度敏感，实际优化常需在任务准确率与推理成本等相互竞争的目标间权衡。MO-GEPA在GEPA的帕累托优化基础上引入帕累托感知的候选选择与多样性感知档案，通过反思执行反馈生成提示变异，而非依赖模板交叉与改写。在三个任务、两个开源模型上，其三个变体在六种设置中的五种优于MO-CAPO和NSGA-II-PO，且多样性档案以少36%的提示保留了99.2%的超体积，最高准确率提示在推理成本降低2.3-9.2倍时准确率与单目标GEPA相差不超过0.03。",
+      "summary_en": "Large language models are highly sensitive to prompt design, and practical optimization often involves competing objectives such as task accuracy versus inference cost. MO-GEPA extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive, generating prompt mutations through reflection on execution feedback rather than template-based crossover and rephrasing. Across three tasks and two open-weight models, all three MO-GEPA variants outperform MO-CAPO and NSGA-II-PO on noisy R2 and hypervolume in five of six settings, while the diversity-aware archive retains 36% fewer prompts at 99.2% of the hypervolume and its highest-accuracy prompts stay within 0.03 accuracy of single-objective GEPA at 2.3-9.2x lower inference cost.",
+      "highlights_zh": [
+        "反思式变异替代模板交叉，兼顾帕累托与多样性",
+        "六种设置中五种超体积与nR2优于基线",
+        "提示数减36%仍保99.2%超体积，成本降2.3-9.2倍"
+      ]
+    },
+    {
+      "id": "2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "authors": [
+        "Yuxuan Zhang",
+        "Haoxiang Cao",
+        "Weicheng Gu",
+        "Weichu Xie",
+        "Hao Zhang",
+        "Yiwen Xie",
+        "Zhishang Xiang",
+        "Junwen Miao",
+        "Dingjie Song",
+        "Zining Huang",
+        "Liya Zhu",
+        "Jiarong Liang",
+        "Cong Wei",
+        "Rui-Jie Zhu",
+        "Ruoxi Ning",
+        "Haohang Huang",
+        "Xuan Lu",
+        "Wenlong Deng",
+        "Jingzhe Ding",
+        "Yifu Luo",
+        "Zehao Jin",
+        "Zelin Zhao",
+        "Hao Yu",
+        "Shukai Liu",
+        "Siwei Wu",
+        "Zhiheng Lyu",
+        "Jiajun Shi",
+        "Yu Wang",
+        "Yueyang Wang",
+        "Yuxuan Wu",
+        "Jingyuan Zhang",
+        "Han Zhou",
+        "Penghui Du",
+        "Xingwei Qu",
+        "Haodong Duan",
+        "Ziyang Wu",
+        "Cheng Luo",
+        "Jun Feng",
+        "Yuyu Zhang",
+        "Mohan Zhang",
+        "Xiaoyu Shen",
+        "Yaxin Du",
+        "Chengyi Yang",
+        "Zhiling Yan",
+        "Yuwen Li",
+        "Haotian Luo",
+        "Xian Wu",
+        "Jiajun Wu",
+        "Shaoyong Li",
+        "Yipeng Zhu",
+        "Zhengkang Guo",
+        "Tuney Zheng",
+        "Jian Yang",
+        "Yuhao Wu",
+        "Chenghua Lin",
+        "Ge Zhang",
+        "Dongfu Jiang",
+        "Ping Nie",
+        "Rui Meng",
+        "Wenhu Chen",
+        "Shen Yan",
+        "Kelsey R. Allen"
+      ],
+      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "published": "2026-12-24T18:59:37Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41450",
+      "pdf_url": "https://arxiv.org/pdf/2612.41450",
+      "summary_zh": "递归自我改进（RSI）依赖AI系统自我迭代，而智能体harness正日益决定模型如何使用上下文、工具与反馈，但现有智能体能否改进自身harness、收益能否泛化到未见任务仍不清楚。作者提出RSIBench基准，在固定模型权重下让智能体基于任务轨迹多轮修改开源Pi harness，仅当训练任务性能提升时才替换，并在留出任务上评估最终harness，覆盖终端、环境学习、软件工程与科学四类共100个任务、七个模型。结果显示Claude Opus 5在全部留出任务上取得+8.33个百分点的RSI提升，而GPT-5.5整体仅+0.55个百分点且在科学任务上训练提升却在留出任务上下降8.33个百分点，说明跨域迁移不稳定，凸显在留出任务上评估RSI的必要性。",
+      "summary_en": "Recursive self-improvement (RSI) hinges on a loop where an AI system improves itself, and agent harnesses—which shape how models use context, tools, and feedback—offer a plausible near-term route, yet it remains unclear whether today's agents can improve their own harnesses and generalize those gains to unseen tasks. We introduce RSIBench, a benchmark in which an agent iteratively revises an open-source Pi harness using task trajectories while model weights stay fixed, replacing the harness only when training performance improves, and evaluating the final harness on held-out tasks across Terminal, Environment Learning, Software Engineering, and Science (100 tasks, seven models). Claude Opus 5 achieves an RSI lift of +8.33 percentage points on held-out tasks, whereas GPT-5.5 gains only +0.55 pp overall and loses 8.33 pp on held-out Science tasks despite training gains, showing that cross-domain transfer is uneven and that held-out evaluation is essential for measuring RSI.",
+      "highlights_zh": [
+        "固定权重下多轮自改harness并在留出任务评估",
+        "Claude Opus 5留出任务RSI提升+8.33个百分点",
+        "揭示训练增益难泛化，需留出集验证RSI"
+      ]
+    },
+    {
+      "id": "2612.41429",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "authors": [
+        "Wanqiong Deng",
+        "Zixiang Xu",
+        "Yue Zhao"
+      ],
+      "abstract": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing 19 open-weight models with their backbones. For six, we read an option's probability before and after one detail changes; for backbone preference, models judge blind pairs from their backbone and an unrelated model. Tests, requests, and judgments are available as DECIBEL. Overall, decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers; on financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%. Training shrinks every cue's effect, with open-ended answer order and authority keeping the largest share; the more a backbone prefers its own answers, the more its models do. Models from one backbone vary widely, so each needs its own audit, especially for answer order and authority, before its probabilities drive decisions.",
+      "published": "2026-12-24T18:55:20Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41429",
+      "pdf_url": "https://arxiv.org/pdf/2612.41429",
+      "summary_zh": "近期出现的决策模型（System One模型）是直接输出各选项概率的LLM评判器，而生成式LLM评判器已知存在位置、多数、权威和自我作者身份等偏见，这些偏见是否会遗传给以其为骨干训练的决策模型尚不清楚。本文审计了20个决策模型的七种偏见，将19个开放权重模型与其骨干模型对比，通过改变单一细节前后读取选项概率、以及让模型评判来自其骨干与无关模型的盲配对来测量偏见，并将测试、请求和判断公开为DECIBEL。结果显示决策模型偏好首个开放式答案、追随权威陈述并偏好其骨干的答案，在金融问题上权威支持错误选项会使准确率从79%降至53%，训练会缩小每种线索的影响但答案顺序和权威仍保留最大份额，且同一骨干衍生的模型差异很大，因此每个模型在概率驱动决策前都需单独审计。",
+      "summary_en": "Recent decision models (System One models) are LLMs trained to judge by returning each option's probability directly, but it is unclear whether they inherit the position, majority, authority, and self-authorship biases known in generative LLM judges. This paper audits 20 decision models for seven biases, comparing 19 open-weight models with their backbones by reading an option's probability before and after a single detail changes and by having models judge blind pairs from their backbone and an unrelated model, releasing tests, requests, and judgments as DECIBEL. Decision models favor the first open-ended answer, follow authority statements, and prefer their backbone's answers, with authority backing the wrong option lowering financial-question accuracy from 79% to 53%; training shrinks every cue's effect but answer order and authority retain the largest share, and models from one backbone vary widely, so each needs its own audit before its probabilities drive decisions.",
+      "highlights_zh": [
+        "首次系统审计决策模型的七种偏见",
+        "权威误导使金融准确率从79%降至53%",
+        "同骨干模型差异大，需逐一审计"
+      ],
+      "highlights_en": [
+        "First systematic audit of seven biases in decision models",
+        "Authority cue cuts financial accuracy from 79% to 53%",
+        "Models from one backbone vary widely, requiring individual audits"
+      ]
+    },
+    {
+      "id": "2612.41457",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "authors": [
+        "Shengqiong Wu",
+        "Michael Ying Yang",
+        "Long Chen",
+        "Angela Dai",
+        "Ranjay Krishna",
+        "Hao Fei"
+      ],
+      "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.",
+      "published": "2026-12-24T18:59:57Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41457",
+      "pdf_url": "https://arxiv.org/pdf/2612.41457",
+      "summary_zh": "多模态基础模型已能在无显式场景图的情况下回答对象、属性与关系问题，因此测试时或训练中是否值得构建显式场景图成为待解问题。本文综述图像、文本、视频、3D场景与4D序列的场景图，分析其时空表示与下游任务支持，并提出“状态充分性”概念以检验场景图是否保留任务所需全部信息。结果显示场景图对检索、问答、生成与仿真导航有贡献，但仅读场景图的模型得分低于读原始输入的模型，且跨视角一致性与状态更新正确性缺乏标准评测，故显式场景图仍值得在需独立核查、时序查询、编辑或跨任务复用的内容上维护。",
+      "summary_en": "Multimodal foundation models can already answer questions about objects, attributes, and relations without explicit scene graphs, making it unclear when building one is worthwhile. This survey reviews scene graphs for images, text, videos, 3D scenes, and 4D sequences, examining their spatiotemporal representations and downstream task support, and introduces state sufficiency to test whether a scene graph retains all information a task needs. Controlled comparisons show scene graphs aid retrieval, question answering, generation, and simulated navigation, yet graph-only models score below raw-input models, cross-view consistency and update correctness lack standard protocols, and explicit scene graphs remain worth maintaining for content that must be independently verified, queried over time, edited, or reused across tasks.",
+      "highlights_zh": [
+        "提出状态充分性概念检验场景图信息完备性",
+        "场景图辅助检索问答生成与仿真导航",
+        "局限：跨视角一致性与状态更新缺乏标准评测"
+      ]
+    },
+    {
+      "id": "2612.41456",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "authors": [
+        "Yiran Guan",
+        "Cheng Wang",
+        "Yuhan Liu",
+        "Pei Fu",
+        "Zhenbo Luo",
+        "Jian Luan",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "published": "2026-12-24T18:59:56Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41456",
+      "pdf_url": "https://arxiv.org/pdf/2612.41456",
+      "summary_zh": "视频流空间问答需要几何理解，但3D重建模型只恢复几何而不推理，MLLM则缺乏完整几何或依赖外部3D模块。本文提出Uspace，一个原生MLLM，在单次因果前向中由预测头从隐藏状态直接解码逐帧稠密深度与相机位姿，并用StreamLink在视觉编码器早期引入时序建模以关联历史帧。Uspace-4B在Co3Dv2位姿上匹配CUT3R、在KITTI视频深度上超越它，VSI-Bench达74.2为对比空间MLLM最佳，答案时机准确率96.1%，单GPU每帧约33ms，表明重建与推理可由单一MLLM统一承担。",
+      "summary_en": "Spatial question answering over video streams requires geometric understanding, yet 3D reconstruction models recover geometry without reasoning while MLLMs lack full geometry or rely on separate 3D modules. We present Uspace, a native MLLM that in a single causal pass decodes per-frame dense depth and camera pose from its hidden states via prediction heads, with StreamLink adding early temporal modeling in the vision encoder to link each frame to past frames. Uspace-4B matches CUT3R on Co3Dv2 pose and surpasses it on KITTI video depth, reaches 74.2 on VSI-Bench (best among compared spatial MLLMs) with 96.1% answer-timing accuracy and ~33 ms per frame on one GPU, suggesting reconstruction and spatial reasoning can be served by one simple MLLM.",
+      "highlights_zh": [
+        "单一MLLM因果前向统一重建与推理",
+        "VSI-Bench 74.2，时机准确率96.1%",
+        "单GPU每帧33ms，无需外部3D模块"
+      ]
+    },
+    {
+      "id": "2612.41448",
+      "title": "Motion World Models for Robot Control",
+      "authors": [
+        "Xiang Li",
+        "Yichi Zhang",
+        "Kanchana Ranasinghe",
+        "Ryan Burgert",
+        "Michael S. Ryoo"
+      ],
+      "abstract": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/.",
+      "published": "2026-12-24T18:59:23Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41448",
+      "pdf_url": "https://arxiv.org/pdf/2612.41448",
+      "summary_zh": "现有语言条件机器人控制多依赖纯RGB世界模型，缺乏对未来场景几何与运动变化的显式建模。本文提出运动世界模型（MWMs），将预训练图文到视频扩散模型改造为Motion Dreamer，联合预测未来RGB帧、稠密像素运动与相对深度，并用视图平铺融合多相机视角，再由Transformer Action Expert一次前向映射为动作块。在多个机器人学习基准上，MWMs任务成功率优于包括纯RGB世界模型在内的强基线，且联合运动与深度预测还提升了RGB帧质量，展示了有限数据下高效适配预训练扩散模型的潜力。",
+      "summary_en": "Language-conditioned robot control typically relies on RGB-only world models that lack explicit modeling of future scene motion and geometry. We introduce Motion World Models (MWMs), which adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer that jointly predicts future RGB frames, dense pixel motion, and relative depth using view tiling across camera views, with a transformer Action Expert mapping internal features to action chunks in one forward pass. Across multiple robot learning benchmarks, MWMs outperform strong baselines including RGB-only world models in task success, while joint motion and depth prediction also improves RGB frame quality, enabling effective adaptation with limited data and modest fine-tuning.",
+      "highlights_zh": [
+        "联合预测RGB、像素运动与深度",
+        "多基准任务成功率超越强基线",
+        "有限数据高效适配预训练模型"
+      ]
+    },
+    {
+      "id": "2612.41439",
+      "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+      "authors": [
+        "Jonguk Cheon",
+        "Jeonghwa Heo",
+        "Seokjin Park",
+        "Yeonsoo Park",
+        "Gyeongrak Choe",
+        "H. Jin Kim",
+        "Youngseok Jang"
+      ],
+      "abstract": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.",
+      "published": "2026-12-24T18:58:21Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.41439",
+      "pdf_url": "https://arxiv.org/pdf/2612.41439",
+      "summary_zh": "机器人在固定场所反复作业应能“熟能生巧”，即学习用户活动如何改变物体摆放，但研究这一能力需要将物体状态与背后活动关联起来的长期历史数据。论文提出Seasoned Place真实世界基准，涵盖两个房间、180个按时间排序的会话和362个物体实例，提供RGB-D、LiDAR、IMU观测、持久实例身份、每会话6DoF位姿与完整网格及事件标注，并设计五项任务评估场所历史的构建及其在映射、预测和事件推断中的应用。实验表明时间信息在熟悉流程内支持预测，而当时间戳与事件的对应被破坏时事件变得关键，在LLM基线中加入事件使变化物体的容器准确率从39.5%提升至79.9%，说明开发“ seasoned”机器人时需分别评估时间规律与活动上下文。",
+      "summary_en": "Robots that repeatedly operate in one place should become seasoned by learning how users' activities alter object arrangements, yet studying this requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances, with RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations, plus five tasks evaluating place-history construction and its use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines while events become important when timestamp-event correspondence is disrupted, and adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%, establishing the need to evaluate temporal regularities and activity context separately for seasoned robots.",
+      "highlights_zh": [
+        "首个关联物体状态与活动事件的长期场所基准",
+        "加事件后容器准确率由39.5%升至79.9%",
+        "需分别评估时间规律与活动上下文"
+      ],
+      "highlights_en": [
+        "First long-horizon place benchmark linking object states to activity events",
+        "Adding events raises receptacle accuracy from 39.5% to 79.9%",
+        "Temporal regularities and activity context must be evaluated separately"
+      ]
+    }
+  ]
+}
