@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-29",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.45209",
+      "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+      "authors": [
+        "Gopi Balasingam"
+      ],
+      "abstract": "Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated. Weproposeanarchitectureinwhichthemodelneverperformsregulateddeterministic work: it proposes a plan of registered tool identifiers and references to trusted fields, and code checks the plan and runs approved, hash-pinned tools. Calls are classed deterministic (D), external (E) or probabilistic (P); P outputs carry taint that the gateway refuses to pass into regulated arguments until a registered D validator clears it. In an exploratory 60-episode task evaluation, the proposed system matched ground truth in 17 of 20 episodes against 20 of 20 for each of two baselines, and all 17 of its decision records replayed without a model call. In a 128-episode change-control study with an independent monitor, approved content or tests were changed in 12 of 32 episodes with no control, 5 of 32 with instructions only and 0 of 64 with enforcement. In two model comparisons of 1,920 episodes each over twelve synthetic controls, instructions alone left 55 of 480 episodes with a forbidden change for two smaller models and 0 of 480 for two larger ones; enforcement blocked all 223 attempts. The comparisons supported the hypothesis that enforced controls prevent forbidden changes that instructions alone do not reliablyprevent: enforcementblockedeveryattempt, whichevermodelmadeit, whilecompliance with instructions was not consistent across models. We conclude that enforcement in code is warranted for regulated-industry use cases. The evidence comes from synthetic scenarios and does not show that enforcement outperforms instruction for every model.",
+      "published": "2026-12-28T17:36:06Z",
+      "primary_category": "cs.SE",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45209",
+      "pdf_url": "https://arxiv.org/pdf/2612.45209",
+      "summary_zh": "在受监管环境中，LLM智能体框架让概率性模型组件执行需要可复现和可验证的确定性工作，带来合规风险。论文提出一种架构：模型只提出由已注册工具标识和可信字段引用组成的计划，由代码校验并运行哈希固定的已批准工具，并将调用分为确定性(D)、外部(E)和概率性(P)，P输出带污点标记，网关拒绝其进入受监管参数直到注册的D验证器放行。在60回合探索性评估中该系统20回合有17回合与真值一致（基线均为20/20），但17条决策记录全部无需模型调用即可重放；128回合变更控制研究中无控制组32回合有12回合被篡改、仅指令组5/32、强制执行组0/64，两个各1920回合的模型对比中强制执行拦截了全部223次尝试，表明代码级强制执行对受监管行业用例是必要的，但证据来自合成场景。",
+      "summary_en": "Agent frameworks let LLMs write, select and execute code, so probabilistic components perform work that regulated settings require to be reproducible and validated. The paper proposes an architecture in which the model only proposes a plan of registered tool identifiers and trusted field references, while code validates the plan and runs approved, hash-pinned tools; calls are classed deterministic (D), external (E), or probabilistic (P), with P outputs carrying taint that the gateway refuses to pass into regulated arguments until a registered D validator clears it. In a 60-episode exploratory evaluation the system matched ground truth in 17 of 20 episodes versus 20 of 20 for two baselines, yet all 17 decision records replayed without a model call; in a 128-episode change-control study forbidden changes occurred in 12/32 episodes with no control, 5/32 with instructions only, and 0/64 with enforcement, and across two 1,920-episode model comparisons enforcement blocked all 223 attempts, supporting code-level enforcement for regulated-industry use cases while the evidence remains synthetic.",
+      "highlights_zh": [
+        "模型只提计划，代码校验并执行哈希固定工具",
+        "强制执行拦截全部223次违规尝试，0/64被篡改",
+        "适用于受监管行业，但证据仅来自合成场景"
+      ]
+    },
+    {
+      "id": "2612.45204",
+      "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
+      "authors": [
+        "A. Constantin",
+        "A. Lukas",
+        "L. A. Nutricati"
+      ],
+      "abstract": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated directly from labelled training data and supplied to the network before training. We construct a convolutional low-degree Hermite predictor, in which Hermite polynomials act on the principal components of local image patches, their responses are pooled spatially, and the resulting coefficients are fitted to the labelled training data by ridge regression. The predictor is incorporated as a frozen contribution to the logits of a neural network, which is trained to learn an additive correction. On MNIST, Fashion-MNIST, EuroSAT, and CIFAR-10, we systematically vary the amount of training data and network capacity. We find that the injected predictor gives the largest improvements in generalisation when data or capacity are limited, with the benefit diminishing or disappearing when both are abundant. On MNIST and Fashion-MNIST, the frozen predictor already captures much of the classification problem, whereas on EuroSAT and CIFAR-10 the neural network learns substantial further corrections. In limited-data regimes, Hermite-informed networks outperform weight decay and dropout, and their combination with data augmentation yields further improvements. In limited-capacity regimes, they also outperform knowledge-distillation baselines at comparable computational cost.",
+      "published": "2026-12-28T17:32:15Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "hep-th"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45204",
+      "pdf_url": "https://arxiv.org/pdf/2612.45204",
+      "summary_zh": "神经网络在训练中倾向于优先学习目标函数的低复杂度成分，论文探究能否直接从标注数据中估计这些成分并在训练前提供给网络。作者构建了卷积低阶Hermite预测器，对局部图像块主成分施加Hermite多项式、空间池化后用岭回归拟合标签，并将其作为冻结项加入网络logits，让网络学习加性修正。在MNIST、Fashion-MNIST、EuroSAT和CIFAR-10上，该方法在数据或容量受限时泛化提升最大，优于权重衰减、dropout和知识蒸馏基线，且与数据增强结合可进一步提升。",
+      "summary_en": "Neural networks preferentially learn low-complexity components of a target function during training, so this work asks whether such components can be estimated directly from labelled data and supplied to the network before training. The authors build a convolutional low-degree Hermite predictor that applies Hermite polynomials to principal components of local image patches, pools responses spatially, and fits coefficients by ridge regression, then injects it as a frozen contribution to the logits so the network learns an additive correction. Across MNIST, Fashion-MNIST, EuroSAT, and CIFAR-10, the injected predictor yields the largest generalisation gains when data or capacity are limited, outperforms weight decay and dropout in limited-data regimes and knowledge-distillation baselines at comparable cost in limited-capacity regimes, with benefits diminishing when both data and capacity are abundant.",
+      "highlights_zh": [
+        "数据拟合的冻结Hermite预测器作为归纳偏置",
+        "数据或容量受限时泛化提升最大，优于蒸馏基线",
+        "低数据场景有效，数据与容量充足时收益消失"
+      ]
+    },
+    {
+      "id": "2612.45210",
+      "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+      "authors": [
+        "Raviraj Joshi"
+      ],
+      "abstract": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and closed-source systems. Among closed-source models, Gemini 3.8 Flash achieves the highest Indic accuracy (85.0%), followed by GPT-6 Luna (77.7%); among open-weight models, NemoChonk Flash leads (75.9%), followed by Kimi K3 (75.4%). We rank languages by non-reasoning accuracy and identify three relative score tiers. In within-model comparisons, reasoning increases mean Indic accuracy by 15.7 percentage points, versus 6.4 points in English, and reduces the mean English-Indic gap from 18.7 to 9.4 points. Gains are largest in the lowest-scoring language tier. These results suggest that reasoning can improve multilingual factual accuracy disproportionately, while potentially creating an inference-compute tax for achieving comparable accuracy outside English.",
+      "published": "2026-12-28T17:36:06Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45210",
+      "pdf_url": "https://arxiv.org/pdf/2612.45210",
+      "summary_zh": "大语言模型在非英语事实性问题上的准确率普遍偏低，本文探究推理时计算能否缩小这一多语言差距。作者构建了涵盖英语及19种印度语言、共3471道平行问题的IndicQuest-v2基准，并评测了18个开源与闭源模型。结果显示推理使印度语言平均准确率提升15.7个百分点（英语仅6.4），英印差距从18.7降至9.4，且低分语言层收益最大，表明推理可不成比例地改善多语言事实准确性，但可能带来额外的推理算力成本。",
+      "summary_en": "LLMs are often less accurate on factual questions outside English, and this paper examines whether inference-time reasoning narrows that multilingual gap. The authors introduce IndicQuest-v2, a parallel benchmark of 3,471 questions across English and 19 Indic languages, and evaluate 18 open-weight and closed-source models. Reasoning raises mean Indic accuracy by 15.7 percentage points versus 6.4 in English, cutting the English-Indic gap from 18.7 to 9.4 points with the largest gains in the lowest-scoring language tier, suggesting reasoning disproportionately improves multilingual factual accuracy while imposing an inference-compute tax.",
+      "highlights_zh": [
+        "构建19种印度语言平行事实基准",
+        "推理使印度语言准确率提升15.7点",
+        "低分语言收益最大但算力成本高"
+      ]
+    },
+    {
+      "id": "2612.45194",
+      "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
+      "authors": [
+        "Jayabrata Bhaduri",
+        "Emre Yusuf",
+        "Soham Santra"
+      ],
+      "abstract": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure. It draws the severity of the coming extreme from a regression with a generalised Pareto tail, rescales the signal by that severity, and generates the path by conditional flow matching from Student-t noise. It is the topology-aware forecaster PHINN-2 with its persistent-homology skeleton removed, and it entered a pre-registered study of sleep electroencephalography (EEG) as an ablation. On 38,314 one-second forecasts from 131 participants in six datasets not used for tuning, the registered hypothesis that the skeleton lowers the tail score was not supported: the full model scored 1.4% worse than Tailrace (95% interval 1.0% to 1.8%), with the same sign in all six datasets. In exploratory comparisons, Tailrace had a lower-tail score 5.5% below that of zero-shot TimesFM 3.0 (interval 3.6% to 7.7%) and 4.0% below that of a per-context autoregressive model (3.0% to 5.2%). The gains are small, TimesFM 3.0 was not trained on our EEG, and Tailrace still gives too little probability to the tail. We explain why a latent skeleton cannot improve an ideal forecast and can harm an estimated one, and review evidence from four domains in which the value of the skeleton varies. We recommend the severity-only model as the default against which topological conditioning should have to prove itself.",
+      "published": "2026-12-28T17:26:46Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45194",
+      "pdf_url": "https://arxiv.org/pdf/2612.45194",
+      "summary_zh": "针对罕见事件（睡眠EEG极端波谷）的概率预测，现有方法常假设拓扑结构等额外信息有助于数据稀缺场景。Tailrace去除了PHINN-2的持续同调骨架，仅用广义帕累托尾部回归预测严重度、按严重度缩放信号，并以Student-t噪声的条件流匹配生成路径。在六个未调参数据集的38,314次预测中，完整模型尾部得分反而比Tailrace差1.4%，且Tailrace优于TimesFM 3.0和自回归基线，表明严重度-only模型应作为拓扑条件化的默认对照。",
+      "summary_en": "Generative forecasters for rare events often add structure such as topological descriptions, assuming it helps when data are scarce. Tailrace removes the persistent-homology skeleton from PHINN-2, draws event severity from a generalized-Pareto-tailed regression, rescales the signal, and generates paths via conditional flow matching from Student-t noise. Across 38,314 one-second forecasts from 131 participants in six unseen datasets, the full model scored 1.4% worse than Tailrace, which also beat zero-shot TimesFM 3.0 and a per-context autoregressive model, suggesting severity-only models should be the default baseline against which topological conditioning must prove itself.",
+      "highlights_zh": [
+        "去除拓扑骨架，仅用严重度条件化流匹配",
+        "尾部得分优于完整模型1.4%，优于TimesFM 3.0达5.5%",
+        "仍低估尾部概率，拓扑价值因领域而异"
+      ]
+    },
+    {
+      "id": "2612.45180",
+      "title": "Learn from Your Better Self: On-Policy Recovery for Sparse Language Models",
+      "authors": [
+        "Zhiyi Hong",
+        "Yi Yang",
+        "Quantong Qiu",
+        "Yihang Lou",
+        "Jianye Hou",
+        "Wenwen Xia",
+        "Junwei Yang",
+        "Juntao Li"
+      ],
+      "abstract": "Sparse attention reduces inference cost but can induce sparse reasoning drift, where early token deviations compound through autoregressive feedback, degrading reasoning and prolonging generation. We introduce sparse on-policy distillation (SparseOPD), which uses the original checkpoint's dense execution as a privileged teacher to supervise next-token distributions on trajectories generated by the evolving sparse student. Across Qwen3-4B, Qwen3-14B, and Ministral-3-14B, SparseOPD improves mathematical reasoning and code generation over cross-entropy recovery and fixed-trajectory distillation. On AIME 2026, it nearly restores dense accuracy on Qwen3-4B and exceeds it on Qwen3-14B. It also curbs excessive generation and retains a $1.73\\times$ request-level speedup over dense inference on Qwen3-4B HMMT. Our analyses localize on-policy gains to later sparse states and reveal that recovery signals concentrate at low-probability token positions. This motivates LowP-40, which supervises only the lowest-probability 40% of tokens. On Qwen3-4B, LowP-40 maintains recovery quality comparable to full-token supervision while accelerating end-to-end training by $1.19\\times$.",
+      "published": "2026-12-28T17:19:47Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45180",
+      "pdf_url": "https://arxiv.org/pdf/2612.45180",
+      "summary_zh": "稀疏注意力虽能降低推理成本，却会引发稀疏推理漂移：早期token偏差经自回归反馈不断累积，导致推理质量下降并延长生成。作者提出稀疏在线策略蒸馏（SparseOPD），以原始检查点的稠密执行为特权教师，在稀疏学生自身生成的轨迹上监督下一token分布，并进一步提出仅监督最低概率40% token的LowP-40。在Qwen3-4B、Qwen3-14B和Ministral-3-14B上，该方法在数学推理与代码生成上优于交叉熵恢复和固定轨迹蒸馏，AIME 2026上Qwen3-4B几乎恢复稠密精度、Qwen3-14B甚至超越，同时抑制过度生成并保留1.73倍请求级加速，LowP-40在保持恢复质量的同时将端到端训练加速1.19倍。",
+      "summary_en": "Sparse attention lowers inference cost but can trigger sparse reasoning drift, where early token deviations compound through autoregressive feedback and degrade reasoning while prolonging generation. We introduce sparse on-policy distillation (SparseOPD), which uses the original checkpoint's dense execution as a privileged teacher to supervise next-token distributions on trajectories generated by the evolving sparse student, and further propose LowP-40, which supervises only the lowest-probability 40% of tokens. Across Qwen3-4B, Qwen3-14B, and Ministral-3-14B, SparseOPD outperforms cross-entropy recovery and fixed-trajectory distillation on math reasoning and code generation, nearly restores dense accuracy on Qwen3-4B and exceeds it on Qwen3-14B at AIME 2026, curbs excessive generation while retaining a 1.73x request-level speedup, and LowP-40 matches full-token recovery quality with 1.19x faster end-to-end training.",
+      "highlights_zh": [
+        "用稠密执行作特权教师的在线策略蒸馏",
+        "AIME 2026上Qwen3-14B超越稠密精度",
+        "仅监督低概率40%token，训练提速1.19倍"
+      ]
+    },
+    {
+      "id": "2612.45164",
+      "title": "Opinion as Prior: Supervised VA Prediction for DimASQP",
+      "authors": [
+        "Yaoshuo Wu",
+        "Haiqin Yang",
+        "Zhong Ming"
+      ],
+      "abstract": "Aspect-based sentiment analysis increasingly represents sentiment as continuous Valence-Arousal (VA) values rather than discrete polarity. In Dimensional Aspect Sentiment Quad Prediction (DimASQP), this raises the evaluation bar: the official Continuous F1 metric discounts every correctly extracted quadruplet by its VA error. Existing token-pair matrix extractors predict VA at token positions, which is misaligned with quadruplet-level evaluation and lets the opinion expression influence VA only implicitly. In this paper, we propose opinion-prior supervision, an auxiliary objective that trains a VA prior computed from the opinion span directly against the gold labels, and instantiate it as the Opinion-Guided VA head, which adds a gated aspect-opinion residual to this prior. A controlled ablation attributes the gain to the supervision signal rather than to the prior-residual decomposition. With the extraction architecture held fixed, we compare the VA heads on the quadruplets that all three match. The Opinion-Guided head reduces Euclidean VA error relative to the token-level baseline by 3.4% on Restaurant and 7.5% on Laptop, with gains concentrated on short opinion expressions.",
+      "published": "2026-12-28T17:12:36Z",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45164",
+      "pdf_url": "https://arxiv.org/pdf/2612.45164",
+      "summary_zh": "在维度方面情感四元组预测（DimASQP）中，官方Continuous F1指标会按VA误差对每个正确抽取的四元组打折，而现有token对矩阵抽取器在token位置预测VA，与四元组级评估不对齐，且观点表达只能隐式影响VA。本文提出观点先验监督这一辅助目标，直接用金标签训练由观点跨度计算出的VA先验，并实例化为Opinion-Guided VA头，在该先验上加入门控的方面-观点残差。在抽取架构固定、仅比较三者均匹配的四元组时，该头相对token级基线将欧氏VA误差在Restaurant上降低3.4%、在Laptop上降低7.5%，增益集中在短观点表达上。",
+      "summary_en": "In Dimensional Aspect Sentiment Quad Prediction (DimASQP), the official Continuous F1 metric discounts every correctly extracted quadruplet by its VA error, while existing token-pair matrix extractors predict VA at token positions, misaligned with quadruplet-level evaluation and letting the opinion expression influence VA only implicitly. We propose opinion-prior supervision, an auxiliary objective that trains a VA prior computed from the opinion span directly against gold labels, instantiated as the Opinion-Guided VA head that adds a gated aspect-opinion residual to this prior. With the extraction architecture held fixed and comparing on quadruplets all three match, the head reduces Euclidean VA error by 3.4% on Restaurant and 7.5% on Laptop over the token-level baseline, with gains concentrated on short opinion expressions.",
+      "highlights_zh": [
+        "观点先验监督对齐四元组级VA评估",
+        "VA误差降3.4%/7.5%（Restaurant/Laptop）",
+        "增益集中于短观点表达，受限于观点跨度质量"
+      ]
+    },
+    {
+      "id": "2612.45206",
+      "title": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+      "authors": [
+        "Yanfeng Liu",
+        "Xingyu Chen",
+        "Pinhan Fu",
+        "Yanlun Peng",
+        "Xianda Guo"
+      ],
+      "abstract": "Recently, the research community has introduced RGB-Thermal (RGB-T) visual grounding to extend language-based referring expression comprehension across visible and thermal imagery. By combining complementary appearance and thermal cues, this task supports language-guided perception under challenging illumination and environmental conditions. Advances in multimodal large language models (MLLMs) have enabled increasingly capable visual understanding and spatial reasoning, yet a systematic assessment of their zero-shot RGB-T grounding capabilities remains unclear. To characterize these capabilities and their limits, we present RGBT-ZeroShot-Bench, a large-scale evaluation of 76 vision-language models, spanning general-purpose MLLMs and specialized grounding models, on RefFLIR, RefM3FD, and RefMFAD. We evaluate RGB-only, thermal-only, and joint RGB-T inputs without training on these datasets, reporting Acc@0.5 and Acc@0.7 on validation and test splits. For a fair and reproducible comparison, a common evaluation protocol preserves each model's inference settings across modalities and complements localization accuracy with single-GPU RGB inference efficiency measurements. Our results show that several models achieve strong zero-shot localization performance, while many exhibit substantial degradation in challenging scenarios. The benefits of thermal information vary across models and datasets, revealing limitations in cross-modal transfer and fusion. These findings provide empirical guidance for unsupervised RGB-T grounding, the construction of more challenging RGB-T grounding datasets, and the design of MLLM-based RGB-T grounding algorithms.",
+      "published": "2026-12-28T17:34:38Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45206",
+      "pdf_url": "https://arxiv.org/pdf/2612.45206",
+      "summary_zh": "RGB-T视觉定位任务利用可见光与热成像互补线索支持复杂光照下的语言引导感知，但多模态大模型（MLLM）的零样本RGB-T定位能力尚缺乏系统评估。本文提出RGBT-ZeroShot-Bench，在RefFLIR、RefM3FD和RefMFAD三个数据集上对76个通用MLLM与专用定位模型进行零样本评测，覆盖RGB-only、thermal-only和联合RGB-T输入，采用统一协议报告Acc@0.5/Acc@0.7并测量单GPU推理效率。结果显示部分模型零样本定位表现强劲，但在困难场景下性能显著下降，热信息的增益因模型和数据集而异，揭示了跨模态迁移与融合的局限，为无监督RGB-T定位、数据集构建和算法设计提供实证指导。",
+      "summary_en": "RGB-Thermal visual grounding extends referring expression comprehension to visible and thermal imagery, but a systematic assessment of multimodal large language models' zero-shot RGB-T grounding capabilities remains unclear. We present RGBT-ZeroShot-Bench, a large-scale zero-shot evaluation of 76 vision-language models (general-purpose MLLMs and specialized grounding models) on RefFLIR, RefM3FD, and RefMFAD across RGB-only, thermal-only, and joint RGB-T inputs, using a unified protocol reporting Acc@0.5/Acc@0.7 and single-GPU RGB inference efficiency. Several models achieve strong zero-shot localization while many degrade substantially in challenging scenarios, and the benefits of thermal cues vary across models and datasets, revealing limitations in cross-modal transfer and fusion and offering empirical guidance for unsupervised RGB-T grounding, dataset construction, and MLLM-based algorithm design.",
+      "highlights_zh": [
+        "首个76模型零样本RGB-T定位系统评测",
+        "统一协议下多模态输入与效率对比",
+        "揭示跨模态融合局限并指导数据集设计"
+      ]
+    },
+    {
+      "id": "2612.45186",
+      "title": "Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second",
+      "authors": [
+        "Hao Xuan Zhang",
+        "Zhengbo Zou"
+      ],
+      "abstract": "Training a 3D Gaussian Splatting model now takes less than a second, but computing the camera poses it needs still takes minutes. We present a structure-from-motion system in which almost all computation, from decoding the photos to bundle adjustment, runs in large batches on one GPU. It uses classical components and no learned ones: SIFT, pair selection by votes of coarse features, the 5-point algorithm, rotation averaging, convex position estimation and dense Schur-complement bundle adjustment. On the nine scenes of Mip-NeRF~360, it computes the poses from the photo files in 0.42 s on average on an RTX~4090. Combined with InstantGS, it turns photo files into a trained model in 0.95 s on average over 13 standard scenes, or in 1.81 s with a setting that gives higher quality. This is much faster than existing methods. Code: https://github.com/harryzhangzhx/FlashSfM",
+      "published": "2026-12-28T17:22:37Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45186",
+      "pdf_url": "https://arxiv.org/pdf/2612.45186",
+      "summary_zh": "3D高斯泼溅训练已缩短至一秒以内，但所需的相机位姿计算仍需数分钟，成为端到端流程的瓶颈。本文提出全GPU批处理的运动恢复结构系统，采用SIFT、粗特征投票选对、五点法、旋转平均、凸位置估计和稠密Schur补光束法平差等经典组件，不含任何学习模块。在Mip-NeRF 360的九个场景上平均0.42秒完成位姿计算，结合InstantGS在13个标准场景上平均0.95秒从照片得到训练模型，显著快于现有方法。",
+      "summary_en": "Training a 3D Gaussian Splatting model now takes under a second, but computing the required camera poses still takes minutes, bottlenecking the end-to-end pipeline. We present a structure-from-motion system that runs almost all computation, from photo decoding to bundle adjustment, in large GPU batches using only classical components: SIFT, coarse-feature voting for pair selection, the 5-point algorithm, rotation averaging, convex position estimation, and dense Schur-complement bundle adjustment. It computes poses in 0.42 s on average on Mip-NeRF 360's nine scenes, and combined with InstantGS turns photos into a trained model in 0.95 s on average over 13 standard scenes (1.81 s in a higher-quality setting), far faster than existing methods.",
+      "highlights_zh": [
+        "全GPU批处理经典SfM流程，无学习组件",
+        "0.42秒位姿计算，0.95秒端到端建模",
+        "大幅加速照片到3D模型流程"
+      ],
+      "highlights_zh_note": "",
+      "highlights_en": []
+    },
+    {
+      "id": "2612.45141",
+      "title": "Feedback Controller Design for Camera-Guided Precision Insertion Task for an Industrial Robot Arm for Robust Performance",
+      "authors": [
+        "Ashik E Rasul",
+        "Diego Jose Batista"
+      ],
+      "abstract": "Precision insertion is a common task performed by Industrial manufacturing robots. Traditionally, such tasks are performed based on a periodic calibration that defines the mold pose, where the insertion is to be done, relative to the robot end-effector pose. During the insertion cycle, the mold position and the tool pose relative to the robot wrist are assumed to be fixed. However, both of them may deviate from the calibrated position during the cycle, resulting in incorrect insertion and subsequent machine downtime for frequent recalibration. This paper presents a camera-feedback correction loop to address such calibration drift. We model the insertion tool as a rigid body hinged at a pivot and decouple the angular and linear offset errors into two single-input single-output loops. The plant of each loop comprises six joint servos blended through the manipulator Jacobian and a delayed camera measurement. As the actual plant transfer function is not known, we use frequency response to obtain a Bode plot of the plant and apply loop-shaping methodologies to the measured plant to design a lag-lag controller for nominal performance. Additionally, the plant may exhibit uncertainty due to different mold poses. Therefore, we apply a robust-performance methodology to verify the controller that guarantees stability and performance under such uncertainties. Finally, we validate our controller on a UR5e robot through simulation to show that the designed controller can perform the insertion task without contacting the mold wall under bounded offset conditions, under step and sinusoidal disturbance and plant uncertainties.",
+      "published": "2026-12-28T16:54:47Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45141",
+      "pdf_url": "https://arxiv.org/pdf/2612.45141",
+      "summary_zh": "工业机器人精密插入任务依赖周期性标定，但模具位置和工具姿态在循环中可能漂移，导致插入失败和频繁停机重标定。本文提出相机反馈校正回路，将插入工具建模为铰接刚体，把角度与线性误差解耦为两个单输入单输出回路，通过频率响应测量被控对象并采用回路成形设计滞后-滞后控制器，再用鲁棒性能方法验证不确定性下的稳定性与性能。UR5e仿真表明，该控制器在有界偏移、阶跃与正弦扰动及对象不确定性下均能完成插入且不接触模具壁，为减少重标定停机提供了可行方案。",
+      "summary_en": "Precision insertion by industrial robots traditionally relies on periodic calibration, but drift in mold position and tool pose during the cycle causes insertion failures and frequent recalibration downtime. This paper introduces a camera-feedback correction loop that models the insertion tool as a rigid body hinged at a pivot, decouples angular and linear offset errors into two SISO loops, identifies the plant via frequency-response Bode measurements, and designs a lag-lag controller using loop shaping, with robust-performance verification under mold-pose uncertainty. Simulations on a UR5e robot show the controller completes insertion without contacting the mold wall under bounded offsets, step and sinusoidal disturbances, and plant uncertainties, offering a practical means to reduce recalibration downtime.",
+      "highlights_zh": [
+        "相机反馈解耦双SISO回路校正标定漂移",
+        "UR5e仿真在有界偏移与扰动下无碰撞插入",
+        "可减少重标定停机，但仅仿真验证"
+      ],
+      "highlights_zh_note": "",
+      "highlights_en": [
+        "Camera-feedback decoupled dual-SISO loop corrects calibration drift",
+        "UR5e simulation achieves contact-free insertion under bounded offsets and disturbances",
+        "Reduces recalibration downtime; validated only in simulation"
+      ]
+    },
+    {
+      "id": "2612.45130",
+      "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+      "authors": [
+        "Chujie Wang",
+        "Yuhao Pan",
+        "Sibo He",
+        "Zien Wang",
+        "Wenchao Xu",
+        "Xi Chen",
+        "Chu He"
+      ],
+      "abstract": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an independent VLM for asynchronous lookahead reasoning and a lightweight Cross-Temporal Semantic Alignment (CTSA) module to selectively apply external steering signals based on the current execution state. With both foundation models frozen, S$^2$Ctrl trains only 1.71M parameters, enabling concurrent reasoning and execution without blocking the control loop. Across 10,000 paired episodes on LIBERO and LIBERO-Pro, S$^2$Ctrl improves the average success rate of $π_{0.5}$ by 3.31 percentage points across four generalization perturbations -- including an average gain of 7.15 percentage points under position and task perturbations -- while maintaining comparable in-distribution performance. Ablation studies further show that CTSA reduces harmful interventions by 90.4%. Moreover, S$^2$Ctrl transfers across VLMs and VLA implementations without retraining, offering a lightweight, non-blocking, and transferable paradigm for coordinating independently pretrained VLMs and VLAs.",
+      "published": "2026-12-28T16:42:32Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.45130",
+      "pdf_url": "https://arxiv.org/pdf/2612.45130",
+      "summary_zh": "通用视觉语言模型推理延迟高且可能产生有害干预，限制了其在实时机器人控制中的部署。S²Ctrl提出推测式引导框架，利用独立VLM异步前瞻推理，并通过轻量级跨时序语义对齐（CTSA）模块按执行状态选择性施加引导信号，仅训练1.71M参数且冻结两个基础模型。在LIBERO和LIBERO-Pro的10,000对回合上，该方法将π₀.₅平均成功率提升3.31个百分点（位置与任务扰动下平均提升7.15个百分点），CTSA将有害干预减少90.4%，并可跨VLM与VLA实现免重训迁移。",
+      "summary_en": "General-purpose VLMs offer strong semantic reasoning but their high inference latency and potentially harmful interventions limit real-time robot control deployment. S²Ctrl is a speculative steering framework that runs an independent VLM for asynchronous lookahead reasoning while the VLA executes actions, using a lightweight Cross-Temporal Semantic Alignment (CTSA) module to selectively apply steering signals based on execution state, training only 1.71M parameters with both foundation models frozen. Across 10,000 paired episodes on LIBERO and LIBERO-Pro, it improves π₀.₅ average success by 3.31 percentage points (7.15 points under position and task perturbations), cuts harmful interventions by 90.4%, and transfers across VLMs and VLA implementations without retraining.",
+      "highlights_zh": [
+        "异步VLM前瞻推理+CTSA选择性引导",
+        "成功率+3.31pp，有害干预-90.4%",
+        "免重训跨模型迁移，仅训1.71M参数"
+      ]
+    }
+  ]
+}
