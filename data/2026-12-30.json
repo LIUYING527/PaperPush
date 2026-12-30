@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-30",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.47187",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "authors": [
+        "Yuxuan Wu",
+        "Gus Xia"
+      ],
+      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. We call for a broader view of multimodal alignment that encompasses both the representations of a process and the functions that predict its evolution.",
+      "published": "2026-12-29T18:59:37Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47187",
+      "pdf_url": "https://arxiv.org/pdf/2612.47187",
+      "summary_zh": "论文研究如何在对同一物理过程的感知观测与解析状态两种表示之间共享信息，同时保留各自预测函数的结构与归纳偏置。提出双向函数对齐方法，通过独立训练的适配器将两个预测器耦合，使每个预测器能利用对方历史修正自身误差，并分析了共享特征空间的约束与误差反馈传播。在从受控仿真到真实风暴临近预报的四个设置中，对齐后的预测器在两类域上的平均误差和末步误差均低于两个统一基线，表明多模态对齐应同时涵盖表示与预测函数。",
+      "summary_en": "The paper studies how to share information between two temporally paired representations of a physical process—high-dimensional perceptual observations and analytic states—while preserving the distinct structure and inductive biases of their predictive functions. It proposes bidirectional function alignment, coupling two independently trained predictors through adapters so each can use the other's history to correct its own errors, and analyzes when a shared feature space constrains joint prediction and how errors propagate through the feedback loop. Across four settings from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines, arguing for a broader view of multimodal alignment encompassing both representations and predictive functions.",
+      "highlights_zh": [
+        "双向函数对齐，适配器耦合双预测器",
+        "四设置下平均与末步误差均优于基线",
+        "适用于多模态预测，需分析误差反馈"
+      ],
+      "highlights_en": [
+        "Bidirectional function alignment via adapters",
+        "Lower mean and final-step errors in four settings",
+        "Broadens multimodal alignment to predictive functions"
+      ]
+    },
+    {
+      "id": "2612.47170",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "authors": [
+        "Dongda Li",
+        "Senem Velipasalar"
+      ],
+      "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test, and counting suboptimal rollouts as successes swaps them and keeps both picks. A scorer that prefers shorter clips detects success better than every evaluator, yet its pick costs 18.2 points. On RoboArena, we use double-blind human comparisons over 5,106 episodes of seven policies. Every evaluator with a positive rank correlation picks the reference winner or a near-tied runner-up when it sees the exterior camera, so these picks cost little. Of 36 published evaluator-reality correlations over four or more policies, 25 cannot rule out zero. Each finding rests on one benchmark, and the RoboArena cost analyses are exploratory. We release the code, the human reference, and a report-card script at https://github.com/dongdongbh/selection-regret.",
+      "published": "2026-12-29T18:53:44Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47170",
+      "pdf_url": "https://arxiv.org/pdf/2612.47170",
+      "summary_zh": "自动评估器用于选择机器人策略，但现有验证仅依赖与真实机器人成功率的秩相关性，无法说明其首选是否为最优策略以及选错的代价。本文提出决策级审计方法，报告评估器的选择、选择遗憾（所选策略相对人类参考最优策略的差距）以及遗憾和参考的不确定性。在ArmnetBench和RoboArena两个真实机器人基准上，八个开放权重评估器配置的结果显示：秩相关区间重叠的评估器可能选出差12.5个成功点的策略，且多数已发表相关性无法排除零相关，表明需要从决策层面而非仅秩相关来验证评估器。",
+      "summary_en": "Automatic evaluators select which robot policy to deploy, but they are validated only by rank correlation with real-robot success over a few policies, which does not reveal whether the top pick is best or what a wrong pick costs. We introduce a decision-level audit that reports the pick, its selection regret relative to a human reference, and the uncertainty of both. Applied to eight open-weight evaluator configurations on two real-robot benchmarks, the audit shows that evaluators with overlapping rank-correlation intervals can pick policies 12.5 success points worse, and 25 of 36 published evaluator-reality correlations cannot rule out zero, motivating decision-level validation of automatic evaluators.",
+      "highlights_zh": [
+        "提出决策级审计：选择遗憾与不确定性",
+        "ArmnetBench上选错代价达12.5成功点",
+        "36项已发表相关性中25项无法排除零"
+      ],
+      "highlights_en": [
+        "Decision-level audit with selection regret",
+        "Wrong picks cost 12.5 success points",
+        "25 of 36 correlations cannot rule out zero"
+      ]
+    },
+    {
+      "id": "2612.47176",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "authors": [
+        "Mohamad Amin Mohamadi",
+        "Kaiyue Wen",
+        "Tianhao Wang",
+        "Zhiyuan Li"
+      ],
+      "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (MuonT), this places inverse powers of the input second moment before and after orthogonalization, paired with weight decay shaped by the outer factor. Although the coordinate derivation uses equal exponents on both sides, the inner and outer factors play distinct roles: the inner factor primarily reorients the update, while the outer factor rescales output changes along each input direction. Decoupling the two exponents to use stronger inner than outer preconditioning works markedly better in practice. The same preconditioning rule extends to AdamW (AdamT) with equal exponents. Across Marin and modded-nanoGPT pretraining, MuonT (up to 1.2B parameters) and AdamT (up to 520M) match or improve on their base optimizers, with larger gains at larger batch sizes. At 1.2B, MuonT saves an estimated 13.0% of tokens at a 4M-token batch while adding under 2% to training time, and 22.5% at an 8M-token batch; at 130M, it beats Muon using one-third fewer updates at the same token budget.",
+      "published": "2026-12-29T18:55:38Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47176",
+      "pdf_url": "https://arxiv.org/pdf/2612.47176",
+      "summary_zh": "Transformer 层输入高度各向异性，但 Muon、AdamW 等预训练优化器未显式利用这一输入几何结构。论文提出 Toner，一种轻量级预条件规则：用每层输入的滑动二阶矩构造变换坐标下的更新，再映射回原权重；用于 Muon 时（MuonT）在正交化前后各放置输入二阶矩的逆幂，并解耦内外指数（内强外弱），用于 AdamW 时（AdamT）取等指数。在 Marin 与 modded-nanoGPT 预训练中，MuonT（至 1.2B）与 AdamT（至 520M）持平或优于基线，大批量下增益更大：1.2B 模型在 4M token 批量下估计节省 13.0% token、8M 批量下节省 22.5%，训练时间增加不足 2%。",
+      "summary_en": "Transformer layer inputs are strongly anisotropic, yet standard pretraining optimizers like Muon and AdamW ignore this input geometry. The paper introduces Toner, a lightweight preconditioning rule that uses each layer's running input second moment to build updates in better-conditioned transformed coordinates and map them back to the original weights; applied to Muon (MuonT) it places inverse powers of the input second moment before and after orthogonalization with decoupled exponents (stronger inner than outer), and extends to AdamW (AdamT) with equal exponents. Across Marin and modded-nanoGPT pretraining, MuonT (up to 1.2B) and AdamT (up to 520M) match or improve on their base optimizers with larger gains at larger batch sizes, saving an estimated 13.0% of tokens at a 4M-token batch and 22.5% at 8M for 1.2B while adding under 2% training time.",
+      "highlights_zh": [
+        "用输入二阶矩做前后双预条件",
+        "1.2B 模型 8M 批量省 22.5% token",
+        "开销低于 2%，大批量收益更大"
+      ]
+    },
+    {
+      "id": "2612.47173",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "authors": [
+        "Khoi Tran",
+        "Minh-Khang Tran",
+        "Minh-Hieu Duong"
+      ],
+      "abstract": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guidance included, only change how often each example is returned; if a trained sampler copies less under them, the endpoint law of the exact flow does not account for it. Leaving the training set at constant coefficients then takes three or more fields, some subtracted. The conjunction of two conditions averages their fields and subtracts the unconditional one. If they favour one example each with log-odds $2B$, and no third example is as near to the midpoint of the two, it ends at this midpoint, a blend, with positive probability exactly when the guidance weight exceeds $1/\\sinh^2B$. Without label noise, two classes that share no example can blend at every nonnegative weight; for guidance at one class this is open. Our standard velocity networks trained in at most two dimensions with label noise do not reproduce the threshold, and whether deployed compositional samplers reach blends is open.",
+      "published": "2026-12-29T18:54:34Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "math.DS"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47173",
+      "pdf_url": "https://arxiv.org/pdf/2612.47173",
+      "summary_zh": "论文研究精确条件流匹配（CFM）在有限训练集上的记忆化性质，追问标签噪声、无分类器引导与组合生成等干预如何使确定性流的端点离开训练集。作者通过分析组合场的权重结构，证明当所有训练样本权重为正时，固定正混合与仿射组合（含引导）只改变样本被返回的频率，而离开训练集需三个及以上场并含减法；并给出两条件合取时到达混合点的精确引导权重阈值 1/sinh²B。结果表明标准速度网络在低维标签噪声下未复现该阈值，部署中的组合采样器能否达到混合点仍为开放问题。",
+      "summary_en": "The paper examines the memorization property of the exact conditional flow matching field on finite training sets and asks which interventions—label noise, classifier-free guidance, or compositional generation—move its endpoints off the training set. By analyzing the weights of combined fields, it shows that when all training examples have positive weight, fixed positive mixtures and affine combinations (including guidance) only alter return frequencies, whereas leaving the training set requires three or more fields with subtraction; for a conjunction of two conditions it derives an exact guidance-weight threshold 1/sinh²B for reaching the midpoint blend. Standard velocity networks trained in at most two dimensions with label noise do not reproduce this threshold, and whether deployed compositional samplers reach blends remains open.",
+      "highlights_zh": [
+        "揭示正权重混合仅改变样本返回频率",
+        "给出合取混合点的精确引导阈值1/sinh²B",
+        "标准网络未复现阈值，实际采样器待验证"
+      ]
+    },
+    {
+      "id": "2612.47136",
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "authors": [
+        "Xuejun Zhang",
+        "Jiateng Liu",
+        "Jeonghwan Kim",
+        "Cheng Qian",
+        "Jiarui Yao",
+        "Hui Ren",
+        "Heng Ji"
+      ],
+      "abstract": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video's visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over these models, accuracy increases from 31.27% to 40.15% on TOMATO, and macro AP on CameraBench increases from 33.70% to 60.21%. Further analyses show that explicit directional meaning and quantitative magnitude are complementary, highlighting the importance of how geometric information is organized for language-based reasoning. The project page is available at https://xuejunzhang2002.github.io/4d-motion-evidence/",
+      "published": "2026-12-29T18:35:23Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47136",
+      "pdf_url": "https://arxiv.org/pdf/2612.47136",
+      "summary_zh": "现有视觉语言模型在视频理解中仍难以把握和推理运动，核心难点在于建立跨帧的场景变化并将其与问题所指的对象和事件关联。作者提出一个免训练框架，利用冻结的4D感知模型提取运动证据：通过查询定位随时间锁定相关对象，用对象初始化的点跟踪建立跨帧对应关系，并结合相机运动组织成查询相关的运动证据供VLM推理。在五个视频基准和五个VLM上实验显示，TOMATO准确率从31.27%提升至40.15%，CameraBench宏AP从33.70%提升至60.21%，平均优于视觉提示和监督微调，表明几何信息的组织方式对语言推理至关重要。",
+      "summary_en": "Vision-language models still struggle to understand and reason about motion in video, largely because it is hard to establish how a scene changes across frames and link those dynamics to the objects and events referenced in a question. We propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model, using query grounding to localize relevant objects over time, object-initialized point tracking to establish cross-frame correspondences, and camera motion to organize these observations into query-grounded motion evidence for VLMs. Across five video benchmarks and five VLMs, accuracy on TOMATO rises from 31.27% to 40.15% and macro AP on CameraBench from 33.70% to 60.21%, outperforming visual prompting and supervised fine-tuning on average and highlighting the importance of how geometric information is organized for language-based reasoning.",
+      "highlights_zh": [
+        "免训练4D运动证据框架",
+        "TOMATO准确率31.27%→40.15%",
+        "几何信息组织方式影响推理"
+      ]
+    },
+    {
+      "id": "2612.47121",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "authors": [
+        "Akshit Srivastava",
+        "Pin-Yu Chen"
+      ],
+      "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
+      "published": "2026-12-29T18:27:29Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47121",
+      "pdf_url": "https://arxiv.org/pdf/2612.47121",
+      "summary_zh": "大语言模型分布式部署时，各实例需安全护栏，但标注数据因隐私无法共享，专用护栏模型又过大难以与小型本地模型并行运行。本文提出联邦推理护栏（FIG），各部署在推理时贡献有害与良性数据的激活统计量，以闭式解单轮构建共享护栏，无需共享提示词或迭代优化。在两个模型家族、三项安全任务上，FIG匹配集中式探针，AUPRC较单部署护栏最高提升2.6倍，延迟比专用护栏模型低40倍以上，加噪一次即可在强隐私下逼近DP-SGD（差距0.015 AUPRC）且仅需一轮而非约1200轮。",
+      "summary_en": "When LLMs are deployed for distributed inference, each instance ideally needs a safety guardrail trained centrally on labelled data, but privacy and data-sharing constraints block data access and dedicated guard models are too large to run alongside small local models. This paper presents Federated Inference Guardrail (FIG), in which deployments contribute activation statistics for harmful and benign classes captured during inference to build a shared guardrail in closed form in a single round, without prompt sharing or iterative optimization. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improves AUPRC by up to 2.6x over a single-deployment guardrail, outperforms dedicated guard models with over 40x less latency, and adding noise once to shared statistics comes within 0.015 AUPRC of DP-SGD at strong privacy in one round instead of about 1,200 training rounds.",
+      "highlights_zh": [
+        "闭式单轮联邦护栏，无需共享提示词",
+        "AUPRC最高提升2.6倍，延迟降低40倍",
+        "单轮加噪逼近DP-SGD，强隐私可用"
+      ],
+      "highlights_en": [
+        "Closed-form single-round federated guardrail, no prompt sharing",
+        "Up to 2.6x AUPRC gain, 40x lower latency",
+        "One-round noise matches DP-SGD at strong privacy"
+      ]
+    },
+    {
+      "id": "2612.47191",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "authors": [
+        "Yawen Luo",
+        "Nanxuan Zhao",
+        "Ziwen Chen",
+        "Difan Liu",
+        "Haitian Zheng",
+        "Krishna Kumar Singh",
+        "Yiran Xu",
+        "Tianfan Xue"
+      ],
+      "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
+      "published": "2026-12-29T18:59:57Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47191",
+      "pdf_url": "https://arxiv.org/pdf/2612.47191",
+      "summary_zh": "现有统一多模态模型在细粒度图像生成与编辑（如多物体组合、精确空间操控）上表现不佳，根源在于理解塔的视觉定位与规划先验无法有效传递到生成塔。为此，作者提出Plan-and-Execute框架PreciseGen，由理解塔构建包含边界框坐标与描述的对象级显式规划，并通过区域感知路由注意力和边界对齐RoPE两种无需额外可训练参数的设计，让生成塔忠实执行该规划。实验表明PreciseGen显著提升了统一多模态模型的细粒度视觉合成能力，为高度可控、可交互的生成系统铺平了道路。",
+      "summary_en": "Existing unified multimodal models struggle with fine-grained image generation and editing because the understanding tower's visual grounding and planning priors cannot be effectively transferred to the generation tower. The authors propose PreciseGen, a Plan-and-Execute framework in which the understanding tower builds an explicit object-level plan of bounding boxes and captions, executed via Region-Aware Routing Attention and Boundary-Aligned RoPE—both requiring no additional trainable parameters or modules. Experiments show PreciseGen substantially boosts fine-grained visual synthesis in unified multimodal models, enabling highly controllable and interactive generation systems.",
+      "highlights_zh": [
+        "理解塔显式规划+生成塔忠实执行",
+        "无需额外可训练参数即提升细粒度生成",
+        "构建PreciseGen360K高质量数据集"
+      ]
+    },
+    {
+      "id": "2612.47188",
+      "title": "Imagine a World with an Evolving Panoramic Memory",
+      "authors": [
+        "Sibo Wu",
+        "Binbin Huang",
+        "Shenhan Qian",
+        "Huachen Gao",
+        "Anpei Chen"
+      ],
+      "abstract": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas. As exploration proceeds, the diffusion model jointly revises relevant panoramas and generates additional ones, allowing existing and new content to be coordinated. New input images, whether captured or edited, guide revisions to the relevant scene memory, while the retained memory provides appearance context. The same reconstruction model converts the panoramic memory into an explorable 3D Gaussian scene in a feed-forward pass. Experiments demonstrate improved novel-view quality and scene coverage, and correction of generated content when new observations arrive.",
+      "published": "2026-12-29T18:59:44Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47188",
+      "pdf_url": "https://arxiv.org/pdf/2612.47188",
+      "summary_zh": "从无位姿透视照片生成可探索3D场景时，现有方法难以在持续探索中保持全局一致性与覆盖度。GenFusion360提出“演化全景记忆”，用一组紧凑的全景图作为场景记忆，由前馈重建模型初始化场景、扩散模型联合生成与修订全景，并在新观测到来时协调新旧内容，最终前馈转换为可探索的3D高斯场景。实验表明新视角质量与场景覆盖度提升，且能在新观测到达时修正生成内容，为可交互、可编辑的3D场景生成提供了新范式。",
+      "summary_en": "Generating explorable 3D scenes from unposed perspective photographs remains challenging in maintaining global consistency and coverage during continual exploration. GenFusion360 introduces an evolving panoramic memory—a compact set of panoramas at distinct camera centers—where a feed-forward model reconstructs an initial scene, a diffusion model jointly generates and revises panoramas as exploration proceeds, and new observations guide coordinated updates before the memory is converted into an explorable 3D Gaussian scene in one feed-forward pass. Experiments show improved novel-view quality and scene coverage, plus correction of generated content when new observations arrive, offering a new paradigm for interactive and editable 3D scene generation.",
+      "highlights_zh": [
+        "演化全景记忆实现持续一致的场景修订",
+        "新视角质量与场景覆盖度均提升",
+        "支持新观测修正，但依赖全景记忆紧凑性"
+      ]
+    },
+    {
+      "id": "2612.47174",
+      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "authors": [
+        "Tim Sziburis",
+        "Susanne Blex",
+        "Tobias Glasmachers",
+        "Ioannis Iossifidis"
+      ],
+      "abstract": "Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing repeated object transport movements to nine spatial targets. While trajectories exhibited classical bell-shaped velocity profiles, systematic deviations from expected straight-line paths emerged, particularly for central and outer targets, reflecting tilted movement planes. Velocity profiles further revealed consistent asymmetries, with predominantly positive skewness (faster velocity increase than decrease) in right-handed participants and opposite behavior in a left-handed participant. To quantify movement trajectory variability, we introduce a multi-metric framework to characterize variation within individuals across repeated trials as well as between different spatial targets, aiming to identify the stochastic separability of movements towards varying directions. A highly discriminative representation was achieved by integrating a static measure, representing the movement plane (angle), and a dynamics measure, representing the maximum velocity. Incorporating the asymmetry of the velocity profile further increased average separability from 72.6% to 76.4%. Notably, while movement patterns differed across targets, within-subject variability remained consistent for most participants, suggesting stable individual movement signatures. These findings reveal structured regularities in 3D movement variability and demonstrate that compact, interpretable metrics can capture both general and individual characteristics of human movements. The proposed work provides a foundation for generative modeling of motion, as well as for applications in motor assessment, rehabilitation, and robotics.",
+      "published": "2026-12-29T18:54:39Z",
+      "primary_category": "q-bio.NC",
+      "categories": [
+        "q-bio.NC",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47174",
+      "pdf_url": "https://arxiv.org/pdf/2612.47174",
+      "summary_zh": "人类运动变异性常被视为噪声，但实际反映了运动控制的结构化特性，本研究聚焦于三维手部运输轨迹中的变异性结构。研究分析31名参与者向九个空间目标重复运输物体的运动捕捉数据，提出多指标框架量化个体内与目标间的轨迹变异性，并整合运动平面角度、最大速度及速度曲线不对称性等可解释指标。结果显示速度曲线存在系统性不对称，整合不对称性后目标间可分性从72.6%提升至76.4%，且个体内变异性保持稳定，表明存在稳定的个体运动特征，为运动生成建模、运动评估、康复与机器人应用奠定基础。",
+      "summary_en": "Human movement variability is often dismissed as noise, yet it reflects structured properties of motor control; this study examines the structure of variability in 3D hand trajectories during center-out transport tasks. Analyzing motion capture data from 31 participants reaching nine spatial targets, the authors introduce a multi-metric framework combining a static movement-plane angle measure, a dynamic maximum-velocity measure, and velocity-profile asymmetry to quantify within-subject and between-target variability. Results show systematic velocity asymmetries and tilted movement planes, with separability rising from 72.6% to 76.4% when asymmetry is included, while within-subject variability remains stable, revealing individual movement signatures and providing a foundation for generative motion modeling, motor assessment, rehabilitation, and robotics.",
+      "highlights_zh": [
+        "多指标框架量化三维轨迹变异性",
+        "可分性由72.6%提升至76.4%",
+        "支撑运动生成与康复评估应用"
+      ]
+    },
+    {
+      "id": "2612.47123",
+      "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+      "authors": [
+        "Ahmet Ertuğrul Arık"
+      ],
+      "abstract": "A single nadir image could give an unmanned aerial vehicle its height above the surface, but published accuracies mostly come from the flights used for training. We collected 20,640 images in 18 flight sessions over Cappadocia, Türkiye, labelled them with the on-board laser rangefinder and tested a vision transformer on sessions excluded from training. At new places in familiar sessions its mean absolute percentage error is 7.4%, against 47.8% for a constant set to the training median. On eight unseen sessions near 300 m the error is 9.5-11.1% and the constant is better (7.5-8.0%); adding three of them to training lowers the error on the other five to 8.1%, still above the constant. With two sessions spanning 66-569 m held out, the model reaches 10.0% and 16.4%, the constant 43.3% and 51.8%. Images convey coarse height to new flights, but a scale error that varies between flights prevents finer estimates.",
+      "published": "2026-12-29T18:28:28Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.47123",
+      "pdf_url": "https://arxiv.org/pdf/2612.47123",
+      "summary_zh": "单张天底无人机图像可估计离地高度，但已发表精度多来自训练所用飞行，跨飞行架次的泛化性未知。作者在土耳其卡帕多奇亚18个飞行架次采集20,640张图像，用机载激光测距仪标注，并在训练未见的架次上测试视觉Transformer。在熟悉架次的新地点，平均绝对百分比误差为7.4%（训练中位数常数基线为47.8%）；在8个约300米未见架次上误差为9.5-11.1%，常数基线更优（7.5-8.0%），加入其中3个架次训练后其余5个降至8.1%但仍高于常数；两个跨度66-569米的留出架次误差为10.0%和16.4%（常数43.3%和51.8%），表明图像能向新飞行传递粗略高度，但架次间变化的尺度误差阻碍更精细估计。",
+      "summary_en": "A single nadir image could provide UAV height above ground, but published accuracies mostly come from the flights used for training, leaving cross-session generalisation untested. The authors collected 20,640 images across 18 flight sessions over Cappadocia, Türkiye, labelled them with the on-board laser rangefinder, and evaluated a vision transformer on sessions excluded from training. At new places in familiar sessions the mean absolute percentage error is 7.4% versus 47.8% for a training-median constant; on eight unseen sessions near 300 m the error is 9.5-11.1% while the constant is better (7.5-8.0%), adding three of them to training lowers the other five to 8.1% but still above the constant, and with two sessions spanning 66-569 m held out the model reaches 10.0% and 16.4% versus 43.3% and 51.8% for the constant, showing images convey coarse height to new flights but a flight-varying scale error prevents finer estimates.",
+      "highlights_zh": [
+        "激光测距标签+跨架次留出评估",
+        "未见架次误差9.5-11.1%，常数更优",
+        "可传粗略高度，尺度误差限制精度"
+      ]
+    }
+  ]
+}
