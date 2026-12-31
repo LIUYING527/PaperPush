@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-31",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "count": 10,
+  "papers": [
+    {
+      "id": "2612.49157",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "authors": [
+        "Xuchuan Chen",
+        "Zekun Qi",
+        "Yintianrun Zhang",
+        "Ruixi Yu",
+        "Dairu Liu",
+        "Luyang Niu",
+        "Yuxuan Wan",
+        "Weiheng Liu",
+        "Zekai Li",
+        "Chenghuai Lin",
+        "Yingsheng Zhang",
+        "Zhuo Cao",
+        "He Wang",
+        "Li Yi"
+      ],
+      "abstract": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation.",
+      "published": "2026-12-30T18:59:49Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49157",
+      "pdf_url": "https://arxiv.org/pdf/2612.49157",
+      "summary_zh": "人形机器人全身移动操作虽任务成功率提升，但真实机器人动作生硬、动作块间停顿且偏离规划轨迹，缺乏人类的空间全身协调与时间连续流畅性。AnthroVLA提出分层系统：高层策略S1仅预测手腕与脚踝位姿并在约5万小时第一人称人类视频上预训练，全身跟踪器S0在超4000小时人类运动数据上训练一次以生成类人全身动作，并用锚定实时分块（A-RTC）在预测时的身体坐标系中执行各动作块、无停顿衔接，且仅需训练与部署间一致的腿部里程计定位。在Unitree G1上，每任务用200条机器人示教与1000条人类示教学习，完成四项移动操作任务，平均成功率82.5%并可单回合串联四项，动作比人类遥操作更平滑，A-RTC块间过渡与块内同样平滑，而常见执行方案在仿真中跳跃约十倍。",
+      "summary_en": "Humanoid loco-manipulation systems achieve higher task success but still move jerkily, pause between action chunks, and deviate from planned trajectories on real robots, lacking human-like spatial whole-body coordination and temporal continuity. AnthroVLA addresses this with a hierarchical design: a high-level policy S1 predicts only wrist and ankle poses and is pretrained on about 50,000 hours of egocentric human video, a whole-body tracker S0 trained once on over 4,000 hours of human motion generates human-like motion for the rest of the body, and anchored real-time chunking (A-RTC) executes each chunk in the body frame in which it was predicted and transitions without pausing, requiring only consistent (not accurate) localization so leg odometry suffices. On a Unitree G1, learned from 200 robot and 1,000 human demonstrations per task, AnthroVLA completes four loco-manipulation tasks with 82.5% mean success and chains all four in one episode, producing motion smoother than human teleoperation and chunk transitions as smooth as within-chunk motion, whereas common execution schemes jump about ten times more in simulation.",
+      "highlights_zh": [
+        "仅预测腕踝位姿+人类视频预训练",
+        "四项任务平均成功率82.5%",
+        "动作比遥操作更平滑，可单回合串联"
+      ]
+    },
+    {
+      "id": "2612.49152",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "authors": [
+        "Chao Zhang",
+        "Abe Davis"
+      ],
+      "abstract": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, we developed Threat Protection Configurations (TPCs), a framework in which stakeholders define threat models and connect them with interventions and responses. Our design process identified two classes of threats: knowledge threats, which concern what programmers should retain or understand, and implementation threats, which concern software properties that demand human judgment. We operationalized these findings in a toolkit for authoring and testing TPCs. In a first-use study, 12 participants built threat models from their goals, prior problems, workflow boundaries, and ways programmers might circumvent protections. The results suggest that stakeholders can use TPCs to express context-dependent protections, while also revealing deployment challenges around circumvention and privacy.",
+      "published": "2026-12-30T18:58:26Z",
+      "primary_category": "cs.HC",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49152",
+      "pdf_url": "https://arxiv.org/pdf/2612.49152",
+      "summary_zh": "AI编程助手虽能降低编程负担，但过度依赖会绕过程序员本应进行的注意力、理解与判断，而教师、导师和团队负责人等利益相关者虽关心长期目标却缺乏对AI使用的直接控制。作者通过包含问卷调查、协同设计工作坊和专家访谈的三阶段设计流程，提出威胁防护配置（TPCs）框架，让利益相关者将关切表述为威胁模型并关联干预与响应措施，识别出知识威胁与实现威胁两类威胁，并实现为可编写和测试TPC的工具包。首次使用研究中12名参与者基于目标、既往问题、工作流边界和规避方式构建威胁模型，结果表明利益相关者能用TPC表达依赖情境的防护，同时揭示了规避与隐私方面的部署挑战。",
+      "summary_en": "AI coding assistants reduce programming effort, but over-reliance can bypass the attention, understanding, and judgment programmers would otherwise exercise, and stakeholders such as instructors, mentors, and team leads share longer-term goals yet have little direct control over AI use. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, the authors developed Threat Protection Configurations (TPCs), a framework in which stakeholders define threat models and connect them with interventions and responses, identifying two threat classes—knowledge threats and implementation threats—and operationalizing them in a toolkit for authoring and testing TPCs. In a first-use study, 12 participants built threat models from their goals, prior problems, workflow boundaries, and circumvention strategies, suggesting stakeholders can express context-dependent protections while revealing deployment challenges around circumvention and privacy.",
+      "highlights_zh": [
+        "提出TPC框架连接威胁模型与干预响应",
+        "12名参与者首次使用研究验证可行性",
+        "可表达情境化防护但面临规避与隐私挑战"
+      ]
+    },
+    {
+      "id": "2612.49156",
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "authors": [
+        "Mu Nan",
+        "Changmin Chen",
+        "Chenghan Xie",
+        "Yujie Sun",
+        "Yiheng Zhang",
+        "Chunfeng Song",
+        "Michael Häusser",
+        "Zhiguo Zhang",
+        "He Cui",
+        "Andrew F. Luo"
+      ],
+      "abstract": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activity with movement, an in-context estimator infers a functional descriptor independently for each unit or channel. A temporal decoder then performs population functional inversion, combining incoming neural activity with the calibration context to predict continuous movement in a single forward pass. Pretrained solely on macaque motor-execution recordings and simulated trajectories, PANEA transferred directly to unseen macaques, novel effectors and clinical human motor imagery. Across all nine offline velocity benchmarks, it ranked first with ten calibration trials and widened its lead under 75% channel loss. Crucially, calibration takes under 2s, orders of magnitude faster than fine-tuning competing neural decoders. PANEA also generalized to unobserved movement directions and reoriented the output coordinate frame using calibration labels alone. Without explicit supervision, the inferred descriptors combined with linear probing reproduced the directional tuning of actual neural responses across species, while population states aligned macaques and humans in a shared low-dimensional subspace. By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.",
+      "published": "2026-12-30T18:59:37Z",
+      "primary_category": "q-bio.NC",
+      "categories": [
+        "q-bio.NC",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49156",
+      "pdf_url": "https://arxiv.org/pdf/2612.49156",
+      "summary_zh": "运动解码器通常依赖固定的神经单元对应关系，跨个体、任务或物种时需微调或重新学习嵌入。本文提出PANEA，通过上下文估计为每个单元推断功能描述符，并结合群体功能反演在单次前向传播中预测连续运动，无需更新权重。仅用猕猴运动执行数据预训练，PANEA在九个离线速度基准上均排名第一，校准耗时不到2秒，并在75%通道缺失下优势扩大，实现了跨物种、跨任务的无微调通用运动解码。",
+      "summary_en": "Motor decoders typically rely on fixed neural unit correspondences and require fine-tuning or new embeddings whenever the subject, task, or species changes. We introduce PANEA, which infers a functional descriptor per unit via in-context estimation and performs population functional inversion to predict continuous movement in a single forward pass without weight updates. Pretrained only on macaque motor-execution data, PANEA ranked first across all nine offline velocity benchmarks with ten calibration trials, widened its lead under 75% channel loss, calibrated in under 2 seconds, and generalized across unseen macaques, effectors, and clinical human motor imagery.",
+      "highlights_zh": [
+        "上下文估计+群体功能反演，免微调适配新个体",
+        "九项速度基准全第一，校准<2秒，75%通道缺失仍领先",
+        "跨物种跨任务通用，但依赖少量配对校准试次"
+      ]
+    },
+    {
+      "id": "2612.49149",
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "authors": [
+        "Azeez Abdikarim",
+        "Simon Matern",
+        "Olaf Hellwich"
+      ],
+      "abstract": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron scenes. Our best supervised weight-space reader encodes each feature plane with a separate ImageNet-initialized ResNet-50, concatenates the three embeddings with a class \"query\", and predicts the box with a single head. Across three seeds it reaches $0.301\\pm0.002$ mean 3D IoU on 2,514 test scenes, with 60.2% of predictions above 0.25 IoU and 14.4% above 0.50. We compare this direct readout with two ways of using the fitted field itself. Render-and-detect runs MediaPipe, the image-based 3D detector released with Objectron, on 2 to 32 rendered views. On the 1,288 test scenes in the four supported categories, our reader takes 11.5 ms per scene. At four views, render-and-detect achieves higher mean 3D IoU (0.351 versus 0.301) but takes 450 ms, 39 times as long as reading the planes. At 32 views it takes about 3 s. At every view budget we test, our reader places more boxes above 0.25 IoU than render-and-detect, though fewer above 0.50. Query-and-detect instead samples the field's density on a dense grid and trains a PointNet to localize the object from those points. Our reader beats PointNet on every accuracy metric at a similar speed. The field's MLP weights also support localization, although adding an MLP reader to a shared plane encoder yields little change in mean IoU. These results quantify the tradeoff between fast localization from stored feature planes and tighter boxes from rendered views.",
+      "published": "2026-12-30T18:58:13Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49149",
+      "pdf_url": "https://arxiv.org/pdf/2612.49149",
+      "summary_zh": "论文研究如何从真实场景NeRF的权重中直接进行3D物体定位，避免渲染视图带来的高延迟。方法上，作者基于Tri-MipRF的三平面特征图，用ImageNet初始化的ResNet-50分别编码三个特征平面并拼接类别查询，直接回归3D边界框，并在12,491个Objectron场景上训练。结果显示，该方法在2,514个测试场景上达到0.301平均3D IoU，单场景仅需11.5 ms，比四视图渲染检测快39倍，且在低IoU阈值下召回更高，量化了快速权重读取与渲染精度之间的权衡。",
+      "summary_en": "This paper addresses 3D object localization directly from the weights of real-world NeRF models, avoiding the latency of rendering views. The authors fit 12,491 Tri-MipRF models to Objectron scenes and train a weight-space reader that encodes each triplane mipmap with a separate ImageNet-initialized ResNet-50, concatenates the embeddings with a class query, and regresses a 3D box with a single head. The reader achieves 0.301 mean 3D IoU on 2,514 test scenes at 11.5 ms per scene, 39 times faster than four-view render-and-detect (0.351 IoU, 450 ms), and outperforms a PointNet-based query-and-detect baseline on all accuracy metrics, quantifying the tradeoff between fast plane readout and tighter rendered-view boxes.",
+      "highlights_zh": [
+        "从NeRF三平面权重直接回归3D框",
+        "0.301平均3D IoU，单场景11.5 ms",
+        "比渲染检测快39倍但高IoU精度较低"
+      ]
+    },
+    {
+      "id": "2612.49111",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "authors": [
+        "Tongyao Zhu",
+        "Wai Hong Teh",
+        "Timothy Baldwin",
+        "Min-Yen Kan"
+      ],
+      "abstract": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at loop 4, some remain accessible at loop 1. We observe uneven forgetting across loops with four different unlearning objectives and in four of the five model families we study. This phenomenon also extends to knowledge acquired during pretraining. Our controlled experiments show that weight sharing facilitates cross-loop transfer. However, on Ouro, forgetting at the final loop builds up over successive applications of the updated block. We propose LoopNPO, which averages NPO losses at selected loops. On Ouro-2.6B, LoopNPO achieves consistent forgetting across all four loops and outperforms last-loop NPO on the TOFU retain set. On Huginn, supervising only loops 1, 2, 4 and 8 induces forgetting across all 64 loops, saving 62% in GPU time compared to NPO at loop 32. We therefore suggest supervising a few early loops and one deeper loop during unlearning, and evaluating forgetting at every loop users can query.",
+      "published": "2026-12-30T18:50:05Z",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49111",
+      "pdf_url": "https://arxiv.org/pdf/2612.49111",
+      "summary_zh": "循环语言模型通过重复应用共享权重的Transformer层来扩展测试时计算，但研究发现即使权重共享，模型也能通过改变循环次数回忆起看似已遗忘的事实，遗忘在不同循环间分布不均。作者提出LoopNPO方法，对选定循环的NPO损失取平均，以在多个循环上实现一致的遗忘效果。在Ouro-2.6B上，LoopNPO在所有四个循环上实现一致遗忘并优于末循环NPO，在Huginn上仅监督第1、2、4、8循环即可覆盖全部64个循环，节省62% GPU时间，建议遗忘时监督少数早期循环加一个深层循环并在每个可查询循环上评估遗忘。",
+      "summary_en": "Looped language models scale test-time computation by repeatedly applying a shared block of transformer layers, yet we find that models can recall seemingly forgotten facts by running fewer or more loops, with forgetting uneven across loops. We propose LoopNPO, which averages NPO losses at selected loops to achieve consistent forgetting across loops. On Ouro-2.6B, LoopNPO achieves consistent forgetting across all four loops and outperforms last-loop NPO on the TOFU retain set, while on Huginn supervising only loops 1, 2, 4, and 8 induces forgetting across all 64 loops and saves 62% GPU time, suggesting supervising a few early loops plus one deeper loop and evaluating forgetting at every queryable loop.",
+      "highlights_zh": [
+        "提出LoopNPO，多循环平均NPO损失",
+        "Huginn仅监督4循环覆盖64循环，省62%时间",
+        "建议监督少数早期+一个深层循环"
+      ],
+      "highlights_en": [
+        "Proposes LoopNPO averaging NPO losses across loops",
+        "Huginn: 4 supervised loops cover all 64, 62% GPU savings",
+        "Recommend supervising few early plus one deep loop"
+      ]
+    },
+    {
+      "id": "2612.49102",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "authors": [
+        "Weibo Li",
+        "Xiyang Hu"
+      ],
+      "abstract": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their final-layer, last-token states by within-question dispersion and by the share of variance outside a shared linear subspace. First, relative to own history, reading all three answers brings states substantially closer and sharply reduces variance outside the shared subspace, largely because agents share more linear directions (with a smaller drop remaining when subspace dimension is held fixed). Second, alignment requires neither longer contexts nor changing answers: one shared answer of similar length aligns states even more strongly, and states still move closer when all final answers already agree. Third, sparse-dictionary features labeled private do not consistently follow these shifts, vary with initialization and threshold, and affect all three agents nearly equally; on synthetic data, even dictionaries that accurately recover ground-truth factors mislabel most of them under an absolute threshold yet label all of them correctly under a relative rule. A private label alone therefore does not show that a feature carries agent-specific information.",
+      "published": "2026-12-30T18:47:00Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49102",
+      "pdf_url": "https://arxiv.org/pdf/2612.49102",
+      "summary_zh": "多智能体LLM的潜在通信方法常将隐藏状态分为共享与私有成分，但智能体内部表征差异、共享上下文如何重塑表征以及私有标签特征是否真携带智能体特异信息仍不清楚。本文在GSM8K和MATH上研究三个同模型智能体，比较其独立作答后阅读自身历史、单个共享答案或全部三个答案时的末层末token状态，用问题内离散度和共享线性子空间外方差占比衡量。结果显示阅读全部答案使状态显著靠近并大幅降低子空间外方差（主要因共享线性方向增多），单个等长共享答案对齐更强且无需改变答案，而标为私有的稀疏字典特征并不稳定跟随这些变化且对三智能体影响近乎相同，说明私有标签本身不能证明特征携带智能体特异信息。",
+      "summary_en": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH, comparing their final-layer last-token states after independent answering and after reading their own history, one shared answer, or all three answers, using within-question dispersion and variance outside a shared linear subspace. Reading all three answers brings states substantially closer and sharply reduces out-of-subspace variance (largely via more shared linear directions), a single similar-length shared answer aligns states even more strongly without changing answers, and sparse-dictionary features labeled private do not consistently follow these shifts and affect all three agents nearly equally, showing that a private label alone does not demonstrate agent-specific information.",
+      "highlights_zh": [
+        "用离散度与子空间外方差量化多智能体隐藏状态结构",
+        "共享答案即可强对齐，无需更长上下文或改变答案",
+        "私有标签特征不可靠，不能证明智能体特异信息"
+      ]
+    },
+    {
+      "id": "2612.49134",
+      "title": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
+      "authors": [
+        "Luca Scharr",
+        "Pablo Acuaviva",
+        "Paolo Favaro"
+      ],
+      "abstract": "Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPair-71k. DINOv3 scores slightly higher on both if we extract its features before final normalization and lower if we extract them afterward. Subtracting each location's mean feature over unlabeled images removes both reversals. Even then, rescaling one feature axis can change a match. We prove that whitening the centered features preserves angles on the fitted span under any shared invertible linear change of coordinates, provided we refit on the same images. On ScanNet-1500, the two DINOv3 exports differ by $9.8$ percentage points with raw cosine. With \\emph{Center Then Whiten}, the largest observed gap across three benchmarks and four calibration samples is $0.14$ points.",
+      "published": "2026-12-30T18:55:18Z",
+      "primary_category": "cs.CV",
+      "categories": [
+        "cs.CV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49134",
+      "pdf_url": "https://arxiv.org/pdf/2612.49134",
+      "summary_zh": "冻结ViT的余弦匹配会因图像位置相同而偏向无关点，且DINOv3在归一化前后提取特征会导致基准排名反转。作者提出先对每个位置减去无标签图像的均值特征，再对中心化特征做白化，并证明在相同图像上重新拟合时，该变换在任何共享可逆线性坐标变换下保持拟合子空间上的角度。在三个基准和四个校准样本上，最大差距从ScanNet-1500上的9.8个百分点降至0.14个百分点，表明该流程能消除特征导出与坐标缩放带来的匹配不稳定。",
+      "summary_en": "Cosine matching with frozen ViTs can favor unrelated points that share image location, and DINOv3's ranking on dense matching benchmarks reverses depending on whether features are extracted before or after final normalization. The authors propose centering each location's feature by subtracting its mean over unlabeled images and then whitening the centered features, proving that this preserves angles on the fitted span under any shared invertible linear coordinate change when refit on the same images. Across three benchmarks and four calibration samples, the largest observed gap drops from 9.8 percentage points on ScanNet-1500 to 0.14 points, showing the pipeline removes instability from feature export and coordinate rescaling.",
+      "highlights_zh": [
+        "中心化加白化消除位置偏置",
+        "最大差距降至0.14个百分点",
+        "提升冻结ViT匹配评测可靠性"
+      ]
+    },
+    {
+      "id": "2612.49133",
+      "title": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
+      "authors": [
+        "Liwei Zhu",
+        "Sen Wang",
+        "Leyan Zhou",
+        "Yunfei Bao",
+        "Miao Kang",
+        "Jie Wang",
+        "Sanping Zhou"
+      ],
+      "abstract": "Does adaptive navigation require a planning agent at test time? Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning to orchestrate skills, verify task progress, and recover from deviations. We observe that, while navigation tasks vary, much of their decision logic is shared across instructions and environments. This motivates \\textbf{A2G} (\\textbf{A}gents to \\textbf{G}raphs), a framework that shifts agentic reasoning from online decision-making to offline policy construction. A2G compiles navigation experience into a reusable, executable policy graph through offline multi-agent collaboration. By tracing failures along graph dependencies and jointly revising skill interfaces, completion criteria, and recovery branches, agents iteratively refine the graph while keeping all underlying models frozen. At deployment, the graph remains fixed, yet its execution path adapts to real-time observations without online agent calls. Using only 5\\% of the R2R-CE training split, A2G achieves a success rate of \\textbf{82.1\\%} on monocular R2R-CE Val-Unseen, surpassing all prior methods with \\textbf{zero online planning-agent calls}. To better serve the embodied AI community, all code, compiled policy graphs, and the complete real-world deployment code for the Unitree G1 humanoid robot will be publicly released.",
+      "published": "2026-12-30T18:55:11Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49133",
+      "pdf_url": "https://arxiv.org/pdf/2612.49133",
+      "summary_zh": "现有智能体式视觉语言导航（VLN）方法依赖测试时的在线推理来编排技能、验证进度和从偏差中恢复，计算开销大。本文提出A2G框架，通过离线多智能体协作将导航经验编译为可复用的可执行策略图，部署时图保持固定但执行路径可随实时观测自适应，无需在线调用规划智能体。仅用R2R-CE训练集5%的数据，A2G在单目R2R-CE Val-Unseen上达到82.1%成功率，超越所有先前方法且零在线规划调用，并将在Unitree G1人形机器人上公开完整部署代码。",
+      "summary_en": "Existing agentic vision-and-language navigation (VLN) methods rely on online reasoning at test time to orchestrate skills, verify progress, and recover from deviations, incurring heavy inference cost. This paper proposes A2G (Agents to Graphs), a framework that compiles navigation experience into a reusable executable policy graph via offline multi-agent collaboration, keeping all underlying models frozen and requiring no online agent calls at deployment while execution paths still adapt to real-time observations. Using only 5% of the R2R-CE training split, A2G achieves an 82.1% success rate on monocular R2R-CE Val-Unseen, surpassing all prior methods with zero online planning-agent calls, with code, policy graphs, and full Unitree G1 humanoid deployment code to be released.",
+      "highlights_zh": [
+        "离线编译策略图替代在线智能体推理",
+        "单目R2R-CE成功率82.1%，零在线调用",
+        "可部署于人形机器人，代码将开源"
+      ]
+    },
+    {
+      "id": "2612.49120",
+      "title": "Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue",
+      "authors": [
+        "Nicholas Cheng"
+      ],
+      "abstract": "A search drone that mistakes a warm treetop for a person may repeat the mistake every time it looks. A rule that sends a ground team after a set number of detections therefore lets weak evidence settle two questions at once: whether the team may leave, and whether a human still checks the image. We separate them. In public thermal flights over 14 forest sites, 10 of 154 false-alarm objects produced 55 of the 88 repeat detections, so a count can rank candidates but cannot confirm one. A short argument shows why: if a share $w$ of false alarms is as persistent as a person, no number of looks can raise the odds of a person by more than $1/w$, here about 14, and one human review carries almost as much. We carry these rates into paired search simulations with assumed person-detection rates, false-alarm densities and reviewer errors. Leaving early helps mainly by reaching people whom the reviewer wrongly rejects. Dropping the review costs between nothing and 16 minutes at the measured recurrence rates. Across 600 simulated conditions, a policy that dispatches early, keeps reviewing and redirects teams reaches the person in 59% of searches, against 48% when teams wait for every verdict. It also wastes nearly four times the team effort when nobody is missing. When false alarms fill the teams' time, waiting is as fast, provided that reviews are short and an independent second reviewer checks rejections.",
+      "published": "2026-12-30T18:51:56Z",
+      "primary_category": "cs.RO",
+      "categories": [
+        "cs.RO"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49120",
+      "pdf_url": "https://arxiv.org/pdf/2612.49120",
+      "summary_zh": "在无人机搜救中，持续性的误报（如把温暖树冠误认为人）会让基于检测次数的派遣规则同时决定是否出动地面队和是否仍需人工复核，导致弱证据被过度信任。论文将这两个决策分离，利用14个森林站点的公开热成像飞行数据量化误报的持续性，并给出理论上限（若比例为w的误报与人一样持续，则无论看多少次，人的几率提升不超过1/w，此处约14倍），再将其代入配对搜索仿真评估不同策略。结果显示，在600种模拟条件下，早派遣、持续复核并重定向队伍的策略在59%的搜索中找到目标（等待所有判定为48%），但无人失踪时浪费近四倍队伍工作量；当误报占满队伍时间时，只要复核简短且有独立第二复核者，等待同样快。",
+      "summary_en": "In drone search and rescue, persistent false alarms (e.g., warm treetops mistaken for people) cause count-based dispatch rules to conflate whether a ground team may leave with whether a human still reviews the image, letting weak evidence settle both. The paper separates these decisions, quantifies false-alarm persistence using public thermal flights over 14 forest sites (10 of 154 false-alarm objects produced 55 of 88 repeat detections), derives a theoretical bound (if a share w of false alarms is as persistent as a person, no number of looks raises the odds by more than 1/w, about 14 here), and feeds these rates into paired search simulations. Across 600 simulated conditions, a policy that dispatches early, keeps reviewing, and redirects teams reaches the person in 59% of searches versus 48% when teams wait for every verdict, though it wastes nearly four times the team effort when nobody is missing; when false alarms fill team time, waiting is as fast provided reviews are short and an independent second reviewer checks rejections.",
+      "highlights_zh": [
+        "分离派遣与复核两个决策",
+        "早派遣+持续复核达59%成功率",
+        "无人失踪时浪费近四倍工作量"
+      ],
+      "highlights_en": [
+        "Separates dispatch from review decisions",
+        "Early dispatch with review reaches 59%",
+        "Wastes ~4x team effort when no one is missing"
+      ]
+    },
+    {
+      "id": "2612.49141",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "authors": [
+        "Jhojan Asdrubal Orozco Mompotes",
+        "Andres Felipe Muñoz Prado",
+        "Daniela Andrea Diaz Medina",
+        "Carlos Hernan Tobar Arteaga"
+      ],
+      "abstract": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and stringent delivery requirements.In this context, compression is essential not only to reduce storage and transmission overhead, but also to enable scalable immersive content delivery under bandwidth and concurrency constraints. This paper presents an end-to-end evaluation of compression-aware delivery strategies for Gaussian-based immersive scene streaming over a free5GC-based 5G/B5G user-plane platform. The evaluation considers application-layer HTTP delivery through the Data Network--UPF--gNB/RAN--UE path and compares compact model-level delivery with expanded sequence delivery, where dynamic scenes are reconstructed as multiple PLY files before transmission.This setup makes it possible to analyze how compression level, delivery format, user-plane forwarding, GTP tunneling, bandwidth availability, and concurrent access affect streaming performance.The results show that delivery format is a dominant factor in end-to-end behavior:compact model-level representations and compressed scene formats reduce transmission overhead, download time, and playback interruptions, whereas expanded reconstructed sequences remain less scalable even under high-bandwidth conditions.These findings demonstrate that efficient immersive scene streaming over 5G/B5G networks requires compression-aware delivery mechanisms that jointly account for representation size, content organization, and user-plane transmission behavior.",
+      "published": "2026-12-30T18:57:00Z",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.NI",
+        "eess.IV"
+      ],
+      "arxiv_url": "https://arxiv.org/abs/2612.49141",
+      "pdf_url": "https://arxiv.org/pdf/2612.49141",
+      "summary_zh": "基于3D高斯泼溅的沉浸式场景在5G/B5G移动网络上部署时面临数据量大、重建复杂和交付要求严苛的挑战，压缩成为关键。本文在基于free5GC的5G/B5G用户面平台上端到端评估了压缩感知交付策略，沿HTTP应用层经DN-UPF-gNB/RAN-UE路径，对比紧凑模型级交付与将动态场景重建为多个PLY文件的扩展序列交付。结果表明交付格式是端到端性能的主导因素，紧凑模型级表示与压缩场景格式可降低传输开销、下载时间和播放中断，而扩展重建序列即使在高带宽下可扩展性仍较差，说明高效沉浸式流媒体需联合考虑表示大小、内容组织与用户面传输行为的压缩感知交付机制。",
+      "summary_en": "Deploying 3D Gaussian Splatting-based immersive scenes over 5G/B5G mobile networks is constrained by large data volumes, reconstruction complexity, and stringent delivery requirements, making compression essential. This paper presents an end-to-end evaluation of compression-aware delivery strategies on a free5GC-based 5G/B5G user-plane platform, comparing compact model-level delivery against expanded sequence delivery in which dynamic scenes are reconstructed as multiple PLY files over the HTTP Data Network-UPF-gNB/RAN-UE path. Results show that delivery format dominates end-to-end behavior: compact model-level representations and compressed scene formats reduce transmission overhead, download time, and playback interruptions, whereas expanded reconstructed sequences remain less scalable even under high bandwidth, demonstrating that efficient immersive streaming requires compression-aware delivery mechanisms jointly accounting for representation size, content organization, and user-plane transmission behavior.",
+      "highlights_zh": [
+        "在真实5G/B5G用户面平台端到端评估压缩感知交付",
+        "紧凑模型级交付显著降低开销、下载时间与播放中断",
+        "扩展序列交付可扩展性差，需联合优化表示与传输"
+      ]
+    }
+  ]
+}
