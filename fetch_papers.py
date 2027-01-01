@@ -8,6 +8,7 @@ via DeepSeek API. Outputs data/YYYY-MM-DD.json for the PWA to consume.
 import json
 import os
 import re
+import tempfile
 import time
 import xml.etree.ElementTree as ET
 from datetime import date
@@ -129,7 +130,17 @@ def summarize(paper: dict) -> dict:
     # Strip accidental markdown fences
     raw = re.sub(r'^```(?:json)?|```$', '', raw, flags=re.MULTILINE).strip()
 
-    return json.loads(raw)
+    result = json.loads(raw)
+    # Model output must not replace arXiv metadata or break the card renderer.
+    if not isinstance(result, dict) or not all(
+        isinstance(result.get(key), str) and result[key].strip()
+        for key in ('summary_zh', 'summary_en')
+    ):
+        raise ValueError('Missing bilingual summary')
+    highlights = result.get('highlights_zh')
+    if not isinstance(highlights, list) or not all(isinstance(h, str) for h in highlights):
+        raise ValueError('Invalid highlights')
+    return {k: result[k] for k in ('summary_zh', 'summary_en', 'highlights_zh')}
 
 
 # ── Main ────────────────────────────────────────────────────────────────────
@@ -140,6 +151,7 @@ def main() -> None:
     # 1. Collect papers, deduplicate by arXiv ID
     all_papers: list[dict] = []
     seen_ids: set[str] = set()
+    missing_categories = []
 
     for cat in CATEGORIES:
         print(f'  → {cat}')
@@ -149,6 +161,8 @@ def main() -> None:
             print(f'    ERROR fetching {cat}: {exc}')
             batch = []
 
+        if not batch:
+            missing_categories.append(cat)
         for p in batch:
             if p['id'] not in seen_ids:
                 seen_ids.add(p['id'])
@@ -174,6 +188,19 @@ def main() -> None:
         if p not in selected and len(selected) < TARGET_TOTAL:
             selected.append(p)
 
+    # Keep an existing edition intact when a retry has less source data.
+    if not selected:
+        raise SystemExit('No papers returned by arXiv. No edition written.')
+    out_path = f'data/{today_str}.json'
+    previous_count = 0
+    if os.path.exists(out_path):
+        with open(out_path, encoding='utf-8') as f:
+            previous_count = len(json.load(f)['papers'])
+    if previous_count and (missing_categories or len(selected) < previous_count):
+        raise SystemExit('Incomplete arXiv results. Kept the existing edition.')
+    if previous_count and not DEEPSEEK_API_KEY:
+        raise SystemExit('No summarisation key. Kept the existing edition.')
+
     # 3. Generate summaries
     print(f'\n[PaperPush] Summarising {len(selected)} papers via DeepSeek…')
     for i, paper in enumerate(selected):
@@ -182,6 +209,8 @@ def main() -> None:
             summary = summarize(paper)
             paper.update(summary)
         except Exception as exc:
+            if previous_count:
+                raise SystemExit('Summary failed. Kept the existing edition.') from exc
             print(f'    WARN summarise failed: {exc}')
             paper.update({
                 'summary_zh':    '摘要生成失败',
@@ -200,9 +229,12 @@ def main() -> None:
         'count':        len(selected),
         'papers':       selected,
     }
-    out_path = f'data/{today_str}.json'
-    with open(out_path, 'w', encoding='utf-8') as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
+    # A failed write must not leave a truncated JSON file for the reader.
+    with tempfile.TemporaryDirectory(dir='data') as staging:
+        temp_path = os.path.join(staging, 'edition.json')
+        with open(temp_path, 'w', encoding='utf-8') as f:
+            json.dump(output, f, ensure_ascii=False, indent=2)
+        os.replace(temp_path, out_path)
 
     print(f'\n[PaperPush] Done. {len(selected)} papers → {out_path}')
 
